@@ -1,0 +1,96 @@
+/* scope: projects */
+/* ===== projects & capabilities ===== */
+:where([data-page="projects"]) .rq {display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:20px 24px;background:var(--charcoal);color:var(--ivory)}
+:where([data-page="projects"]) .rq span {font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+:where([data-page="projects"]) .rq em {font:500 16px/1.4 var(--sans);font-style:normal}
+:where([data-page="projects"]) .lns {display:grid;grid-template-columns:repeat(3,1fr);margin-top:0;border:1px solid rgba(25,41,50,.35);border-top:0;background:#fff}
+:where([data-page="projects"]) .ln {position:relative;display:flex;flex-direction:column;border-left:1px solid rgba(25,41,50,.35)}
+:where([data-page="projects"]) .ln:first-child {border-left:0}
+:where([data-page="projects"]) .ln.partner {background:var(--sandstone)}
+:where([data-page="projects"]) .ln.valid {background:repeating-linear-gradient(135deg,#fff 0 12px,#FBF9F4 12px 24px)}
+:where([data-page="projects"]) .lnh {padding:32px 32px 24px}
+:where([data-page="projects"]) .lnh h3 {margin:0 0 8px;font:600 28px/1.1 var(--disp);letter-spacing:-.025em;color:var(--charcoal)}
+:where([data-page="projects"]) .lnh p {margin:0;font-size:16px;line-height:1.5;color:var(--body)}
+:where([data-page="projects"]) .ln ul {margin:0;padding:0;list-style:none;border-top:1px solid rgba(25,41,50,.35);flex:1}
+:where([data-page="projects"]) .ln li+li {border-top:1px solid rgba(25,41,50,.2)}
+:where([data-page="projects"]) .ln li a {display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:24px 32px;transition:background-color .25s,color .25s}
+:where([data-page="projects"]) .lt b {display:block;font:600 18px/1.3 var(--disp);letter-spacing:-.01em;color:var(--charcoal);margin-bottom:6px}
+:where([data-page="projects"]) .lt em {display:block;font-style:normal;font-size:16px;line-height:1.5;color:var(--body)}
+:where([data-page="projects"]) .ln li a:hover {background:var(--charcoal)}
+:where([data-page="projects"]) .ln li a:hover b {color:var(--ivory)}
+:where([data-page="projects"]) .ln li a:hover em {color:rgba(246,243,236,.8)}
+:where([data-page="projects"]) .ln li a:focus-visible {outline:2px solid var(--gold);outline-offset:-4px}
+@media(max-width:900px) {
+  :where([data-page="projects"]) .lns {grid-template-columns:1fr}
+  :where([data-page="projects"]) .ln {border-left:0;border-top:1px solid rgba(25,41,50,.35)}
+  :where([data-page="projects"]) .ln:first-child {border-top:0}
+  :where([data-page="projects"]) .lnh {padding:24px 16px 16px}
+  :where([data-page="projects"]) .ln li a {padding:20px 16px}
+}
+:where([data-page="projects"]) .evl {background:var(--sandstone);padding:64px 0}
+:where([data-page="projects"]) .evl .head {margin-bottom:40px}
+:where([data-page="projects"]) .evg {display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+:where([data-page="projects"]) .evs {padding:24px;border:1px dashed var(--bronze);background:rgba(246,243,236,.6);display:flex;flex-direction:column;min-height:220px}
+:where([data-page="projects"]) .evs .ic {display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--bronze);margin-bottom:20px}
+:where([data-page="projects"]) .evs .ic svg {width:24px;height:24px;fill:none;stroke:var(--bronze);stroke-width:1.5;stroke-linecap:square}
+:where([data-page="projects"]) .evs h3 {font:600 18px/1.3 var(--disp);letter-spacing:-.015em;color:var(--charcoal);margin:0 0 8px}
+:where([data-page="projects"]) .evs p {margin:0 0 20px;font-size:16px;line-height:1.5;color:var(--body)}
+:where([data-page="projects"]) .evp {margin-top:auto;align-self:flex-start;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#7A4E22;border:1px solid rgba(170,118,73,.5);border-radius:100px;padding:6px 10px}
+@media(max-width:900px) {
+  :where([data-page="projects"]) .evg {grid-template-columns:1fr}
+  :where([data-page="projects"]) .evl {padding:48px 0}
+  :where([data-page="projects"]) .evs {min-height:0}
+}
+:where([data-page="projects"]) .pjk {background:#FBF9F4;padding:80px 0 88px;overflow:hidden}
+:where([data-page="projects"]) .pjk .head {margin-bottom:32px}
+:where([data-page="projects"]) .rct {display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}
+:where([data-page="projects"]) .rcb {display:flex;gap:8px}
+:where([data-page="projects"]) .rcb button {width:48px;height:48px;border:1px solid var(--charcoal);background:transparent;font:400 20px var(--sans);color:var(--charcoal);cursor:pointer;transition:background-color .2s,color .2s}
+:where([data-page="projects"]) .rcb button:hover {background:var(--charcoal);color:var(--ivory)}
+:where([data-page="projects"]) .rcb button:focus-visible,:where([data-page="projects"]) .rtk:focus-visible {outline:2px solid var(--charcoal);outline-offset:2px}
+:where([data-page="projects"]) .rtk {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-left:max(24px,calc((100vw - 1224px)/2));scroll-padding-left:max(24px,calc((100vw - 1224px)/2));cursor:grab}
+:where([data-page="projects"]) .rtk::-webkit-scrollbar {display:none}
+:where([data-page="projects"]) .rtk.dr {cursor:grabbing;scroll-snap-type:none}
+:where([data-page="projects"]) .rend {flex:0 0 max(24px,calc((100vw - 1224px)/2))}
+:where([data-page="projects"]) .rs {flex:0 0 400px;scroll-snap-align:start;padding-right:24px;user-select:none}
+:where([data-page="projects"]) .rsf {height:520px;display:flex;align-items:flex-end}
+:where([data-page="projects"]) .rsp {position:relative;margin:0;width:100%;height:340px;overflow:hidden;background:var(--sandstone);transition:height .6s cubic-bezier(.22,1,.36,1)}
+:where([data-page="projects"]) .rsp.tall {height:520px}
+:where([data-page="projects"]) .rsp img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.22,1,.36,1)}
+:where([data-page="projects"]) .rs:hover .rsp img {transform:scale(1.05)}
+:where([data-page="projects"]) .rsd {position:relative;margin-right:-24px;padding:24px 24px 0 0}
+:where([data-page="projects"]) .rsy {display:block;margin-bottom:12px;font:600 40px/1 var(--disp);letter-spacing:-.03em;color:var(--bronze)}
+:where([data-page="projects"]) .rsd h3 {margin:0 0 12px;font:600 22px/1.25 var(--disp);letter-spacing:-.02em;color:var(--charcoal)}
+:where([data-page="projects"]) .rsd p {margin:0 0 16px;font-size:16px;line-height:1.5;color:var(--body)}
+:where([data-page="projects"]) .rsm {display:flex;flex-wrap:wrap;gap:6px 0;margin-bottom:20px;font:500 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#7A4E22}
+:where([data-page="projects"]) .rsm span+span:before {content:"·";margin:0 8px}
+:where([data-page="projects"]) .rsl {display:inline-flex;align-items:center;gap:8px;min-height:48px;font:500 16px var(--sans);color:var(--charcoal);border-bottom:1px solid currentColor}
+:where([data-page="projects"]) .rsl i {font-style:normal;color:var(--bronze);transition:transform .25s}
+:where([data-page="projects"]) .rsl:hover i {transform:translate(3px,-3px)}
+@media(max-width:700px) {
+  :where([data-page="projects"]) .pjk {padding:56px 0 64px}
+  :where([data-page="projects"]) .rs {flex-basis:84vw}
+  :where([data-page="projects"]) .rsf {height:380px}
+  :where([data-page="projects"]) .rsp {height:260px}
+  :where([data-page="projects"]) .rsp.tall {height:380px}
+  :where([data-page="projects"]) .rsy {font-size:32px}
+}
+@media(prefers-reduced-motion:reduce) {
+  :where([data-page="projects"]) .rsp,:where([data-page="projects"]) .rsp img {transition:none}
+}
+
+/* hero: same overrides as the other subpages */
+@media(min-width:761px) {
+  :where([data-page="projects"]) .hero.hero-rework.sub-rework,:where([data-page="projects"]) .hero.sub {padding-top:128px!important}
+  :where([data-page="projects"]) .sub-rework .crumb,:where([data-page="projects"]) .hero.sub .crumb {margin:0 0 20px!important}
+  :where([data-page="projects"]) .sub-rework h1,:where([data-page="projects"]) .hero.sub h1 {margin-top:0!important}
+}
+@media(max-width:760px) {
+  :where([data-page="projects"]) .sub-rework .crumb,:where([data-page="projects"]) .hero.sub .crumb {margin-bottom:16px!important}
+  :where([data-page="projects"]) .sub-rework h1,:where([data-page="projects"]) .hero.sub h1 {margin-top:0!important}
+}
+:where([data-page="projects"]) .hero .tag,:where([data-page="projects"]) .hero-rework .tag {display:none!important}
+:where([data-page="projects"]) .hero.sub-rework h1,:where([data-page="projects"]) .hero.sub h1 {margin-left:-.035em}
+:where([data-page="projects"]) h1 .c,:where([data-page="projects"]) h1 .l,:where([data-page="projects"]) h1 .w {animation:none!important;transform:none!important;opacity:1!important;filter:none!important;visibility:visible!important}
+:where([data-page="projects"]) .hero-rework .btn,:where([data-page="projects"]) .hero-rework .hero-cta .btn:not(.ghost) {background-image:none!important}
+:where([data-page="projects"]) .hero-rework .hero-cta .btn:not(.ghost):after {display:none!important}

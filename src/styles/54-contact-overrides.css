@@ -1,0 +1,5 @@
+/* scope: contact */
+:where([data-page="contact"]) .vz-map .gmap {position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1;background:transparent}
+:where([data-page="contact"]) .vz-map .vz-pin {display:none!important}
+:where([data-page="contact"]) .vz-map .vz-n {z-index:2;pointer-events:none}
+:where([data-page="contact"]) .vz-stage .vz-card {z-index:5}

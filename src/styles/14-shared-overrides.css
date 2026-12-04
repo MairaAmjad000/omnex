@@ -1,0 +1,3 @@
+/* scope: all pages */
+.hero-rework h1 [data-split] {visibility:visible!important}
+.hero-rework h1 .c {transform:none!important}

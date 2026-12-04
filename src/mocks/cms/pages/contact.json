@@ -1,0 +1,312 @@
+{
+  "key": "contact",
+  "slug": "contact",
+  "path": "/contact",
+  "seo": {
+    "title": "Contact — OMNEX Enterprises",
+    "description": "Contact OMNEX Enterprises: office address, email, telephone, WhatsApp, working hours and an enquiry form. For quotations, drawings and BoQs, use the RFQ form."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2200&q=80",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Contact"
+        }
+      ],
+      "eyebrow": "Contact",
+      "titleLines": [
+        "Discuss a",
+        "Requirement."
+      ],
+      "description": "Reach the Omnex team directly, or use the RFQ form for quotations, drawings and BoQs. Every enquiry is reviewed against its specification and feasibility.",
+      "ctas": [
+        {
+          "label": "Submit an RFQ",
+          "href": "/rfq"
+        },
+        {
+          "label": "Send an Enquiry",
+          "href": "#enquiry",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "className": "dir-sec ct",
+      "type": "contact-directory",
+      "eyebrow": "Contact Details",
+      "title": [
+        "Reach the",
+        "Omnex Team."
+      ],
+      "text": "Contact details are published only after Omnex has verified them. Until then, the enquiry form below reaches the team directly.",
+      "rfqCard": {
+        "kicker": "Fastest route",
+        "title": "Quotations & BoQs",
+        "text": "For drawings, BoQs and specifications, the RFQ form is the fastest route.",
+        "cta": {
+          "label": "Submit an RFQ",
+          "href": "/rfq"
+        }
+      },
+      "channels": [
+        {
+          "icon": "<rect height=\"14\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"m3 7 9 6 9-6\"></path>",
+          "label": "Email",
+          "value": "info@omnex-enterprises.example"
+        },
+        {
+          "icon": "<path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z\"></path>",
+          "label": "Telephone",
+          "value": "+92 21 0000 0000"
+        },
+        {
+          "icon": "<path d=\"M4 20l1.3-4.2A8 8 0 1 1 8.4 19z\"></path><path d=\"M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-.8.8c-.9-.4-1.6-1.1-2-2l.8-.8-1-2z\"></path>",
+          "label": "WhatsApp",
+          "value": "+92 300 0000000"
+        },
+        {
+          "icon": "<path d=\"M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z\"></path><circle cx=\"12\" cy=\"10\" r=\"2.5\"></circle>",
+          "label": "Office address",
+          "value": "Office 00, Sample Business Centre, Karachi, Pakistan"
+        },
+        {
+          "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 7v5l3 2\"></path>",
+          "label": "Working hours",
+          "value": "Mon – Fri, 9:00 am – 6:00 pm PKT"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "className": "mapsec vs vz",
+      "type": "visit-map",
+      "heading": {
+        "eyebrow": "Visit",
+        "title": [
+          "Office &",
+          "Location."
+        ],
+        "intro": "The office address and an embedded map will be added once the address is verified. Please arrange visits in advance."
+      },
+      "mapSvg": "<rect fill=\"#E9E1D4\" height=\"480\" width=\"1200\"></rect><rect fill=\"#F4EFE6\" height=\"56\" rx=\"3\" width=\"81\" x=\"7\" y=\"7\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"81\" x=\"7\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"27\" x=\"17\" y=\"104\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"23\" x=\"43\" y=\"94\"></rect><rect fill=\"#F1EBE0\" height=\"76\" rx=\"3\" width=\"81\" x=\"7\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"15\" x=\"16\" y=\"196\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"20\" x=\"63\" y=\"197\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"15\" x=\"51\" y=\"201\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"23\" x=\"47\" y=\"198\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"20\" x=\"25\" y=\"163\"></rect><rect fill=\"#EFE8DC\" height=\"76\" rx=\"3\" width=\"81\" x=\"7\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"22\" x=\"47\" y=\"270\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"22\" x=\"17\" y=\"288\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"23\" x=\"34\" y=\"257\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"81\" x=\"7\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"21\" x=\"45\" y=\"368\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"26\" x=\"40\" y=\"378\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"21\" x=\"30\" y=\"356\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"81\" x=\"7\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"15\" x=\"44\" y=\"452\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"19\" x=\"29\" y=\"425\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"15\" x=\"37\" y=\"426\"></rect><rect fill=\"#F4EFE6\" height=\"56\" rx=\"3\" width=\"91\" x=\"102\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"27\" x=\"148\" y=\"15\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"24\" x=\"150\" y=\"33\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"29\" x=\"110\" y=\"16\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"22\" x=\"150\" y=\"15\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"15\" x=\"163\" y=\"29\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"91\" x=\"102\" y=\"77\"></rect><rect fill=\"#F4EFE6\" height=\"76\" rx=\"3\" width=\"91\" x=\"102\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"25\" x=\"145\" y=\"168\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"29\" x=\"119\" y=\"210\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"23\" x=\"153\" y=\"176\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"26\" x=\"161\" y=\"192\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"16\" x=\"163\" y=\"186\"></rect><rect fill=\"#F4EFE6\" height=\"76\" rx=\"3\" width=\"91\" x=\"102\" y=\"247\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"91\" x=\"102\" y=\"337\"></rect><rect fill=\"#F4EFE6\" height=\"56\" rx=\"3\" width=\"91\" x=\"102\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"26\" x=\"115\" y=\"426\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"19\" x=\"135\" y=\"435\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"14\" x=\"129\" y=\"437\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"23\" x=\"115\" y=\"447\"></rect><rect fill=\"#F4EFE6\" height=\"56\" rx=\"3\" width=\"116\" x=\"207\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"18\" x=\"290\" y=\"31\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"35\" x=\"269\" y=\"46\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"26\" x=\"262\" y=\"36\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"17\" x=\"292\" y=\"36\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"116\" x=\"207\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"28\" x=\"225\" y=\"102\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"33\" x=\"224\" y=\"81\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"32\" x=\"279\" y=\"87\"></rect><rect fill=\"#F4EFE6\" height=\"76\" rx=\"3\" width=\"116\" x=\"207\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"20\" x=\"230\" y=\"201\"></rect><rect fill=\"#E2D8C8\" height=\"21\" opacity=\".85\" width=\"22\" x=\"288\" y=\"184\"></rect><rect fill=\"#ECE4D7\" height=\"76\" rx=\"3\" width=\"116\" x=\"207\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"28\" x=\"272\" y=\"270\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"16\" x=\"224\" y=\"298\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"24\" x=\"272\" y=\"295\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"19\" x=\"237\" y=\"284\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"25\" x=\"280\" y=\"252\"></rect><rect fill=\"#F4EFE6\" height=\"66\" rx=\"3\" width=\"116\" x=\"207\" y=\"337\"></rect><rect fill=\"#F1EBE0\" height=\"56\" rx=\"3\" width=\"116\" x=\"207\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"30\" x=\"232\" y=\"443\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"38\" x=\"279\" y=\"455\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"38\" x=\"253\" y=\"441\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"21\" x=\"241\" y=\"446\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"101\" x=\"337\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"25\" x=\"344\" y=\"28\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"29\" x=\"365\" y=\"33\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"28\" x=\"387\" y=\"16\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"21\" x=\"370\" y=\"41\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"20\" x=\"367\" y=\"41\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"101\" x=\"337\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"16\" x=\"356\" y=\"105\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"20\" x=\"363\" y=\"108\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"24\" x=\"391\" y=\"110\"></rect><rect fill=\"#E2D8C8\" height=\"21\" opacity=\".85\" width=\"26\" x=\"351\" y=\"91\"></rect><rect fill=\"#EFE8DC\" height=\"76\" rx=\"3\" width=\"101\" x=\"337\" y=\"157\"></rect><rect fill=\"#F1EBE0\" height=\"76\" rx=\"3\" width=\"101\" x=\"337\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"18\" x=\"385\" y=\"260\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"31\" x=\"342\" y=\"251\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"17\" x=\"396\" y=\"263\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"20\" x=\"373\" y=\"264\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"23\" x=\"382\" y=\"267\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"101\" x=\"337\" y=\"337\"></rect><rect fill=\"#F1EBE0\" height=\"56\" rx=\"3\" width=\"101\" x=\"337\" y=\"417\"></rect><rect fill=\"#F4EFE6\" height=\"56\" rx=\"3\" width=\"101\" x=\"452\" y=\"7\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"101\" x=\"452\" y=\"77\"></rect><rect fill=\"#EFE8DC\" height=\"76\" rx=\"3\" width=\"101\" x=\"452\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"28\" x=\"456\" y=\"210\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"18\" x=\"474\" y=\"191\"></rect><rect fill=\"#F1EBE0\" height=\"76\" rx=\"3\" width=\"101\" x=\"452\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"30\" x=\"469\" y=\"286\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"15\" x=\"480\" y=\"268\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"15\" x=\"520\" y=\"279\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"31\" x=\"504\" y=\"308\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"101\" x=\"452\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"22\" x=\"521\" y=\"375\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"29\" x=\"487\" y=\"374\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"22\" x=\"481\" y=\"369\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"101\" x=\"452\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"28\" x=\"465\" y=\"436\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"27\" x=\"483\" y=\"440\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"17\" x=\"502\" y=\"430\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"22\" x=\"515\" y=\"435\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"17\" x=\"518\" y=\"431\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"116\" x=\"567\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"30\" x=\"614\" y=\"37\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"20\" x=\"611\" y=\"16\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"37\" x=\"573\" y=\"32\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"31\" x=\"627\" y=\"12\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"26\" x=\"637\" y=\"29\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"116\" x=\"567\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"17\" x=\"604\" y=\"98\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"15\" x=\"594\" y=\"98\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"38\" x=\"625\" y=\"124\"></rect><rect fill=\"#F4EFE6\" height=\"76\" rx=\"3\" width=\"116\" x=\"567\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"36\" x=\"582\" y=\"178\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"15\" x=\"625\" y=\"165\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"22\" x=\"652\" y=\"166\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"22\" x=\"648\" y=\"215\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"21\" x=\"604\" y=\"216\"></rect><rect fill=\"#F1EBE0\" height=\"76\" rx=\"3\" width=\"116\" x=\"567\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"23\" opacity=\".85\" width=\"31\" x=\"605\" y=\"290\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"18\" x=\"638\" y=\"296\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"21\" x=\"591\" y=\"267\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"15\" x=\"596\" y=\"270\"></rect><rect fill=\"#F4EFE6\" height=\"66\" rx=\"3\" width=\"116\" x=\"567\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"23\" x=\"635\" y=\"352\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"22\" x=\"573\" y=\"357\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"15\" x=\"573\" y=\"387\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"116\" x=\"567\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"28\" x=\"626\" y=\"452\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"31\" x=\"635\" y=\"440\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"36\" x=\"600\" y=\"442\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"96\" x=\"697\" y=\"7\"></rect><rect fill=\"#EFE8DC\" height=\"66\" rx=\"3\" width=\"96\" x=\"697\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"15\" x=\"702\" y=\"85\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"22\" x=\"721\" y=\"84\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"16\" x=\"749\" y=\"113\"></rect><rect fill=\"#E2D8C8\" height=\"19\" opacity=\".85\" width=\"23\" x=\"732\" y=\"99\"></rect><rect fill=\"#F1EBE0\" height=\"76\" rx=\"3\" width=\"96\" x=\"697\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"24\" opacity=\".85\" width=\"22\" x=\"701\" y=\"177\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"25\" x=\"742\" y=\"176\"></rect><rect fill=\"#E2D8C8\" height=\"19\" opacity=\".85\" width=\"15\" x=\"728\" y=\"183\"></rect><rect fill=\"#EFE8DC\" height=\"76\" rx=\"3\" width=\"96\" x=\"697\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"16\" x=\"736\" y=\"283\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"20\" x=\"765\" y=\"300\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"14\" x=\"734\" y=\"303\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"16\" x=\"752\" y=\"288\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"15\" x=\"703\" y=\"270\"></rect><rect fill=\"#F4EFE6\" height=\"66\" rx=\"3\" width=\"96\" x=\"697\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"32\" x=\"755\" y=\"350\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"26\" x=\"721\" y=\"372\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"96\" x=\"697\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"15\" x=\"755\" y=\"444\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"30\" x=\"759\" y=\"454\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"30\" x=\"753\" y=\"458\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"101\" x=\"807\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"18\" x=\"824\" y=\"35\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"28\" x=\"817\" y=\"31\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"101\" x=\"807\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"29\" x=\"811\" y=\"110\"></rect><rect fill=\"#E2D8C8\" height=\"21\" opacity=\".85\" width=\"16\" x=\"875\" y=\"115\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"16\" x=\"878\" y=\"85\"></rect><rect fill=\"#ECE4D7\" height=\"76\" rx=\"3\" width=\"101\" x=\"807\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"22\" x=\"837\" y=\"175\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"28\" x=\"859\" y=\"165\"></rect><rect fill=\"#ECE4D7\" height=\"76\" rx=\"3\" width=\"101\" x=\"807\" y=\"247\"></rect><rect fill=\"#F4EFE6\" height=\"66\" rx=\"3\" width=\"101\" x=\"807\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"19\" opacity=\".85\" width=\"16\" x=\"829\" y=\"362\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"22\" x=\"849\" y=\"377\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"18\" x=\"872\" y=\"344\"></rect><rect fill=\"#ECE4D7\" height=\"56\" rx=\"3\" width=\"101\" x=\"807\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"20\" x=\"848\" y=\"439\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"28\" x=\"870\" y=\"428\"></rect><rect fill=\"#EFE8DC\" height=\"56\" rx=\"3\" width=\"101\" x=\"922\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"29\" x=\"963\" y=\"40\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"16\" x=\"983\" y=\"19\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"101\" x=\"922\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"19\" opacity=\".85\" width=\"16\" x=\"937\" y=\"90\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"30\" x=\"972\" y=\"89\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"33\" x=\"958\" y=\"98\"></rect><rect fill=\"#F1EBE0\" height=\"76\" rx=\"3\" width=\"101\" x=\"922\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"29\" x=\"976\" y=\"162\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"19\" x=\"988\" y=\"204\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"28\" x=\"964\" y=\"207\"></rect><rect fill=\"#EFE8DC\" height=\"76\" rx=\"3\" width=\"101\" x=\"922\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"24\" x=\"968\" y=\"251\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"24\" x=\"976\" y=\"258\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"20\" x=\"963\" y=\"267\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"25\" x=\"976\" y=\"275\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"32\" x=\"949\" y=\"278\"></rect><rect fill=\"#F4EFE6\" height=\"66\" rx=\"3\" width=\"101\" x=\"922\" y=\"337\"></rect><rect fill=\"#F4EFE6\" height=\"56\" rx=\"3\" width=\"101\" x=\"922\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"18\" x=\"960\" y=\"448\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"30\" x=\"950\" y=\"444\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"27\" x=\"977\" y=\"456\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"31\" x=\"972\" y=\"426\"></rect><rect fill=\"#F1EBE0\" height=\"56\" rx=\"3\" width=\"76\" x=\"1037\" y=\"7\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"76\" x=\"1037\" y=\"77\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"24\" x=\"1072\" y=\"84\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"22\" x=\"1051\" y=\"111\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"20\" x=\"1059\" y=\"100\"></rect><rect fill=\"#F4EFE6\" height=\"76\" rx=\"3\" width=\"76\" x=\"1037\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"20\" x=\"1060\" y=\"191\"></rect><rect fill=\"#E2D8C8\" height=\"22\" opacity=\".85\" width=\"22\" x=\"1048\" y=\"171\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"24\" x=\"1045\" y=\"174\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"22\" x=\"1076\" y=\"175\"></rect><rect fill=\"#ECE4D7\" height=\"76\" rx=\"3\" width=\"76\" x=\"1037\" y=\"247\"></rect><rect fill=\"#ECE4D7\" height=\"66\" rx=\"3\" width=\"76\" x=\"1037\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"17\" x=\"1052\" y=\"362\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"22\" x=\"1061\" y=\"356\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"19\" x=\"1077\" y=\"353\"></rect><rect fill=\"#F1EBE0\" height=\"56\" rx=\"3\" width=\"76\" x=\"1037\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"20\" x=\"1088\" y=\"434\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"20\" x=\"1062\" y=\"424\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"21\" x=\"1077\" y=\"444\"></rect><rect fill=\"#E2D8C8\" height=\"18\" opacity=\".85\" width=\"16\" x=\"1074\" y=\"441\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"17\" x=\"1058\" y=\"436\"></rect><rect fill=\"#ECE4D7\" height=\"56\" rx=\"3\" width=\"66\" x=\"1127\" y=\"7\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"20\" x=\"1132\" y=\"19\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"14\" x=\"1161\" y=\"42\"></rect><rect fill=\"#E2D8C8\" height=\"11\" opacity=\".85\" width=\"14\" x=\"1156\" y=\"44\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"21\" x=\"1146\" y=\"17\"></rect><rect fill=\"#E2D8C8\" height=\"12\" opacity=\".85\" width=\"17\" x=\"1140\" y=\"44\"></rect><rect fill=\"#F1EBE0\" height=\"66\" rx=\"3\" width=\"66\" x=\"1127\" y=\"77\"></rect><rect fill=\"#ECE4D7\" height=\"76\" rx=\"3\" width=\"66\" x=\"1127\" y=\"157\"></rect><rect fill=\"#E2D8C8\" height=\"14\" opacity=\".85\" width=\"14\" x=\"1145\" y=\"197\"></rect><rect fill=\"#E2D8C8\" height=\"19\" opacity=\".85\" width=\"14\" x=\"1139\" y=\"201\"></rect><rect fill=\"#F4EFE6\" height=\"76\" rx=\"3\" width=\"66\" x=\"1127\" y=\"247\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"15\" x=\"1135\" y=\"270\"></rect><rect fill=\"#E2D8C8\" height=\"16\" opacity=\".85\" width=\"22\" x=\"1155\" y=\"267\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"17\" x=\"1131\" y=\"285\"></rect><rect fill=\"#E2D8C8\" height=\"24\" opacity=\".85\" width=\"18\" x=\"1148\" y=\"271\"></rect><rect fill=\"#E2D8C8\" height=\"25\" opacity=\".85\" width=\"17\" x=\"1164\" y=\"266\"></rect><rect fill=\"#EFE8DC\" height=\"66\" rx=\"3\" width=\"66\" x=\"1127\" y=\"337\"></rect><rect fill=\"#E2D8C8\" height=\"10\" opacity=\".85\" width=\"18\" x=\"1132\" y=\"353\"></rect><rect fill=\"#E2D8C8\" height=\"20\" opacity=\".85\" width=\"21\" x=\"1157\" y=\"346\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"18\" x=\"1158\" y=\"364\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"17\" x=\"1133\" y=\"362\"></rect><rect fill=\"#E2D8C8\" height=\"15\" opacity=\".85\" width=\"20\" x=\"1156\" y=\"353\"></rect><rect fill=\"#F1EBE0\" height=\"56\" rx=\"3\" width=\"66\" x=\"1127\" y=\"417\"></rect><rect fill=\"#E2D8C8\" height=\"17\" opacity=\".85\" width=\"17\" x=\"1143\" y=\"440\"></rect><rect fill=\"#E2D8C8\" height=\"13\" opacity=\".85\" width=\"17\" x=\"1160\" y=\"435\"></rect><rect fill=\"#DCE3CD\" height=\"76\" rx=\"6\" width=\"108\" x=\"330\" y=\"247\"></rect><circle cx=\"372\" cy=\"285\" fill=\"#CBD6B8\" r=\"14\"></circle><circle cx=\"405\" cy=\"270\" fill=\"#CBD6B8\" r=\"9\"></circle><rect fill=\"#DCE3CD\" height=\"66\" rx=\"6\" width=\"108\" x=\"800\" y=\"77\"></rect><circle cx=\"840\" cy=\"110\" fill=\"#CBD6B8\" r=\"12\"></circle><path d=\"M-20 400 C 160 380, 260 440, 420 420 S 700 360, 860 400 S 1120 450, 1240 410 L1240 500 L-20 500Z\" fill=\"#D5DEDF\"></path><path d=\"M-20 400 C 160 380, 260 440, 420 420 S 700 360, 860 400 S 1120 450, 1240 410\" fill=\"none\" stroke=\"#C3CFD1\" stroke-width=\"2\"></path><path d=\"M-10 240 L1210 240\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"19\"></path><path d=\"M-10 240 L1210 240\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"16\"></path><path d=\"M560 -10 L560 490\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"19\"></path><path d=\"M560 -10 L560 490\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"16\"></path><path d=\"M-10 70 L1210 70\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"12\"></path><path d=\"M-10 70 L1210 70\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"9\"></path><path d=\"M200 -10 L200 490\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"12\"></path><path d=\"M200 -10 L200 490\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"9\"></path><path d=\"M915 -10 L915 490\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"12\"></path><path d=\"M915 -10 L915 490\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"9\"></path><path d=\"M-10 150 C 300 140, 700 170, 1210 150\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"10\"></path><path d=\"M-10 150 C 300 140, 700 170, 1210 150\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"7\"></path><path d=\"M690 -10 L690 490\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"10\"></path><path d=\"M690 -10 L690 490\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"7\"></path><path d=\"M120 490 L 560 240 L 1000 -10\" fill=\"none\" opacity=\".55\" stroke=\"#C9AF8A\" stroke-width=\"13\"></path><path d=\"M120 490 L 560 240 L 1000 -10\" fill=\"none\" stroke=\"#FBF8F2\" stroke-width=\"10\"></path><path d=\"M560 330 L560 480\" stroke=\"#FBF8F2\" stroke-width=\"16\"></path><text fill=\"#8C6A44\" font-family=\"IBM Plex Sans, Inter, sans-serif\" font-size=\"11\" letter-spacing=\".4\" opacity=\".85\" transform=\"rotate(0 70 232)\" x=\"70\" y=\"232\">Main Boulevard</text><text fill=\"#8C6A44\" font-family=\"IBM Plex Sans, Inter, sans-serif\" font-size=\"11\" letter-spacing=\".4\" opacity=\".85\" transform=\"rotate(90 575 100)\" x=\"575\" y=\"100\">Business Avenue</text><text fill=\"#8C6A44\" font-family=\"IBM Plex Sans, Inter, sans-serif\" font-size=\"11\" letter-spacing=\".4\" opacity=\".85\" transform=\"rotate(0 950 142)\" x=\"950\" y=\"142\">Harbour Road</text><text fill=\"#8C6A44\" font-family=\"IBM Plex Sans, Inter, sans-serif\" font-size=\"11\" letter-spacing=\".4\" opacity=\".85\" transform=\"rotate(0 215 62)\" x=\"215\" y=\"62\">Garden Street</text><text fill=\"#8C6A44\" font-family=\"IBM Plex Sans, Inter, sans-serif\" font-size=\"11\" letter-spacing=\".4\" opacity=\".85\" transform=\"rotate(0 350 300)\" x=\"350\" y=\"300\">Central Park</text><text fill=\"#8C6A44\" font-family=\"IBM Plex Sans, Inter, sans-serif\" font-size=\"11\" letter-spacing=\".4\" opacity=\".85\" transform=\"rotate(0 700 432)\" x=\"700\" y=\"432\">River</text>",
+      "mapTitle": "Map of the head office location (illustrative)",
+      "embedUrl": "https://maps.google.com/maps?q=24.8607,67.0011&z=15&output=embed",
+      "embedTitle": "Omnex head office location (placeholder coordinates)",
+      "card": {
+        "kicker": "Omnex Enterprises",
+        "title": "Head Office",
+        "rows": [
+          {
+            "icon": "<path d=\"M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z\"></path><circle cx=\"12\" cy=\"10\" r=\"2.5\"></circle>",
+            "label": "Office address",
+            "value": "Office 00, Sample Business Centre, Karachi, Pakistan"
+          },
+          {
+            "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 7v5l3 2\"></path>",
+            "label": "Working hours",
+            "value": "Mon – Fri, 9:00 am – 6:00 pm PKT"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "icon": "<rect height=\"16\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M3 10h18M8 3v4M16 3v4\"></path>",
+          "title": "Book a time",
+          "text": "Arrange your visit with the team in advance."
+        },
+        {
+          "icon": "<rect height=\"14\" width=\"18\" x=\"3\" y=\"5\"></rect><circle cx=\"9\" cy=\"11\" r=\"2\"></circle><path d=\"M6 16c.6-1.6 1.8-2.4 3-2.4s2.4.8 3 2.4M15 10h3M15 13h3\"></path>",
+          "title": "Bring identification",
+          "text": "Needed for site and building access."
+        },
+        {
+          "icon": "<path d=\"M3 16V12l2-5h14l2 5v4M3 16h18M3 16v2h3v-2M18 16v2h3v-2\"></path><circle cx=\"7.5\" cy=\"13\" r=\".8\"></circle><circle cx=\"16.5\" cy=\"13\" r=\".8\"></circle>",
+          "title": "Plan your arrival",
+          "text": "Parking and directions will be added with the address."
+        }
+      ]
+    },
+    {
+      "id": "routes",
+      "className": "scope apps svc-apps",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Where to Start",
+        "title": [
+          "Find the Right",
+          "Route."
+        ],
+        "intro": "Trading & Supplies and services each have their own pathway. Pick the one closest to your requirement, or send a general enquiry below."
+      },
+      "rows": [
+        {
+          "label": "Quotation",
+          "value": "Drawings, BoQ and specifications",
+          "href": "/rfq"
+        },
+        {
+          "label": "Trading & Supplies",
+          "value": "Browse categories and technical item groups",
+          "href": "/products"
+        },
+        {
+          "label": "Services",
+          "value": "Site work, contracting and facility services",
+          "href": "/services"
+        },
+        {
+          "label": "Sourcing",
+          "value": "Pakistan, import and overseas buyer sourcing",
+          "href": "/sourcing"
+        },
+        {
+          "label": "Industries",
+          "value": "Pathways for sector-specific buyers",
+          "href": "/industries"
+        },
+        {
+          "label": "About",
+          "value": "Company introduction and capabilities",
+          "href": "/about"
+        }
+      ]
+    },
+    {
+      "id": "enquiry",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "General Enquiry",
+      "title": [
+        "Send Us",
+        "a Message."
+      ],
+      "text": "Use this form for general questions, partnership or supplier enquiries and anything that is not a quotation request. For specifications, quantities, drawings or BoQs, please use the RFQ form instead.",
+      "steps": [
+        {
+          "title": "Tell us what you need",
+          "text": "A short description is enough to route your message."
+        },
+        {
+          "title": "Omnex reviews it",
+          "text": "Your message is read and passed to the relevant team."
+        },
+        {
+          "title": "We reply",
+          "text": "You receive a confirmation, then a response. No quote, stock status or timeline is promised in advance."
+        }
+      ],
+      "note": {
+        "text": "Need a quotation?",
+        "link": {
+          "label": "Go to the RFQ form",
+          "href": "/rfq"
+        }
+      },
+      "form": {
+        "formName": "contact",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Your message"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "type",
+              "label": "Enquiry topic *",
+              "kind": "select",
+              "emptyLabel": "What is this about?",
+              "options": [
+                "General enquiry",
+                "Trading & Supplies",
+                "Services & Contracting",
+                "Sourcing & Procurement",
+                "Supplier or partnership",
+                "Other"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "message",
+              "label": "Message *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "How can we help?"
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send Enquiry",
+        "successMessage": "Thank you. Your message has been received and will be reviewed by the team.",
+        "errorMessage": "Sorry, your message could not be sent. Please try again or contact us directly."
+      }
+    }
+  ]
+}

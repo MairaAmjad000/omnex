@@ -1,0 +1,2 @@
+/* scope: about, category, contact, industries, products, projects, rfq, service, services-hub, sourcing */
+:where([data-page]:not([data-page="home"])) .hero.sub-rework h1,:where([data-page]:not([data-page="home"])) .hero.sub h1 {margin-left:-.035em}

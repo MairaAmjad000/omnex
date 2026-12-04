@@ -1,0 +1,13 @@
+/* scope: about, category, contact, industries, products, projects, rfq, service, services-hub, sourcing */
+@media(min-width:761px) {
+  :where([data-page]:not([data-page="home"])) .hero.hero-rework.sub-rework,:where([data-page]:not([data-page="home"])) .hero.sub {padding-top:128px!important}
+  :where([data-page]:not([data-page="home"])) .sub-rework .crumb,:where([data-page]:not([data-page="home"])) .hero.sub .crumb {margin:0 0 20px!important}
+  :where([data-page]:not([data-page="home"])) .sub-rework h1,:where([data-page]:not([data-page="home"])) .hero.sub h1 {margin-top:0!important}
+}
+@media(max-width:760px) {
+  :where([data-page]:not([data-page="home"])) .sub-rework .crumb,:where([data-page]:not([data-page="home"])) .hero.sub .crumb {margin-bottom:16px!important}
+  :where([data-page]:not([data-page="home"])) .sub-rework h1,:where([data-page]:not([data-page="home"])) .hero.sub h1 {margin-top:0!important}
+}
+:where([data-page]:not([data-page="home"])) .band b,:where([data-page]:not([data-page="home"])) .band i {display:none!important}
+:where([data-page]:not([data-page="home"])) .hero .tag,:where([data-page]:not([data-page="home"])) .hero-rework .tag {display:none!important}
+:where([data-page]:not([data-page="home"])) .hero .tag:before,:where([data-page]:not([data-page="home"])) .hero-rework .tag:before,:where([data-page]:not([data-page="home"])) .hero.sub .tag:before {display:none!important;content:none!important;width:0!important;margin:0!important}

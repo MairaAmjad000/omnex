@@ -1,0 +1,3 @@
+/* scope: projects */
+:where([data-page="projects"]) .rq span,:where([data-page="projects"]) .evp,:where([data-page="projects"]) .rsm,:where([data-page="projects"]) .ia .g,:where([data-page="projects"]) .iac .k,:where([data-page="projects"]) .rsm * {text-transform:none!important;letter-spacing:.01em!important}
+:where([data-page="projects"]) .rq span {font-size:14px!important;font-weight:500}

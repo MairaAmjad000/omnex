@@ -1,0 +1,579 @@
+{
+  "key": "sourcing",
+  "slug": "sourcing",
+  "path": "/sourcing",
+  "seo": {
+    "title": "Sourcing & Procurement — OMNEX Enterprises",
+    "description": "Omnex sourcing and procurement: three distinct pathways for Pakistan sourcing, import sourcing and sourcing for overseas clients. Every enquiry is assessed on its own specification and feasibility."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2200&q=80",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Sourcing & Procurement"
+        }
+      ],
+      "eyebrow": "Procurement Model",
+      "titleLines": [
+        "Sourcing Beyond",
+        "Boundaries."
+      ],
+      "description": "Three distinct pathways: Pakistan sourcing, import sourcing and sourcing for overseas clients. Each enquiry is assessed on its own specification and feasibility.",
+      "ctas": [
+        {
+          "label": "Submit an RFQ",
+          "href": "/rfq"
+        },
+        {
+          "label": "Compare Pathways",
+          "href": "#pathways",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "pathways",
+      "className": "pws",
+      "type": "pathway-tabs",
+      "heading": {
+        "eyebrow": "Three Pathways",
+        "title": [
+          "Choose the Route",
+          "That Fits."
+        ],
+        "intro": "Each pathway is a separate transaction type. Pick the closest match, or send your requirement and Omnex will identify the route."
+      },
+      "ariaLabel": "Sourcing pathways",
+      "pathways": [
+        {
+          "title": "Pakistan Sourcing",
+          "summary": "Locally sourced products and services for buyers in Pakistan.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=78",
+            "alt": "Warehouse shelving with industrial items"
+          },
+          "details": [
+            {
+              "term": "Who it is for",
+              "detail": "Organisations and institutions in Pakistan"
+            },
+            {
+              "term": "Typical need",
+              "detail": "Products or services that must be sourced within Pakistan"
+            },
+            {
+              "term": "Where it is sourced",
+              "detail": "Pakistani manufacturers, distributors and service partners"
+            },
+            {
+              "term": "Omnex role",
+              "detail": "Identify suppliers, assess the specification and coordinate local purchasing"
+            },
+            {
+              "term": "Please send",
+              "detail": "Specification, quantity, delivery site and required date",
+              "wide": true
+            }
+          ],
+          "cta": {
+            "label": "Submit an RFQ",
+            "href": "/rfq?type=Pakistan%20Sourcing&location=Pakistan"
+          },
+          "text": "Locally sourced products and services for buyers in Pakistan."
+        },
+        {
+          "title": "Import Sourcing",
+          "summary": "Products sourced from international manufacturers for delivery into Pakistan.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1000&q=78",
+            "alt": "Cargo and logistics for imported goods"
+          },
+          "details": [
+            {
+              "term": "Who it is for",
+              "detail": "Pakistan-based buyers"
+            },
+            {
+              "term": "Typical need",
+              "detail": "Items not available locally, or required from an international source"
+            },
+            {
+              "term": "Where it is sourced",
+              "detail": "International manufacturers and suppliers"
+            },
+            {
+              "term": "Omnex role",
+              "detail": "Identify overseas suppliers, assess feasibility and coordinate import-related sourcing and logistics"
+            },
+            {
+              "term": "Please send",
+              "detail": "Specification, standard or brand, quantity and destination city",
+              "wide": true
+            }
+          ],
+          "cta": {
+            "label": "Submit an RFQ",
+            "href": "/rfq?type=Import%20Sourcing&location=Pakistan"
+          },
+          "text": "Products sourced from international manufacturers for delivery into Pakistan."
+        },
+        {
+          "title": "Sourcing for Overseas Clients",
+          "summary": "Procurement support for international buyers with sourcing requirements.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1000&q=78",
+            "alt": "Worker at a supplier facility"
+          },
+          "details": [
+            {
+              "term": "Who it is for",
+              "detail": "International buyers and procurement teams"
+            },
+            {
+              "term": "Typical need",
+              "detail": "Assistance sourcing products or fulfilling a procurement requirement"
+            },
+            {
+              "term": "Where it is sourced",
+              "detail": "Suppliers identified against your specification"
+            },
+            {
+              "term": "Omnex role",
+              "detail": "Supplier identification, purchasing coordination and logistics arrangements"
+            },
+            {
+              "term": "Please send",
+              "detail": "Specification, certifications, quantity, destination country and required date",
+              "wide": true
+            }
+          ],
+          "cta": {
+            "label": "Submit an RFQ",
+            "href": "/rfq?type=Sourcing%20for%20Overseas%20Clients&location=Overseas"
+          },
+          "text": "Procurement support for international buyers with sourcing requirements."
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "How It Works",
+      "title": [
+        "From Requirement",
+        "to Delivery."
+      ],
+      "text": "Omnex brings product supply, sourcing, procurement and selected services together under one commercial relationship. Every requirement is assessed for technical and commercial feasibility before a route is proposed.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "steps": [
+        {
+          "title": "Receive the requirement",
+          "text": "Item, scope, quantity, delivery location and supporting documents."
+        },
+        {
+          "title": "Assess specifications and feasibility",
+          "text": "Review the technical and commercial fit of the requirement."
+        },
+        {
+          "title": "Identify the sourcing or execution route",
+          "text": "Local procurement, import-related sourcing, overseas sourcing or a service enquiry."
+        },
+        {
+          "title": "Prepare the quotation",
+          "text": "A quotation prepared against the agreed specification and scope."
+        },
+        {
+          "title": "Coordinate supply or execution",
+          "text": "Supply, coordination or service execution proceeds according to the agreed scope."
+        }
+      ]
+    },
+    {
+      "className": "sitec",
+      "type": "icon-cards",
+      "heading": {
+        "eyebrow": "Procurement as a Service",
+        "title": [
+          "What Sourcing",
+          "Support Covers."
+        ],
+        "intro": "Support across the purchasing cycle, from reading the requirement to arranging delivery. Scope is confirmed per enquiry."
+      },
+      "gridClassName": "sc sc4",
+      "items": [
+        {
+          "icon": "<path d=\"M6 3h9l4 4v14H6z\"></path><path d=\"M14 3v5h5M9 13h7M9 17h5\"></path>",
+          "title": "RFQ and tender-led sourcing",
+          "text": "Requirements issued as RFQs or tender documents."
+        },
+        {
+          "icon": "<circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"m20 20-4-4\"></path>",
+          "title": "Requirement assessment",
+          "text": "Reading the specification and testing it for feasibility."
+        },
+        {
+          "icon": "<circle cx=\"9\" cy=\"8\" r=\"3\"></circle><path d=\"M3 20c.5-3.500 3-5.500 6-5.500s5.500 2 6 5.500M17 11l2 2 3-3.500\"></path>",
+          "title": "Supplier identification",
+          "text": "Finding suppliers that match the specification."
+        },
+        {
+          "icon": "<path d=\"M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z\"></path><circle cx=\"12\" cy=\"10\" r=\"2.500\"></circle>",
+          "title": "Local procurement",
+          "text": "Purchasing from suppliers within Pakistan."
+        },
+        {
+          "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"></path>",
+          "title": "Import-related sourcing",
+          "text": "Sourcing from international manufacturers and suppliers."
+        },
+        {
+          "icon": "<path d=\"M4 20V9l8-5 8 5v11M9 20v-6h6v6\"></path>",
+          "title": "Overseas-buyer sourcing",
+          "text": "Procurement support for international clients."
+        },
+        {
+          "icon": "<rect height=\"16\" width=\"16\" x=\"4\" y=\"4\"></rect><path d=\"m8 12 3 3 5-6\"></path>",
+          "title": "Purchasing coordination",
+          "text": "Following orders from quotation through to delivery."
+        },
+        {
+          "icon": "<path d=\"M2 7h11v10H2zM13 10h4l4 3v4h-8\"></path><circle cx=\"6.500\" cy=\"18\" r=\"1.500\"></circle><circle cx=\"17.500\" cy=\"18\" r=\"1.500\"></circle>",
+          "title": "Logistics arrangements",
+          "text": "Arranging transport and delivery to site."
+        }
+      ]
+    },
+    {
+      "className": "exps",
+      "type": "expectations",
+      "eyebrow": "What to Expect",
+      "title": [
+        "Clear Terms",
+        "of Engagement."
+      ],
+      "text": "Sourcing is only useful when it is honest about what is and is not confirmed. These principles apply to every enquiry.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "/rfq"
+      },
+      "items": [
+        {
+          "title": "Assessed before quoted",
+          "text": "Every enquiry is reviewed for technical and commercial feasibility first."
+        },
+        {
+          "title": "No stock promises",
+          "text": "Availability and lead time are confirmed per enquiry, never assumed."
+        },
+        {
+          "title": "Compliance checked",
+          "text": "Regulated, hazardous or specialist items are subject to the required approvals."
+        },
+        {
+          "title": "Accurate claims only",
+          "text": "Omnex does not claim brand authorisation or certification it cannot evidence."
+        }
+      ]
+    },
+    {
+      "className": "rel w",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Keep Exploring."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading",
+          "title": "Trading & Supplies",
+          "links": [
+            {
+              "label": "Browse sourcing categories",
+              "href": "/products"
+            },
+            {
+              "label": "Industry pathways",
+              "href": "/industries"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Services & Contracting",
+          "links": [
+            {
+              "label": "Site work and contracting",
+              "href": "/services"
+            },
+            {
+              "label": "Talk to the team",
+              "href": "/contact"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "span"
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Request for quotation",
+      "title": [
+        "Submit",
+        "an RFQ."
+      ],
+      "text": "Tell us what you need, where it is needed and by when. Drawings, BoQs and specifications help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your requirement",
+          "text": "Item or service, quantity, specification and location."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how it can be sourced or executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Your requirement"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "enquiry",
+              "label": "Enquiry type *",
+              "kind": "select",
+              "emptyLabel": "Select type",
+              "options": [
+                "Trading & Supplies",
+                "Service or contracting",
+                "Pakistan procurement",
+                "Import sourcing into Pakistan",
+                "Sourcing for an overseas buyer",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "category",
+              "label": "Category",
+              "kind": "select",
+              "emptyLabel": "Select category",
+              "options": [
+                "Electrical, electronics & automation",
+                "Mechanical, process & piping",
+                "Tools, workshop & machinery",
+                "Metals, structural & fastening",
+                "Protective coatings, paints & chemicals",
+                "Safety, PPE, fire & HSE",
+                "Industrial gases, lab & specialist equipment",
+                "IT, security & office technology",
+                "Construction & institutional items",
+                "Special industry items",
+                "Painting & protective coatings",
+                "Industrial flooring",
+                "Floor marking & safety lines",
+                "Surface preparation & restoration",
+                "Corrosion protection",
+                "Civil & facility support",
+                "Not sure"
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "item",
+              "label": "Product model, specification or service *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "e.g. 4 mm armoured cable, centrifugal pump, epoxy floor coating"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 500 m, 12 units, 800 sq m"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Delivery location or project site *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "Facility, area and city or country"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Certification or brand preference",
+              "kind": "text",
+              "full": true,
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know. For contracting work, add the substrate, approximate area, operating conditions, access restrictions and work window."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+/* scope: all pages */
+/* footer logo on a cream badge so the gold mark reads on the dark footer */
+.ft .ft-logo {display:inline-block;margin:0;padding:12px 18px;background:#fff;border-radius:20px;line-height:0}
+.ft .ft-logo img {display:block;height:112px;width:auto}
+@media(max-width:600px) {
+  .ft .ft-logo img {height:92px}
+}
+
+/* motion polish */
+.btn:active,.chip:active,.submit:active,header .menu-btn:active,.hero-rework .hero-cta .btn:active {transform:scale(.97)}
+header .menu-btn {transition:transform .16s var(--ease-out)}
+.submit:disabled {opacity:.6;cursor:default}
+.mobile-menu {opacity:0;transform:translateY(-8px);transform-origin:top;transition:opacity .14s ease,transform .14s var(--ease-out),display .14s allow-discrete}
+.mobile-menu.open {opacity:1;transform:none;transition-duration:.2s}
+#catfield,#cgroup {transition:opacity .22s var(--ease-out),transform .22s var(--ease-out),display .22s allow-discrete}
+#catfield[hidden],#cgroup[hidden] {opacity:0;transform:translateY(-6px);transition:none}
+.ok {transition:opacity .28s var(--ease-out),transform .28s var(--ease-out)}
+@starting-style {.mobile-menu.open{opacity:0;transform:translateY(-8px)}#catfield,#cgroup{opacity:0;transform:translateY(-6px)}.ok{opacity:0;transform:translateY(6px)}.ok.err{transform:none}}
+
+/* hero: modern luxury motion. Unhurried, one direction, no gimmicks. Plays once per visit. */
+.hero-rework h1 [data-split]:not(.is-split) {visibility:hidden}
+.hero-rework h1 .w {display:inline-block;white-space:nowrap}
+@keyframes heroMask {from{transform:translateY(105%)}to{transform:none}}
+@keyframes heroSettle {from{opacity:0;transform:translateY(14px)}}
+@keyframes heroCurtain {from{opacity:0;transform:scale(1.06)}}
+@keyframes heroDrift {from{transform:scale(1)}to{transform:scale(1.035) translate3d(-.6%,0,0)}}
+.hero-rework h1 .l:nth-child(1) {--ld:.3s}
+.hero-rework h1 .l:nth-child(2) {--ld:.42s}
+.hero-rework h1 .l:nth-child(3) {--ld:.54s}
+.hero-rework h1 .c {opacity:1;filter:none;transform:translateY(105%);transform-origin:50% 100%;animation:heroMask 1.2s var(--ease-out) forwards;animation-delay:calc(var(--ld,.3s) + var(--i)*7ms)}
+.hero-rework .hero-photo {will-change:transform,opacity;animation:heroCurtain 1.8s var(--ease-out) backwards,heroDrift 40s ease-in-out 1.8s infinite alternate}
+.hero-rework .tag {animation:heroSettle .9s var(--ease-out) .1s backwards}
+.hero-rework .tag:before {animation:heroLine 1.2s var(--ease-out) .25s forwards}
+.hero-rework .hero-desc {animation:heroSettle .9s var(--ease-out) .95s backwards}
+.hero-rework .hero-cta {animation:heroSettle .9s var(--ease-out) 1.1s backwards}
+.hero-rework .hero-alt {animation:heroSettle .9s var(--ease-out) 1.2s backwards}
+.hero-rework .hero-trust {animation:heroSettle .9s var(--ease-out) 1.3s backwards}
+.hero-rework .hero-cta .btn:not(.ghost):after {animation:none}
+@media(prefers-reduced-motion:reduce) {
+  .hero-rework h1 .c {transform:none}
+}
+
+/* typography: Archivo (machined grotesque, slightly extended) for display, IBM Plex Sans for text, IBM Plex Mono for spec-sheet labels */
+:root {--disp:"Archivo","IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+h1,h2,h3,.title,.brand,.big,.dp-n,.row b,.gt,.ftcta span,.hero-rework h1 {font-family:var(--disp)}
+h1,h2,h3,.title,.ftcta span,.hero-rework h1 {font-stretch:104%;letter-spacing:-.03em}
+.hero-rework h1 {font-weight:600;font-stretch:100%;letter-spacing:-.035em}
+body {font-feature-settings:"kern","liga";text-rendering:optimizeLegibility}
+@media(max-width:760px) {
+  .hero-rework h1 {font-size:clamp(28px,7.4vw,52px)}
+  .hero-rework .tag {flex-wrap:wrap;row-gap:6px;letter-spacing:.1em;font-size:11px}
+}
+
+/* hero slideshow fix: incoming slide fades in ON TOP of an opaque outgoing slide (no dark dip), drift restarts per slide */
+.hero-rework:before {z-index:2}
+.hero-rework .hero-wrap {z-index:3}
+.hero-rework .hero-photo {z-index:0;transition:opacity 1.6s ease}
+.hero-rework .hero-photo.is-top {z-index:1}
+.hero-rework .hero-photo.is-off {opacity:0;visibility:hidden;animation:none;transition:opacity 1.6s ease,visibility 0s linear 1.7s}
+.hero-rework .hero-photo:not(.is-off) {animation:heroCurtain 1.8s var(--ease-out) backwards,heroDrift 14s ease-in-out 1.8s infinite alternate}
+
+/* Pakistan Sourcing card: ivory text on bronze for legibility (stacked/mobile card layout) */
+@media(max-width:980px),(prefers-reduced-motion:reduce) {
+  .ci[data-l="Pakistan"],.ci[data-l="Pakistan"] h3,.ci[data-l="Pakistan"] p,.ci[data-l="Pakistan"] .tag,.ci[data-l="Pakistan"] .ci-tags li,.ci[data-l="Pakistan"] .go,.ci[data-l="Pakistan"] .n {color:var(--ivory)}
+  .ci[data-l="Pakistan"] p {opacity:1}
+  .ci[data-l="Pakistan"] .ci-tags li {opacity:.95}
+}
+
+/* Products card: solid charcoal text at full strength on gold (stacked/mobile card layout) */
+@media(max-width:980px),(prefers-reduced-motion:reduce) {
+  .ci[data-l="Trading & Supply"],.ci[data-l="Trading & Supply"] h3,.ci[data-l="Trading & Supply"] p,.ci[data-l="Trading & Supply"] .tag,.ci[data-l="Trading & Supply"] .ci-tags li,.ci[data-l="Trading & Supply"] .go,.ci[data-l="Trading & Supply"] .n {color:var(--charcoal)}
+  .ci[data-l="Trading & Supply"] p,.ci[data-l="Trading & Supply"] .ci-top,.ci[data-l="Trading & Supply"] .tag {opacity:1}
+  .ci[data-l="Trading & Supply"] p {font-weight:500}
+  .ci[data-l="Trading & Supply"] .ci-tags li {opacity:1;font-weight:600;border-color:var(--charcoal)}
+}
+
+/* hero: new opening (diagonal-free wipe + zoom settle) and fast slide changes */
+@keyframes heroWipe {from{clip-path:inset(0 0 0 100%);transform:scale(1.2)}to{clip-path:inset(0 0 0 0)}}
+.hero-rework .hero-photo {transition:opacity .2s ease}
+.hero-rework .hero-photo.is-off {transition:opacity .2s ease,visibility 0s linear 1.4s}
+.hero-rework .hero-photo:not(.is-off) {animation:none}
+.hero-rework .hero-photo.sw:not(.is-off) {animation:heroWipe 1s cubic-bezier(.77,0,.18,1) backwards,heroDrift 8s ease-in-out 1s infinite alternate}
+
+/* standard vertical rhythm: every content section uses the same top/bottom padding */
+:root {--section-y:clamp(36px,4.5vw,60px)}
+section:not(.hero),.rfq,.co,.proj,.cats,.sourcing,.ind,.svc,.contact,.about {padding-top:var(--section-y);padding-bottom:var(--section-y)}
+.form,.rfq .form {box-shadow:none}
+.ft>div:first-child p {margin-top:0}
+
+/* hero slideshow: no animation, images switch instantly and stay still */
+.hero-rework .hero-photo,.hero-rework .hero-photo:not(.is-off),.hero-rework .hero-photo.sw:not(.is-off),.hero-rework .hero-photo.is-off {animation:none!important;transition:none!important;will-change:auto}
+
+/* standard section headings: compact, industry-style scale */
+h2.title,.about .title,.svc .title,.rfq .title,.contact .title {font-size:clamp(32px,3.7vw,54px)!important;line-height:1.15!important;letter-spacing:-.025em!important;font-weight:600;margin-top:12px;margin-bottom:16px}
+.rfq .title,.contact .title {margin:12px 0 16px!important}
+.ftcta span {font-size:clamp(26px,3.4vw,46px);line-height:1.1;letter-spacing:-.03em}
+.ftcta i {width:clamp(48px,5vw,72px);height:clamp(48px,5vw,72px);font-size:clamp(20px,2.4vw,32px)}
+.intro,.svc-head>p,.sticky p,.rfq-copy p,.contact-p {font-size:16px}
+.ftcta i {border-radius:50%!important}
+
+/* simple flat section edges: no rounded notches */
+.about:before,.svc:before,.edge:before {display:none!important}
+footer:before,footer:after {display:none!important}
+
+/* ===== consistent hover + focus states ===== */
+a,button,.btn,.chip,.submit,.field input,.field select,.field textarea,.co-card,.proj-card,.rt,.cat,.row,.sv-row,.ci,.ci-tags li,.consent {transition-property:color,background-color,border-color,box-shadow,transform,opacity,padding;transition-duration:.25s;transition-timing-function:ease}
+a[href],button,.btn,.chip,.submit,.sv-row,.row,.cat,.rt,.go,select,input[type=file],input[type=checkbox],label.consent {cursor:pointer}
+:focus-visible {outline:2px solid #BFA173;outline-offset:3px}
+.rfq :focus-visible,.dp :focus-visible,.co :focus-visible,.proj :focus-visible,.cats :focus-visible,.ind :focus-visible,.contact :focus-visible {outline-color:#192932}
+@media (hover:hover) and (pointer:fine) {
+  .brand:hover img {opacity:.8}
+  .btn:hover,.submit:hover {transform:translateY(-2px)}
+  .btn:active,.submit:active {transform:translateY(0)}
+  .co-card:hover,.proj-card:hover,.co-card[data-r].in:hover,.proj-card[data-r].in:hover {transform:translateY(-5px)!important;border-color:#BFA173}
+  .go:hover {color:#BFA173}
+  .go:hover i {transform:translate(3px,-3px)}
+  .ft a {transition:color .25s,transform .25s}
+  .ft a:hover {color:#D7AA7F;transform:translateX(4px)}
+  .fb a:hover {color:#D7AA7F}
+  .mobile-menu a:hover {color:#BFA173;padding-left:8px}
+  .contact-grid a:not(.btn):hover,.hero-alt a:hover,.ftcta:hover {text-decoration:none}
+  .contact-grid a:not(.btn):hover {color:#BFA173}
+  .field input:hover,.field select:hover,.field textarea:hover {border-color:#BFA173}
+  .consent:hover {color:#192932}
+  .stp button:hover {transform:translateY(-2px)}
+  .cat:hover .cat-img img {scale:1.08}
+}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible {outline:none;border-color:#192932;box-shadow:0 0 0 4px rgba(191,161,115,.35)}
+
+/* no shadows or gradients on hover */
+:hover,:hover:before,:hover:after {box-shadow:none!important}
+.btn:hover,.submit:hover,.chip:hover,.cat:hover,.co-card:hover,.proj-card:hover,.rt:hover,.sv-row:hover {background-image:none!important}
+.cat:hover .n {color:#D7AA7F;opacity:1}
+
+/* services list: hover looks the same as the selected row */
+.sv-row:hover {background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.sv-row:hover i {color:var(--gold);opacity:1}
+.sv-row:hover em {opacity:.7}
+
+/* darker bronze for small labels on light backgrounds (legibility) */
+.row i,.co .tag,.cats .tag,.ind .tag,.proj .tag,.sourcing .tag,.rfq .tag,.contact .tag,.proj-card span,.cat .n,.sv-row:not(.on):not(:hover) i {color:#7A4E22}
+.cat .n {opacity:.9}
+.cat:hover .n {color:#D7AA7F;opacity:1}
+.row:hover i {color:#192932}
+
+/* non-clickable tag pills: normal arrow cursor, no text I-beam */
+.ci-tags li,.ci-tags,#dpl li,.sv-body li,.tag,.hero-trust *,.hero-bottom span {cursor:default;user-select:none;-webkit-user-select:none}
+
+/* pill hover states */
+.ci-tags li {transition:background-color .25s,color .25s,border-color .25s}
+.ci .ci-tags li:hover,.ci[data-l] .ci-tags li:hover {background:#192932;border-color:#192932;color:#F6F3EC;opacity:1}
+.sv-body li,#dpl li {transition:background-color .25s,color .25s,border-color .25s}
+.sv-body li:hover,#dpl li:hover {background:#F6F3EC;border-color:#F6F3EC;color:#192932}
+
+/* ===== Lenis + GSAP ===== */
+html.lenis,html.lenis body {height:auto}
+.lenis.lenis-smooth {scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent] {overscroll-behavior:contain}
+.lenis.lenis-stopped {overflow:hidden}
+
+/* GSAP drives these entrances (only when the libraries loaded) */
+.gs [data-r]:not(.gs-done) {transition:none!important}
+.gs .hero-rework .tag,.gs .hero-rework .hero-desc,.gs .hero-rework .hero-cta,.gs .hero-rework .hero-alt,.gs .hero-rework .hero-trust,.gs .hero-rework .hero-bottom,.gs .hero-rework .hero-bottom>*,.gs .hero-rework h1 .c {animation:none!important}
+
+/* snappy button hover (no lag) */
+.btn,.submit,header .btn,header .nav>.btn {transition:background-color .15s ease-out,color .15s ease-out,border-color .15s ease-out,transform .15s ease-out!important;transition-delay:0s!important}
+.btn i {display:inline-block;transition:transform .15s ease-out}
+header .navlinks a {transition:color .15s ease-out}
+#bar {display:none!important}

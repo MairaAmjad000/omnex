@@ -1,0 +1,72 @@
+/* scope: services-hub, sourcing */
+:where([data-page="services-hub"],[data-page="sourcing"]) .about {background:var(--ink);color:var(--paper)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about .grid {display:grid;grid-template-columns:.9fr 1.1fr;gap:90px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .sticky {position:sticky;top:130px;align-self:start}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about .title {font-size:clamp(36px,4.6vw,68px)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about .sticky p {color:#E6DED3;font-size:17px;max-width:440px;margin:26px 0 34px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .steps {position:relative;padding-left:56px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .steps:before,:where([data-page="services-hub"],[data-page="sourcing"]) .steps .fill {content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .steps .fill {background:var(--lime);transform:scaleY(var(--p,0));transform-origin:top;bottom:8px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step {position:relative;padding:0 0 78px;opacity:.28;transition:opacity .5s}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step:last-child {padding-bottom:0}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step.on {opacity:1}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step:before {content:"";position:absolute;left:-52px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--ink);border:2px solid var(--line);transition:background-color .3s ease,border-color .3s ease}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step.on:before {background:var(--lime);border-color:var(--lime);box-shadow:none}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step b {font:400 13px var(--mono);color:var(--lime)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step h3 {font-size:clamp(26px,2.8vw,40px);margin:8px 0 10px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step p {color:#E6DED3;max-width:420px}
+@media(max-width:900px) {
+  :where([data-page="services-hub"],[data-page="sourcing"]) .navlinks {display:none}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .menu-btn {display:block}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .nav .btn {margin-left:auto}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .mobile-menu.open {display:flex;flex-direction:column;background:var(--ink);padding:10px 32px 24px}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .mobile-menu a {padding:14px 0;border-bottom:1px solid var(--line);color:var(--paper)}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .hero-grid {grid-template-columns:1fr}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .svc-head {flex-direction:column;align-items:flex-start;gap:24px;margin-bottom:40px}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .sx {grid-template-columns:1fr}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .dp {min-height:0}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .about .grid,:where([data-page="services-hub"],[data-page="sourcing"]) .rfq-grid {grid-template-columns:1fr;gap:40px}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .sticky {position:static}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .routes {flex-direction:column;height:auto}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .rt,:where([data-page="services-hub"],[data-page="sourcing"]) .rt.on {flex:none;min-height:260px}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .rt .more {opacity:1;transform:none}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .indl {grid-template-columns:1fr}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .ft {grid-template-columns:1fr 1fr}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .ft>div:first-child {grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce) {
+  :where([data-page="services-hub"],[data-page="sourcing"]) {scroll-behavior:auto}
+  :where([data-page="services-hub"],[data-page="sourcing"]) *,:where([data-page="services-hub"],[data-page="sourcing"]) *:before,:where([data-page="services-hub"],[data-page="sourcing"]) *:after {animation:none!important;transition-property:opacity,color,background-color,border-color!important;transition-duration:.15s!important;transition-delay:0s!important;transition-timing-function:ease!important}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .hero h1 .c {transform:none}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .js [data-r] {opacity:1;transform:none}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .step {opacity:1}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .sec .lay {opacity:1;transform:none}
+}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about .title,:where([data-page="services-hub"],[data-page="sourcing"]) .svc .title {letter-spacing:-.06em}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about,:where([data-page="services-hub"],[data-page="sourcing"]) .svc {position:relative}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about:before,:where([data-page="services-hub"],[data-page="sourcing"]) .svc:before {content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(62%,860px);height:34px;border-radius:0 0 28px 28px;z-index:3}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about:before {background:var(--paper)}
+@media(max-width:600px) {
+  :where([data-page="services-hub"],[data-page="sourcing"]) .edge:before,:where([data-page="services-hub"],[data-page="sourcing"]) .about:before,:where([data-page="services-hub"],[data-page="sourcing"]) .svc:before,:where([data-page="services-hub"],[data-page="sourcing"]) footer:before {width:80%;height:24px}
+  :where([data-page="services-hub"],[data-page="sourcing"]) .ticker {padding-top:56px}
+}
+:where([data-page="services-hub"],[data-page="sourcing"]) .dark .tag,:where([data-page="services-hub"],[data-page="sourcing"]) .hero .tag,:where([data-page="services-hub"],[data-page="sourcing"]) .about .tag,:where([data-page="services-hub"],[data-page="sourcing"]) .svc .tag {color:var(--lime);opacity:1}
+:where([data-page="services-hub"],[data-page="sourcing"]) .ci .n,:where([data-page="services-hub"],[data-page="sourcing"]) .row i,:where([data-page="services-hub"],[data-page="sourcing"]) .step b,:where([data-page="services-hub"],[data-page="sourcing"]) .dp li i {color:var(--moss)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step b {color:var(--lime)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about:before {background:#E6DED3}
+:where([data-page="services-hub"],[data-page="sourcing"]) .hero .tag,:where([data-page="services-hub"],[data-page="sourcing"]) .about .tag,:where([data-page="services-hub"],[data-page="sourcing"]) .svc .tag,:where([data-page="services-hub"],[data-page="sourcing"]) .dark .tag {color:var(--orange);opacity:1}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step b {color:var(--orange)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step.on:before {background:var(--orange);border-color:var(--orange);box-shadow:none}
+:where([data-page="services-hub"],[data-page="sourcing"]) .steps .fill {background:var(--orange)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about,:where([data-page="services-hub"],[data-page="sourcing"]) .ind,:where([data-page="services-hub"],[data-page="sourcing"]) .rfq {background:#FFFFFF;color:var(--charcoal)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about:before,:where([data-page="services-hub"],[data-page="sourcing"]) .svc:before {display:none}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about .sticky p,:where([data-page="services-hub"],[data-page="sourcing"]) .step p,:where([data-page="services-hub"],[data-page="sourcing"]) .svc-head p,:where([data-page="services-hub"],[data-page="sourcing"]) .rfq-copy p,:where([data-page="services-hub"],[data-page="sourcing"]) .contact-p,:where([data-page="services-hub"],[data-page="sourcing"]) .cat p,:where([data-page="services-hub"],[data-page="sourcing"]) .nx span,:where([data-page="services-hub"],[data-page="sourcing"]) .field small {color:var(--body)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step:before {background:#FFFFFF;border-color:var(--bronze)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .steps:before {background:rgba(170,118,73,.35)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step b {color:var(--charcoal)}
+:where([data-page="services-hub"],[data-page="sourcing"]) .step.on:before {background:var(--gold);border-color:var(--gold);box-shadow:none}
+:where([data-page="services-hub"],[data-page="sourcing"]) .steps .fill {background:var(--gold)}
+:where([data-page="services-hub"],[data-page="sourcing"]) section:not(.hero),:where([data-page="services-hub"],[data-page="sourcing"]) .rfq,:where([data-page="services-hub"],[data-page="sourcing"]) .co,:where([data-page="services-hub"],[data-page="sourcing"]) .proj,:where([data-page="services-hub"],[data-page="sourcing"]) .cats,:where([data-page="services-hub"],[data-page="sourcing"]) .sourcing,:where([data-page="services-hub"],[data-page="sourcing"]) .ind,:where([data-page="services-hub"],[data-page="sourcing"]) .svc,:where([data-page="services-hub"],[data-page="sourcing"]) .contact,:where([data-page="services-hub"],[data-page="sourcing"]) .about {padding-top:var(--section-y);padding-bottom:var(--section-y)}
+:where([data-page="services-hub"],[data-page="sourcing"]) h2.title,:where([data-page="services-hub"],[data-page="sourcing"]) .about .title,:where([data-page="services-hub"],[data-page="sourcing"]) .svc .title,:where([data-page="services-hub"],[data-page="sourcing"]) .rfq .title,:where([data-page="services-hub"],[data-page="sourcing"]) .contact .title {font-size:clamp(32px,3.7vw,54px)!important;line-height:1.15!important;letter-spacing:-.025em!important;font-weight:600;margin-top:12px;margin-bottom:16px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .intro,:where([data-page="services-hub"],[data-page="sourcing"]) .svc-head>p,:where([data-page="services-hub"],[data-page="sourcing"]) .sticky p,:where([data-page="services-hub"],[data-page="sourcing"]) .rfq-copy p,:where([data-page="services-hub"],[data-page="sourcing"]) .contact-p {font-size:16px}
+:where([data-page="services-hub"],[data-page="sourcing"]) .about:before,:where([data-page="services-hub"],[data-page="sourcing"]) .svc:before,:where([data-page="services-hub"],[data-page="sourcing"]) .edge:before {display:none!important}

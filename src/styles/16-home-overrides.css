@@ -1,0 +1,3 @@
+/* scope: home */
+:where([data-page="home"]) .band b,:where([data-page="home"]) .band i {display:none!important}
+:where([data-page="home"]) .hero .tag:before,:where([data-page="home"]) .hero-rework .tag:before,:where([data-page="home"]) .hero.sub .tag:before {display:none!important;content:none!important;width:0!important;margin:0!important}

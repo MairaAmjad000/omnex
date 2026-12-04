@@ -1,0 +1,378 @@
+{
+  "key": "rfq",
+  "slug": "rfq",
+  "path": "/rfq",
+  "seo": {
+    "title": "Submit an RFQ — OMNEX Enterprises",
+    "description": "Submit a request for quotation to OMNEX Enterprises: product or service, specification, quantity, delivery location, and BoQ or drawings. Every RFQ is reviewed for technical and commercial feasibility."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=2200&q=80",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Submit an RFQ"
+        }
+      ],
+      "eyebrow": "Submit an RFQ",
+      "titleLines": [
+        "Tell Us What",
+        "You Need."
+      ],
+      "description": "Share the specification, quantity, delivery location and any BoQ or drawings. Omnex assesses feasibility and identifies the right sourcing or execution route before quoting.",
+      "ctas": [
+        {
+          "label": "Start Your RFQ",
+          "href": "#rfq"
+        },
+        {
+          "label": "Contact the Team",
+          "href": "/contact",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfqp",
+      "type": "rfq-page",
+      "eyebrow": "Before You Submit",
+      "title": [
+        "What Helps Us",
+        "Respond Faster."
+      ],
+      "checklist": [
+        "Item, model, size or standard, or the site scope",
+        "Quantity and unit of measure",
+        "Delivery or project site location",
+        "Required date, if there is one",
+        "BoQ, drawings, datasheets or photos"
+      ],
+      "steps": [
+        {
+          "title": "Describe your requirement",
+          "text": "Specification, quantity, location and any supporting files."
+        },
+        {
+          "title": "Omnex assesses it",
+          "text": "Technical and commercial feasibility is reviewed for each RFQ."
+        },
+        {
+          "title": "Quotation prepared",
+          "text": "The sourcing or execution route is identified and a quotation follows."
+        }
+      ],
+      "notice": {
+        "title": "No automatic quote",
+        "text": "Omnex does not promise a quotation, stock status or turnaround in advance. You will receive a confirmation, then a reply from the team."
+      },
+      "contactNote": {
+        "text": "Prefer to talk first?",
+        "link": {
+          "label": "Go to Contact",
+          "href": "/contact"
+        }
+      },
+      "form": {
+        "formName": "rfq",
+        "typeLegend": "What do you need?",
+        "types": [
+          {
+            "value": "Trading & Supplies",
+            "title": "Trading & Supplies",
+            "text": "Industrial and commercial items to source",
+            "span": 2
+          },
+          {
+            "value": "Services & Contracting",
+            "title": "Services & Contracting",
+            "text": "Site work, coatings, flooring and facility services",
+            "span": 2
+          },
+          {
+            "value": "Pakistan Sourcing",
+            "title": "Pakistan Sourcing",
+            "text": "Procurement from suppliers within Pakistan",
+            "span": 2
+          },
+          {
+            "value": "Import Sourcing",
+            "title": "Import Sourcing",
+            "text": "Sourcing for import into Pakistan",
+            "span": 3
+          },
+          {
+            "value": "Sourcing for Overseas Clients",
+            "title": "Sourcing for Overseas Clients",
+            "text": "Procurement on behalf of buyers outside Pakistan",
+            "span": 3
+          }
+        ],
+        "fieldsets": [
+          {
+            "legend": "Your details",
+            "items": [
+              {
+                "kind": "field",
+                "field": {
+                  "id": "name",
+                  "label": "Name *",
+                  "kind": "text",
+                  "required": true,
+                  "autoComplete": "name"
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "company",
+                  "label": "Company or organisation",
+                  "kind": "text",
+                  "autoComplete": "organization"
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "email",
+                  "label": "Email *",
+                  "kind": "email",
+                  "required": true,
+                  "autoComplete": "email",
+                  "placeholder": "name@company.com"
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "phone",
+                  "label": "Phone or WhatsApp",
+                  "kind": "tel",
+                  "autoComplete": "tel",
+                  "placeholder": "+92 ..."
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "location",
+                  "label": "Buyer location *",
+                  "kind": "select",
+                  "emptyLabel": "Select location",
+                  "optionsRef": "locations",
+                  "required": true,
+                  "full": true
+                }
+              }
+            ]
+          },
+          {
+            "legend": "Your requirement",
+            "items": [
+              {
+                "kind": "field",
+                "field": {
+                  "id": "category",
+                  "label": "Product category",
+                  "kind": "select",
+                  "emptyLabel": "Select category",
+                  "options": [
+                    "Electrical, Electronics & Automation",
+                    "Mechanical, Process & Piping",
+                    "Tools, Workshop & Machinery",
+                    "Metals, Structural & Fastening",
+                    "Protective Coatings, Paints & Chemicals",
+                    "Safety, PPE, Fire & Emergency / HSE",
+                    "Industrial Gases, Lab & Specialist Equipment",
+                    "IT, Security & Office Technology",
+                    "Construction & Institutional Items",
+                    "Special Industry Items",
+                    "Other business requirements"
+                  ],
+                  "full": true,
+                  "wrapperId": "catfield",
+                  "showWhen": {
+                    "field": "type",
+                    "equals": "Services & Contracting",
+                    "negate": true
+                  }
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "model",
+                  "label": "Product model or part number",
+                  "kind": "text",
+                  "full": true,
+                  "placeholder": "Brand, model, size, grade or part number",
+                  "wrapperId": "modelfield",
+                  "showWhen": {
+                    "field": "type",
+                    "equals": "Services & Contracting",
+                    "negate": true
+                  }
+                }
+              },
+              {
+                "kind": "group",
+                "id": "cgroup",
+                "showWhen": {
+                  "field": "type",
+                  "equals": "Services & Contracting"
+                },
+                "items": [
+                  {
+                    "kind": "field",
+                    "field": {
+                      "id": "siteaddr",
+                      "label": "Facility or site address",
+                      "kind": "text",
+                      "full": true,
+                      "placeholder": "Facility name, area and city"
+                    }
+                  },
+                  {
+                    "kind": "field",
+                    "field": {
+                      "id": "substrate",
+                      "label": "Substrate or surface",
+                      "kind": "text",
+                      "placeholder": "e.g. concrete floor, steel structure"
+                    }
+                  },
+                  {
+                    "kind": "field",
+                    "field": {
+                      "id": "area",
+                      "label": "Approximate area",
+                      "kind": "text",
+                      "placeholder": "e.g. 1,200 sq ft"
+                    }
+                  },
+                  {
+                    "kind": "field",
+                    "field": {
+                      "id": "conditions",
+                      "label": "Operating conditions",
+                      "kind": "text",
+                      "placeholder": "e.g. forklift traffic, chemical exposure"
+                    }
+                  },
+                  {
+                    "kind": "field",
+                    "field": {
+                      "id": "window",
+                      "label": "Preferred work window",
+                      "kind": "text",
+                      "placeholder": "e.g. weekends, night shift"
+                    }
+                  },
+                  {
+                    "kind": "field",
+                    "field": {
+                      "id": "access",
+                      "label": "Access restrictions and safety requirements",
+                      "kind": "textarea",
+                      "full": true,
+                      "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+                    }
+                  }
+                ]
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "spec",
+                  "label": "Specification or scope *",
+                  "kind": "textarea",
+                  "required": true,
+                  "full": true,
+                  "placeholder": "Describe the item, specification, standard or project scope"
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "quantity",
+                  "label": "Quantity and unit",
+                  "kind": "text",
+                  "placeholder": "e.g. 500 metres"
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "brand",
+                  "label": "Certification or brand preference",
+                  "kind": "text",
+                  "placeholder": "e.g. IEC / ISO standard, equivalents accepted"
+                }
+              }
+            ]
+          },
+          {
+            "legend": "Delivery and timing",
+            "items": [
+              {
+                "kind": "field",
+                "field": {
+                  "id": "delivery",
+                  "label": "Delivery or project location",
+                  "kind": "text",
+                  "placeholder": "City, site or destination country"
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "deadline",
+                  "label": "Required date",
+                  "kind": "date"
+                }
+              }
+            ]
+          },
+          {
+            "legend": "Attachments and notes",
+            "items": [
+              {
+                "kind": "field",
+                "field": {
+                  "kind": "dropzone",
+                  "id": "files",
+                  "label": "BoQ, drawings or photos",
+                  "title": "Choose files",
+                  "hint": "or drag and drop here. PDF, Word, Excel, DWG or images, up to 10 MB each.",
+                  "accept": ".pdf,.doc,.docx,.xls,.xlsx,.csv,.dwg,.dxf,.jpg,.jpeg,.png,.zip",
+                  "help": "Files are used only to assess your enquiry.",
+                  "full": true
+                }
+              },
+              {
+                "kind": "field",
+                "field": {
+                  "id": "notes",
+                  "label": "Additional notes",
+                  "kind": "textarea",
+                  "full": true,
+                  "placeholder": "Anything else that helps us assess the requirement"
+                }
+              }
+            ]
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Submit RFQ",
+        "hint": "Fields marked * are required.",
+        "successMessage": "Thank you. Your RFQ has been received and will be reviewed against its specification and feasibility. No quote or stock status is promised.",
+        "errorMessage": "Sorry, your RFQ could not be sent. Please try again or contact us directly."
+      }
+    }
+  ]
+}

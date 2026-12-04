@@ -1,0 +1,818 @@
+{
+  "key": "about",
+  "slug": "about",
+  "path": "/about",
+  "seo": {
+    "title": "About — OMNEX Enterprises",
+    "description": "About OMNEX Enterprises: a Pakistan-based industrial procurement, sourcing and selected contracting business. Sourcing, procurement and services under one umbrella."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.unsplash.com/photo-1785257272547-f8dd0b6aa3f5?auto=format&fit=crop&w=2200&q=80",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "About"
+        }
+      ],
+      "eyebrow": "About Omnex",
+      "titleLines": [
+        "Industrial supply,",
+        "sourcing & contracting."
+      ],
+      "description": "Industrial procurement, technical sourcing and selected contracting from Pakistan, assessed against your specification and route.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq"
+        },
+        {
+          "label": "Explore capabilities",
+          "href": "#umbrella",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "className": "ab-intro",
+      "type": "about-intro",
+      "eyebrow": "Who Omnex is",
+      "lead": {
+        "before": "Omnex brings industrial procurement, technical sourcing and selected contracting services together, so a buyer can ",
+        "strong": "bring one requirement to one place."
+      },
+      "sub": "That breadth is a range of requirements Omnex can assess and source. Omnex does not sell from stock, manufacture the items, or carry out every service in-house. What a buyer gets is a clear answer on whether the requirement can be met, and by which route.",
+      "images": [
+        {
+          "src": "https://images.unsplash.com/photo-1781157076377-3c17f8c365ee?auto=format&fit=crop&w=1200&q=80",
+          "alt": "Blue painted structural steel beams against the sky"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1772164521270-cbb6ff895111?auto=format&fit=crop&w=900&q=80",
+          "alt": "Workers painting a large wall from a lift"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=700&q=80",
+          "alt": "Worker using an angle grinder on metal"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+          "alt": "Construction worker inspecting a metal grate"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=700&q=80",
+          "alt": "Worker smoothing a concrete slab with a trowel"
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "className": "ab-profile",
+      "type": "about-profile",
+      "items": [
+        {
+          "term": "Based in",
+          "detail": "Pakistan"
+        },
+        {
+          "term": "Works with",
+          "detail": "Private industry, public institutions and government procurement"
+        },
+        {
+          "term": "Covers",
+          "detail": "Industrial procurement, technical sourcing and selected contracting"
+        },
+        {
+          "term": "Approach",
+          "detail": "Every requirement is assessed on its own specification, route and feasibility"
+        },
+        {
+          "term": "Enquiries",
+          "detail": "Through a detailed RFQ, with drawings, BoQ and specifications where available"
+        }
+      ]
+    },
+    {
+      "id": "umbrella",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Under one umbrella",
+        "title": [
+          "Five ways to",
+          "work with Omnex."
+        ],
+        "intro": "Trading & Supplies and services have separate entry points, and sourcing is split by where the supplier and the buyer are."
+      },
+      "items": [
+        {
+          "title": "Trading & Supplies",
+          "text": "Electrical, mechanical, tools, metals, coatings, safety and more, sourced against your specification.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1781157076377-3c17f8c365ee?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Blue painted structural steel beams against the sky"
+          },
+          "href": "/products",
+          "actionLabel": "Browse categories"
+        },
+        {
+          "title": "Services & contracting",
+          "text": "Painting, flooring, surface preparation and selected facility services, within service-area and qualification limits.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1772164521270-cbb6ff895111?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Workers painting a large wall from a lift"
+          },
+          "href": "/services",
+          "actionLabel": "View services"
+        },
+        {
+          "title": "Pakistan sourcing",
+          "text": "Local procurement and RFQ or tender-led sourcing from suppliers in Pakistan.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          },
+          "href": "/sourcing",
+          "actionLabel": "See the route"
+        },
+        {
+          "title": "Import sourcing",
+          "text": "Items sourced from outside Pakistan for import, subject to regulatory and approval checks.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1000&q=80",
+            "alt": ""
+          },
+          "href": "/sourcing",
+          "actionLabel": "See the route"
+        },
+        {
+          "title": "Sourcing for overseas clients",
+          "text": "Requirements from international buyers, handled separately from imports into Pakistan.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1000&q=80",
+            "alt": ""
+          },
+          "href": "/sourcing",
+          "actionLabel": "See the route"
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "className": "ab-honest",
+      "type": "about-standards",
+      "heading": {
+        "eyebrow": "Our standard",
+        "title": [
+          "Clear about what",
+          "we do and don’t claim."
+        ],
+        "intro": "A listed category is a sourcing route to assess, not a statement of stock. Public claims are published only when they can be supported."
+      },
+      "yes": {
+        "title": "What Omnex does",
+        "items": [
+          "Reviews each requirement against its own specification, site and feasibility.",
+          "Identifies the sourcing or execution route and states it in the response.",
+          "Checks technical and commercial fit before quoting.",
+          "Offers specialist work only where qualified resources exist.",
+          "Publishes credentials, references and project evidence only after verification."
+        ]
+      },
+      "no": {
+        "title": "What Omnex does not claim",
+        "items": [
+          "That Omnex sells from stock or holds any of the listed items.",
+          "That Omnex manufactures the products it sources.",
+          "That every service is carried out in-house.",
+          "Authorised-dealer, certified, ISO-compliant or approved-vendor status without supporting evidence.",
+          "Clients, ratings or testimonials that have not been confirmed."
+        ]
+      }
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "How It Works",
+      "title": [
+        "From Requirement",
+        "to Delivery."
+      ],
+      "text": "Omnex brings product supply, sourcing, procurement and selected services together under one commercial relationship. Every requirement is assessed for technical and commercial feasibility before a route is proposed.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "steps": [
+        {
+          "title": "Receive the requirement",
+          "text": "Item, scope, quantity, delivery location and supporting documents."
+        },
+        {
+          "title": "Assess specifications and feasibility",
+          "text": "Review the technical and commercial fit of the requirement."
+        },
+        {
+          "title": "Identify the sourcing or execution route",
+          "text": "Local procurement, import-related sourcing, overseas sourcing or a service enquiry."
+        },
+        {
+          "title": "Prepare the quotation",
+          "text": "A quotation prepared against the agreed specification and scope."
+        },
+        {
+          "title": "Coordinate supply or execution",
+          "text": "Supply, coordination or service execution proceeds according to the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "routes",
+      "className": "ab-routes",
+      "type": "about-routes",
+      "heading": {
+        "eyebrow": "Sourcing & procurement",
+        "title": [
+          "Three routes,",
+          "kept separate."
+        ],
+        "intro": "Local procurement, imports and overseas-buyer sourcing are different transactions. Omnex describes and handles them separately."
+      },
+      "routes": [
+        {
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=900&q=80",
+            "alt": "Construction worker on a Pakistan project site"
+          },
+          "title": "Pakistan procurement",
+          "text": "Sourcing from suppliers in Pakistan for buyers in Pakistan, including tender-led requirements.",
+          "bullets": [
+            "RFQ and tender-led sourcing",
+            "Supplier identification",
+            "Purchasing coordination"
+          ],
+          "link": {
+            "label": "Sourcing & procurement",
+            "href": "/sourcing"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80",
+            "alt": "Shipping containers stacked at a port for import cargo"
+          },
+          "title": "Imports into Pakistan",
+          "text": "Items sourced from outside Pakistan for import, where sourcing and the required approvals are feasible.",
+          "bullets": [
+            "Import-related sourcing",
+            "Regulatory and approval checks",
+            "Logistics arrangements"
+          ],
+          "link": {
+            "label": "Sourcing & procurement",
+            "href": "/sourcing"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=80",
+            "alt": "Industrial supply and export logistics"
+          },
+          "title": "Sourcing for overseas buyers",
+          "text": "Requirement assessment and sourcing in Pakistan for international clients, separate from imports.",
+          "bullets": [
+            "Requirement assessment",
+            "Supplier identification",
+            "Purchasing and logistics coordination"
+          ],
+          "link": {
+            "label": "Sourcing & procurement",
+            "href": "/sourcing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Coverage",
+        "title": [
+          "What Omnex can",
+          "be asked to assess."
+        ],
+        "intro": "This is a planning range, not a claim of stock, authorisations or availability. Detailed pages are published once each category is verified."
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "Product groups",
+          "links": [
+            {
+              "label": "Electrical, electronics & automation",
+              "href": "/products"
+            },
+            {
+              "label": "Mechanical, process & piping",
+              "href": "/products"
+            },
+            {
+              "label": "Tools, workshop & machinery",
+              "href": "/products"
+            },
+            {
+              "label": "Metals, structural & fastening",
+              "href": "/products"
+            },
+            {
+              "label": "Protective coatings, paints & chemicals",
+              "href": "/products"
+            },
+            {
+              "label": "Safety, PPE, fire & HSE",
+              "href": "/products"
+            },
+            {
+              "label": "Industrial gases, lab & specialist equipment",
+              "href": "/products"
+            },
+            {
+              "label": "IT, security & office technology",
+              "href": "/products"
+            },
+            {
+              "label": "Construction & institutional items",
+              "href": "/products"
+            },
+            {
+              "label": "Special industry items",
+              "href": "/products"
+            }
+          ],
+          "image": {
+            "src": "https://images.unsplash.com/photo-1781157076377-3c17f8c365ee?auto=format&fit=crop&w=900&q=80",
+            "alt": "Blue painted structural steel beams"
+          }
+        },
+        {
+          "tag": "Services & contracting",
+          "title": "Service areas",
+          "links": [
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services/coatings"
+            },
+            {
+              "label": "Industrial flooring",
+              "href": "/services"
+            },
+            {
+              "label": "Floor marking, traffic and safety lines",
+              "href": "/services"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services"
+            },
+            {
+              "label": "Corrosion protection specialists",
+              "href": "/services"
+            },
+            {
+              "label": "Civil & facility support",
+              "href": "/services"
+            },
+            {
+              "label": "Technical installation & IT services",
+              "href": "/services"
+            },
+            {
+              "label": "Procurement as a service",
+              "href": "/sourcing"
+            }
+          ],
+          "image": {
+            "src": "https://images.unsplash.com/photo-1772164521270-cbb6ff895111?auto=format&fit=crop&w=900&q=80",
+            "alt": "Workers painting a large wall from a lift"
+          }
+        }
+      ],
+      "linkStyle": "list",
+      "note": "Specialist and regulated items are offered only where sourcing, qualified resources and the required approvals are in place."
+    },
+    {
+      "id": "industries",
+      "className": "ind ab-ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Who we",
+          "source for and support."
+        ],
+        "intro": "Typical buyer sectors. Listing a sector does not imply existing clients."
+      },
+      "chips": [
+        {
+          "label": "Power & Utilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Oil, Gas & Energy",
+          "href": "/industries"
+        },
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Construction & Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Defence & Public Sector Procurement",
+          "href": "/industries"
+        },
+        {
+          "label": "Education & Research",
+          "href": "/industries"
+        },
+        {
+          "label": "Healthcare & Laboratories",
+          "href": "/industries"
+        },
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Commercial & Corporate Facilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        },
+        {
+          "label": "Telecom & IT Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Food, Chemical & Pharmaceutical Production",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "className": "ab-docs",
+      "type": "about-documents",
+      "eyebrow": "Credentials & downloads",
+      "title": [
+        "Company documents,",
+        "ready to download."
+      ],
+      "text": "Registration and tax credentials, plus the documents buyers usually ask for before sending an RFQ.",
+      "groups": [
+        {
+          "title": "Checked credentials",
+          "docs": [
+            {
+              "title": "Company registration",
+              "meta": "Reg. No. 0000000 · Issued 2019",
+              "downloadLabel": "Download PDF · 420 KB",
+              "fileName": "Omnex-Company-registration-SAMPLE.txt",
+              "fileType": "PDF",
+              "status": {
+                "label": "Checked · Nov 2026",
+                "tone": "ok"
+              }
+            },
+            {
+              "title": "Tax registration (NTN)",
+              "meta": "NTN 0000000-0 · Active filer",
+              "downloadLabel": "Download PDF · 310 KB",
+              "fileName": "Omnex-Tax-registration-NTN-SAMPLE.txt",
+              "fileType": "PDF",
+              "status": {
+                "label": "Checked · Nov 2026",
+                "tone": "ok"
+              }
+            },
+            {
+              "title": "Sales tax registration",
+              "meta": "STRN 00-00-0000-000-00",
+              "downloadLabel": "Download PDF · 280 KB",
+              "fileName": "Omnex-Sales-tax-registration-SAMPLE.txt",
+              "fileType": "PDF",
+              "status": {
+                "label": "Checked · Nov 2026",
+                "tone": "ok"
+              }
+            },
+            {
+              "title": "Chamber of Commerce membership",
+              "meta": "Member No. 00000 · Valid to Dec 2027",
+              "downloadLabel": "Download PDF · 350 KB",
+              "fileName": "Omnex-Chamber-of-Commerce-membership-SAMPLE.txt",
+              "fileType": "PDF",
+              "status": {
+                "label": "Checked · Nov 2026",
+                "tone": "ok"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Downloads",
+          "docs": [
+            {
+              "title": "Company profile",
+              "meta": "Who Omnex is, how it works, and routes offered",
+              "downloadLabel": "Download PDF · 1.2 MB",
+              "fileName": "Omnex-Company-profile-SAMPLE.txt",
+              "fileType": "PDF"
+            },
+            {
+              "title": "Capability statement",
+              "meta": "Supply, sourcing and contracting scope",
+              "downloadLabel": "Download PDF · 0.9 MB",
+              "fileName": "Omnex-Capability-statement-SAMPLE.txt",
+              "fileType": "PDF"
+            },
+            {
+              "title": "Product and service category list",
+              "meta": "Planning range of categories for RFQs",
+              "downloadLabel": "Download PDF · 0.6 MB",
+              "fileName": "Omnex-Product-and-service-category-list-SAMPLE.txt",
+              "fileType": "PDF"
+            },
+            {
+              "title": "RFQ and BoQ template",
+              "meta": "Spreadsheet to list items, quantities and specs",
+              "downloadLabel": "Download XLS · 48 KB",
+              "fileName": "Omnex-RFQ-and-BoQ-template-SAMPLE.txt",
+              "fileType": "XLS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Request for quotation",
+      "title": [
+        "Submit",
+        "an RFQ."
+      ],
+      "text": "Tell us what you need, where it is needed and by when. Drawings, BoQs and specifications help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your requirement",
+          "text": "Item or service, quantity, specification and location."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how it can be sourced or executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Your requirement"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "enquiry",
+              "label": "Enquiry type *",
+              "kind": "select",
+              "emptyLabel": "Select type",
+              "options": [
+                "Trading & Supplies",
+                "Service or contracting",
+                "Pakistan procurement",
+                "Import sourcing into Pakistan",
+                "Sourcing for an overseas buyer",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "category",
+              "label": "Category",
+              "kind": "select",
+              "emptyLabel": "Select category",
+              "options": [
+                "Electrical, electronics & automation",
+                "Mechanical, process & piping",
+                "Tools, workshop & machinery",
+                "Metals, structural & fastening",
+                "Protective coatings, paints & chemicals",
+                "Safety, PPE, fire & HSE",
+                "Industrial gases, lab & specialist equipment",
+                "IT, security & office technology",
+                "Construction & institutional items",
+                "Special industry items",
+                "Painting & protective coatings",
+                "Industrial flooring",
+                "Floor marking & safety lines",
+                "Surface preparation & restoration",
+                "Corrosion protection",
+                "Civil & facility support",
+                "Not sure"
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "item",
+              "label": "Product model, specification or service *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "e.g. 4 mm armoured cable, centrifugal pump, epoxy floor coating"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 500 m, 12 units, 800 sq m"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Delivery location or project site *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "Facility, area and city or country"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Certification or brand preference",
+              "kind": "text",
+              "full": true,
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know. For contracting work, add the substrate, approximate area, operating conditions, access restrictions and work window."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

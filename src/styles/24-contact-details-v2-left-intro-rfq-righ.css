@@ -1,0 +1,36 @@
+/* scope: contact, industries, projects, rfq, services-hub, sourcing */
+/* contact details v2: left intro + RFQ, right numbered channel ledger */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd {display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,72px);align-items:start}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-l {position:sticky;top:120px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-l .tag {display:inline-flex;align-items:center;gap:12px;color:#7A4E22;opacity:1;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-l .tag:before {content:"";width:36px;height:3px;background:var(--bronze)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-l .intro {margin:0 0 30px;max-width:440px;text-align:left}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-rfq {padding:30px 32px 32px;background:var(--gold);color:var(--charcoal)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-rfq .k {font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-rfq h3 {margin:14px 0 8px;font:600 clamp(22px,2vw,28px)/1.15 var(--disp);letter-spacing:-.02em}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-rfq p {margin:0 0 24px;font-size:15.5px;line-height:1.6;color:var(--charcoal)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-rfq .btn:hover {background:#fff;border-color:#fff;color:var(--charcoal)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-panel {background:var(--ivory);border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-hd {display:flex;justify-content:space-between;padding:16px 30px;background:var(--sandstone);font:500 11.5px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#7A4E22}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r {display:grid;grid-template-columns:32px 48px 1fr auto;align-items:center;gap:18px;padding:26px 30px;border-top:1px solid rgba(170,118,73,.3);transition:background-color .25s ease}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .n {font:500 13px/1 var(--mono);color:#7A4E22}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .ic {display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--bronze);color:var(--bronze);transition:background-color .25s ease,color .25s ease}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r svg {width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .tx {display:flex;flex-direction:column;gap:8px;min-width:0}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .k {font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#7A4E22}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .v {font:400 clamp(17px,1.5vw,21px)/1.4 var(--sans);font-style:italic;color:var(--body)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .st {font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7A4E22;border:1px solid rgba(170,118,73,.5);border-radius:100px;padding:8px 14px;white-space:nowrap}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r:hover {background:var(--sandstone)}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r:hover .ic {background:var(--bronze);color:var(--ivory)}
+}
+@media(max-width:900px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd {grid-template-columns:1fr}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-l {position:static}
+}
+@media(max-width:620px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r {grid-template-columns:48px 1fr;padding:22px 20px;gap:14px}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .n {display:none}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-r .st {grid-column:2;justify-self:start}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cd-hd {padding:14px 20px}
+}

@@ -1,0 +1,72 @@
+/* scope: services-hub */
+/* ===== products hub ===== */
+:where([data-page="services-hub"]) .phub {background:var(--ivory);padding:64px 0}
+:where([data-page="services-hub"]) .phub .head,:where([data-page="services-hub"]) .pair .head {margin-bottom:40px}
+:where([data-page="services-hub"]) .ptb {display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:92px;z-index:5;padding:16px;margin-bottom:16px;background:#fff;border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze)}
+:where([data-page="services-hub"]) .tbs {position:relative;flex:1 1 320px;display:block}
+:where([data-page="services-hub"]) .tbs svg {position:absolute;left:16px;top:50%;width:20px;height:20px;transform:translateY(-50%);fill:none;stroke:var(--bronze);stroke-width:1.8;stroke-linecap:round;pointer-events:none}
+:where([data-page="services-hub"]) .tbs input {width:100%;min-height:48px;padding:12px 16px 12px 48px;font:400 16px var(--sans);color:var(--charcoal);background:var(--ivory);border:1px solid rgba(25,41,50,.3);border-radius:0;outline:none;transition:border-color .2s,box-shadow .2s}
+:where([data-page="services-hub"]) .tbs input:hover {border-color:var(--gold)}
+:where([data-page="services-hub"]) .tbs input:focus {border-color:var(--charcoal);box-shadow:0 0 0 4px rgba(191,161,115,.35);background:#fff}
+:where([data-page="services-hub"]) .tbf {display:flex;flex-wrap:wrap;gap:8px}
+:where([data-page="services-hub"]) .fc {min-height:48px;padding:8px 16px;font:500 14px var(--sans);color:var(--charcoal);background:transparent;border:1px solid var(--bronze);border-radius:0;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+:where([data-page="services-hub"]) .fc em {font-style:normal;font:500 12px var(--mono);opacity:.7;margin-left:4px}
+:where([data-page="services-hub"]) .fc:hover {background:var(--sandstone)}
+:where([data-page="services-hub"]) .fc.on {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+:where([data-page="services-hub"]) .tbc {margin:0 0 16px;font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#7A4E22}
+:where([data-page="services-hub"]) .pkg {display:grid;grid-template-columns:1fr 1fr;gap:16px}
+:where([data-page="services-hub"]) .pk {display:grid;grid-template-columns:200px 1fr;background:#fff;border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze);overflow:hidden;transition:border-color .25s ease}
+:where([data-page="services-hub"]) .pk[hidden] {display:none}
+:where([data-page="services-hub"]) .pki {position:relative;background:var(--sandstone);min-height:220px}
+:where([data-page="services-hub"]) .pki img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease-out)}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page="services-hub"]) .pk:hover .pki img {transform:scale(1.05)}
+}
+:where([data-page="services-hub"]) .pkb {display:flex;flex-direction:column;padding:24px}
+:where([data-page="services-hub"]) .pkb .n {font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7A4E22}
+:where([data-page="services-hub"]) .pkb h3 {margin:12px 0 4px;font:600 20px/1.3 var(--disp);letter-spacing:-.02em;color:var(--charcoal)}
+:where([data-page="services-hub"]) .pkc {font-size:14px;color:var(--body)}
+:where([data-page="services-hub"]) .pkl {margin:12px 0 20px;font-size:16px;line-height:1.5;color:var(--body)}
+:where([data-page="services-hub"]) .pkl b {font-weight:600;color:var(--charcoal)}
+:where([data-page="services-hub"]) .pka {display:flex;align-items:center;gap:24px;margin-top:auto;flex-wrap:wrap}
+:where([data-page="services-hub"]) .pka .btn {min-height:48px;padding:12px 20px;font-size:16px}
+:where([data-page="services-hub"]) .lnk {font:500 16px var(--sans);color:#7A4E22;border-bottom:1px solid currentColor;padding-bottom:2px;transition:color .2s}
+:where([data-page="services-hub"]) .lnk:hover {color:var(--charcoal)}
+:where([data-page="services-hub"]) .pke {padding:48px 24px;text-align:center;background:#fff;border:1px dashed var(--bronze)}
+:where([data-page="services-hub"]) .pke h3 {font:600 24px/1.25 var(--disp);color:var(--charcoal)}
+:where([data-page="services-hub"]) .pke p {margin:8px auto 24px;max-width:480px;font-size:16px;color:var(--body)}
+:where([data-page="services-hub"]) .pke[hidden] {display:none}
+:where([data-page="services-hub"]) .pair {background:#fff;padding:64px 0}
+:where([data-page="services-hub"]) .ppl {border-top:1px solid rgba(170,118,73,.3)}
+:where([data-page="services-hub"]) .pp {display:grid;grid-template-columns:1fr 32px 1fr;gap:16px;align-items:center;padding:24px 8px;border-bottom:1px solid rgba(170,118,73,.3);font:500 clamp(16px,1.5vw,20px)/1.4 var(--sans);color:var(--charcoal);transition:padding .25s ease,background-color .25s ease}
+:where([data-page="services-hub"]) .pp i {font-style:normal;text-align:center;color:var(--bronze);font-size:20px}
+:where([data-page="services-hub"]) .pp span:last-child {color:#7A4E22}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page="services-hub"]) .pp:hover {padding-left:24px;background:var(--ivory)}
+}
+:where([data-page="services-hub"]) .pcta2 {background:var(--gold);padding:64px 0;color:var(--charcoal)}
+:where([data-page="services-hub"]) .pcg {display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+:where([data-page="services-hub"]) .pcta2 .title {margin:0 0 16px!important;color:var(--charcoal)}
+:where([data-page="services-hub"]) .pcta2 p {font-size:16px;line-height:1.6;max-width:560px;color:var(--charcoal)}
+:where([data-page="services-hub"]) .pcb {display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+:where([data-page="services-hub"]) .pcb .btn.ghost {background:transparent;border-color:var(--charcoal);color:var(--charcoal)}
+:where([data-page="services-hub"]) .pcb .btn.ghost:hover {background:var(--charcoal);color:var(--ivory)}
+:where([data-page="services-hub"]) .pcb .btn:not(.ghost):hover {background:#fff;border-color:#fff;color:var(--charcoal)}
+@media(max-width:1100px) {
+  :where([data-page="services-hub"]) .pkg {grid-template-columns:1fr}
+}
+@media(max-width:900px) {
+  :where([data-page="services-hub"]) .phub,:where([data-page="services-hub"]) .pair,:where([data-page="services-hub"]) .pcta2 {padding:48px 0}
+  :where([data-page="services-hub"]) .pcg {grid-template-columns:1fr;gap:24px}
+  :where([data-page="services-hub"]) .ptb {position:static}
+}
+@media(max-width:560px) {
+  :where([data-page="services-hub"]) .pk {grid-template-columns:1fr}
+  :where([data-page="services-hub"]) .pki {min-height:160px}
+  :where([data-page="services-hub"]) .pkb {padding:20px 16px}
+  :where([data-page="services-hub"]) .pp {grid-template-columns:1fr;gap:4px}
+  :where([data-page="services-hub"]) .pp i {display:none}
+  :where([data-page="services-hub"]) .pcb,:where([data-page="services-hub"]) .pcb .btn {width:100%}
+  :where([data-page="services-hub"]) .pcb .btn {justify-content:center}
+  :where([data-page="services-hub"]) .fc {flex:1 1 auto}
+}

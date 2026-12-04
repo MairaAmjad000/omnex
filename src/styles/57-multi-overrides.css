@@ -1,0 +1,15 @@
+/* scope: industries, projects, services-hub */
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 {background:var(--sandstone);color:var(--charcoal);text-align:center}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcg {grid-template-columns:1fr!important;justify-items:center;gap:28px}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .title {color:var(--charcoal)!important;margin:0 0 16px!important}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 p {color:#4D5659;margin-inline:auto;max-width:620px}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb {flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb .btn {width:auto}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb .btn:not(.ghost) {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb .btn:not(.ghost):hover {background:var(--bronze);border-color:var(--bronze);color:var(--ivory)}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb .btn.ghost {background:transparent;border-color:var(--charcoal);color:var(--charcoal)}
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb .btn.ghost:hover {background:var(--charcoal);color:var(--ivory)}
+@media(max-width:600px) {
+  :where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb {flex-direction:column;width:100%}
+  :where([data-page="industries"],[data-page="projects"],[data-page="services-hub"]) .pcta2 .pcb .btn {width:100%}
+}

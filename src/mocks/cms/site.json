@@ -1,0 +1,136 @@
+{
+  "name": "Omnex Enterprises",
+  "logo": {
+    "src": "/images/brand/omnex-logo.jpg",
+    "alt": "Omnex Enterprises",
+    "width": 420,
+    "height": 392
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Trading & Supplies",
+      "href": "/products"
+    },
+    {
+      "label": "Services & Contracting",
+      "href": "/services"
+    },
+    {
+      "label": "Sourcing & Procurement",
+      "href": "/sourcing"
+    },
+    {
+      "label": "Industries",
+      "href": "/industries"
+    },
+    {
+      "label": "Projects & Capabilities",
+      "href": "/projects"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "headerCta": {
+    "label": "Submit an RFQ",
+    "href": "/rfq"
+  },
+  "footer": {
+    "about": "A multi-category procurement and sourcing partner connecting organisations with the products and technical services they need, and with selected contracting capabilities.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "How It Works",
+            "href": "/#how"
+          },
+          {
+            "label": "Trading & Supplies",
+            "href": "/products"
+          },
+          {
+            "label": "Services & Contracting",
+            "href": "/services"
+          },
+          {
+            "label": "Industries",
+            "href": "/industries"
+          },
+          {
+            "label": "Projects & Capabilities",
+            "href": "/projects"
+          }
+        ]
+      },
+      {
+        "title": "Procurement",
+        "links": [
+          {
+            "label": "Sourcing & Procurement",
+            "href": "/sourcing"
+          },
+          {
+            "label": "Submit an RFQ",
+            "href": "/rfq"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "lines": [
+        "Have a Requirement?",
+        "Let’s Discuss It."
+      ],
+      "href": "/rfq"
+    },
+    "wordmark": "OMNEX",
+    "copyright": "© 2026 Omnex Enterprises. All rights reserved.",
+    "note": "Capabilities published only after verification.",
+    "timezoneLabel": "Pakistan",
+    "timezone": "Asia/Karachi"
+  },
+  "rfqOptions": {
+    "locations": [
+      "Pakistan",
+      "Overseas"
+    ],
+    "enquiryTypes": [
+      "Trading & Supplies",
+      "Services & Contracting",
+      "Pakistan Sourcing",
+      "Import Sourcing",
+      "Sourcing for Overseas Clients"
+    ],
+    "productCategories": [
+      "Electrical, Electronics & Automation",
+      "Mechanical, Process & Piping",
+      "Tools, Workshop & Machinery",
+      "Metals, Structural & Fastening",
+      "Protective Coatings, Paints & Chemicals",
+      "Safety, PPE, Fire & Emergency / HSE",
+      "Industrial Gases, Lab & Specialist Equipment",
+      "IT, Security & Office Technology",
+      "Construction & Institutional Supply",
+      "Special Industry Supplies",
+      "Other business requirements"
+    ]
+  }
+}

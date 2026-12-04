@@ -1,0 +1,9 @@
+/* scope: all pages */
+/* 5-card capability index: tighter rows so all cards fit the pinned stage */
+@media(min-width:981px) {
+  .ci {padding:10px 0}
+  .ci h3 {font-size:clamp(22px,2.2vw,32px);margin-top:6px}
+  .ci p {font-size:15px;padding-top:8px;max-width:520px}
+  .ci .ci-tags {padding-top:8px}
+  .ci .go {margin-top:14px}
+}

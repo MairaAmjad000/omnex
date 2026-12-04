@@ -1,0 +1,105 @@
+/* ===== Omnex colour usage spec: ~70% light / 20% charcoal / 10% gold+bronze ===== */
+:root {--body:#4D5659;--dline:rgba(170,118,73,.4)}
+body {background:var(--ivory);color:var(--charcoal)}
+header.scrolled {background:var(--charcoal)}
+::selection {background:var(--muted-gold);color:var(--charcoal)}
+
+/* light surfaces: ivory main, white alternate, sandstone cards */
+.about,.ind,.rfq {background:#FFFFFF;color:var(--charcoal)}
+.sourcing,.svc,.contact {background:var(--ivory);color:var(--charcoal)}
+.about:before,.svc:before {display:none}
+.cat,.rt:nth-child(1) {background:var(--sandstone)}
+.cat:hover {background:var(--charcoal)}
+.ev,.field input,.field select,.field textarea {background:var(--ivory)}
+.ev,.cmap {border-color:var(--bronze)}
+
+/* About / process on light */
+.about .sticky p,.step p,.svc-head p,.rfq-copy p,.contact-p,.cat p,.nx span,.field small {color:var(--body)}
+.step:before {background:#FFFFFF;border-color:var(--bronze)}
+.steps:before {background:rgba(170,118,73,.35)}
+.step b {color:var(--charcoal)}
+.step.on:before {background:var(--gold);border-color:var(--gold);box-shadow:none}
+.steps .fill {background:var(--gold)}
+
+/* Services on light (image stage stays charcoal) */
+.note {background:var(--sandstone);border-left-color:var(--gold);color:var(--body)}
+.sv-row {color:var(--charcoal);border-color:rgba(170,118,73,.4)}
+.sv-row:hover {background:var(--sandstone)}
+.sv-row.on {background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.sv-row.on i {color:var(--gold);opacity:1}
+.sv-row:focus-visible {outline-color:var(--charcoal)}
+.cat:hover p {color:var(--sandstone)}
+.nx i {color:var(--charcoal);opacity:.6}
+
+/* labels: charcoal on light, muted gold only on dark surfaces */
+.tag {color:var(--charcoal);opacity:.7}
+.hero .tag,.plate .tag,footer .tag {color:var(--muted-gold);opacity:1}
+.ci .tag,.rt .tag {color:inherit}
+
+/* CTAs: charcoal primary, gold hover; gold on dark surfaces */
+.btn,.submit {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+.btn:hover,.submit:hover,.contact .btn:hover {background:var(--gold);border-color:var(--gold);color:var(--charcoal)}
+.hero .btn,footer .btn,header .btn,.ftcta .btn {background:var(--gold);border-color:var(--gold);color:var(--charcoal)}
+.hero .btn:hover,footer .btn:hover,header .btn:hover,.ftcta .btn:hover {background:var(--muted-gold);border-color:var(--muted-gold);color:var(--charcoal)}
+.hero .btn.ghost,footer .btn.ghost,header .btn.ghost,.ftcta .btn.ghost {background:transparent;border-color:rgba(246,243,236,.4);color:var(--ivory)}
+.hero .btn.ghost:hover,footer .btn.ghost:hover,header .btn.ghost:hover,.ftcta .btn.ghost:hover {background:var(--ivory);border-color:var(--ivory);color:var(--charcoal)}
+
+/* copy fit */
+.hero h1 {font-size:clamp(38px,6.4vw,104px);line-height:1;letter-spacing:-.045em}
+.hero h1 .c {white-space:pre}
+.navlinks {gap:24px;font-size:14.5px}
+
+/* ===== light navbar + logo image ===== */
+header,header.scrolled {background:#fff;color:var(--charcoal);box-shadow:0 1px 0 rgba(170,118,73,.28)}
+.nav {height:92px}
+header .brand {display:inline-flex;align-items:center;line-height:0}
+header .brand img {height:76px;width:auto;display:block}
+header .navlinks {color:var(--charcoal)}
+header .navlinks a:after {background:var(--bronze)}
+header .menu-btn {color:var(--charcoal)}
+header .btn {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+header .btn:hover {background:var(--gold);border-color:var(--gold);color:var(--charcoal)}
+.mobile-menu.open {background:#fff;border-top:1px solid rgba(170,118,73,.28)}
+.mobile-menu a {color:var(--charcoal);border-bottom-color:rgba(170,118,73,.28)}
+.hero {padding-top:150px}
+@media(max-width:600px) {
+  .nav {height:72px}
+  header .brand img {height:58px}
+  .hero {padding-top:110px}
+}
+
+/* ===== brand palette balance: ~70% light / ~20% charcoal / ~10% gold & bronze ===== */
+:root {--charcoal:#192932;--gold:#BFA173;--ivory:#F6F3EC;--bronze:#AA7649;--sandstone:#E6DED3;--muted-gold:#D7AA7F}
+
+/* section labels: bronze rule + bronze text */
+.head .tag,.rfq-copy .tag,.contact .tag {display:inline-flex;align-items:center;gap:12px;color:var(--bronze);opacity:1;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+.head .tag:before,.rfq-copy .tag:before,.contact .tag:before {content:"";width:36px;height:3px;background:var(--bronze)}
+.rfq-copy .tag {color:var(--charcoal)}
+.rfq-copy .tag:before {background:var(--charcoal)}
+
+/* sections open with a gold band */
+.cats,.sourcing,.ind,.contact {border-top:0}
+
+/* product category cards: bronze top edge */
+.cat {border-top:4px solid var(--bronze)}
+.cat .n {color:var(--bronze)}
+
+/* sourcing: second route card in bronze instead of a third charcoal block */
+.rt:nth-child(2) {background:var(--bronze);color:var(--ivory)}
+
+/* RFQ: metallic gold band, ivory form card */
+.rfq {background:var(--gold);color:var(--charcoal)}
+.rfq .title,.rfq-copy p,.nx b,.nx span {color:var(--charcoal)}
+.nx li {border-color:rgba(25,41,50,.28)}
+.nx i {color:var(--charcoal);border-color:rgba(25,41,50,.5)}
+.rfq .form {background:var(--ivory);box-shadow:0 30px 60px -30px rgba(25,41,50,.45)}
+
+/* capabilities plate: fine bronze frame */
+.plate {box-shadow:inset 0 0 0 2px rgba(170,118,73,.55)}
+
+/* footer: gold edge, gold wordmark outline, gold link hovers */
+.mega {-webkit-text-stroke:2px rgba(191,161,115,.75)}
+footer a:hover {color:var(--gold)}
+
+/* contact list: bronze rules */
+.contact .clist li {border-color:rgba(170,118,73,.45)}

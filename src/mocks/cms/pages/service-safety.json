@@ -1,0 +1,723 @@
+{
+  "key": "service",
+  "slug": "safety",
+  "path": "/services/safety",
+  "seo": {
+    "title": "Floor marking & safety lines — OMNEX Enterprises",
+    "description": "Floor marking and safety line enquiries with OMNEX Enterprises: warehouse and forklift lines, safety zoning, parking and road markings in Pakistan."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.pexels.com/photos/31601977/pexels-photo-31601977.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting",
+          "href": "/services"
+        },
+        {
+          "label": "Floor marking & safety lines"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Floor marking &",
+        "safety lines."
+      ],
+      "description": "The markings that organise safe movement across warehouses, plants, car parks and roads, scoped to your layout.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq",
+          "prefill": {
+            "svc": "Warehouse and forklift lines"
+          }
+        },
+        {
+          "label": "View service scope",
+          "href": "#scope",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Service scope",
+        "title": [
+          "What this",
+          "service covers."
+        ],
+        "intro": "Each requirement is assessed individually. The scope below describes work Omnex can review, not a promise of availability."
+      },
+      "items": [
+        {
+          "title": "Warehouse & forklift lines",
+          "text": "Aisle, pallet and forklift route markings for warehouses and plants.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Warehouse shelving with industrial items"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Warehouse and forklift lines"
+          }
+        },
+        {
+          "title": "Safety zoning & 5S visual management",
+          "text": "Zones, walkways and visual management marked to your layout.",
+          "image": {
+            "src": "https://images.pexels.com/photos/31601977/pexels-photo-31601977.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": "Floor markings in an industrial setting"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Safety zoning and 5S visual management"
+          }
+        },
+        {
+          "title": "Parking & road markings",
+          "text": "Bays, lanes and directional markings for car parks and internal roads.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1772164521270-cbb6ff895111?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Workers painting a large wall from a lift"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Parking and road markings"
+          }
+        },
+        {
+          "title": "Pavement signs & symbols",
+          "text": "Symbols, arrows and pavement signs applied where the surface allows.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Paint roller applying blue paint to a wall"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Pavement signs and symbols"
+          }
+        },
+        {
+          "title": "Marking layout & inspection",
+          "text": "Layout is agreed before marking, and the finished work is checked against it.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Marking layout and inspection"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "className": "ind",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Site conditions",
+        "title": [
+          "Site, scope",
+          "and conditions."
+        ],
+        "intro": "These details decide how the work is planned and executed."
+      },
+      "rows": [
+        {
+          "label": "Surface",
+          "value": "Concrete, epoxy floor, asphalt"
+        },
+        {
+          "label": "Layout",
+          "value": "Aisles, zones, bays, walkways"
+        },
+        {
+          "label": "Traffic",
+          "value": "Forklifts, vehicles, pedestrians"
+        },
+        {
+          "label": "Standards",
+          "value": "Site safety rules, colour conventions"
+        },
+        {
+          "label": "Operations",
+          "value": "Live area, night or weekend work"
+        },
+        {
+          "label": "Documents",
+          "value": "Layout drawings, site photos, specification"
+        },
+        {
+          "label": "Service area",
+          "value": "Pakistan-based. Site coverage is confirmed for each enquiry.",
+          "placeholder": "Cities and regions served to be confirmed by Omnex.",
+          "full": true
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "How a marking",
+        "job runs."
+      ],
+      "text": "From first enquiry to handover, each job follows the same path, so you always know what comes next.",
+      "cta": {
+        "label": "Start with an RFQ",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Warehouse and forklift lines"
+        }
+      },
+      "steps": [
+        {
+          "title": "Receive scope",
+          "text": "You send the area, current surface, layout drawings or photos and any site colour rules."
+        },
+        {
+          "title": "Review the layout",
+          "text": "Traffic flow, zones and surface condition are reviewed before marking is proposed."
+        },
+        {
+          "title": "Select material and route",
+          "text": "The marking material and execution route are matched to the surface and traffic."
+        },
+        {
+          "title": "Quote",
+          "text": "You receive a commercial response once technical fit is confirmed."
+        },
+        {
+          "title": "Coordinate execution",
+          "text": "Surface preparation and marking planned around your operating window."
+        },
+        {
+          "title": "Inspect and hand over",
+          "text": "The finished layout is checked against the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "className": "ind prep",
+      "type": "lenses",
+      "heading": {
+        "eyebrow": "Preparation and inspection",
+        "title": [
+          "Layout comes",
+          "first."
+        ],
+        "intro": "Clear markings depend on a clean surface and an agreed layout. Both are settled before anything is applied."
+      },
+      "items": [
+        {
+          "letter": "A",
+          "title": "Layout review",
+          "text": "Aisles, zones and traffic routes are agreed before marking starts.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=700&q=80",
+            "alt": "Warehouse shelving with industrial items"
+          }
+        },
+        {
+          "letter": "B",
+          "title": "Surface cleaning",
+          "text": "Dust, oil and loose material removed so markings bond properly.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=700&q=80",
+            "alt": "Worker using an angle grinder on metal"
+          }
+        },
+        {
+          "letter": "C",
+          "title": "Marking application",
+          "text": "Lines, zones and symbols applied to the agreed layout.",
+          "image": {
+            "src": "https://images.pexels.com/photos/31601977/pexels-photo-31601977.jpeg?auto=compress&cs=tinysrgb&w=700",
+            "alt": "Floor markings in an industrial setting"
+          }
+        },
+        {
+          "letter": "D",
+          "title": "Final inspection",
+          "text": "The finished markings are checked against the layout, so the work is verified, not assumed.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          }
+        }
+      ],
+      "cta": {
+        "label": "Ask about marking layouts",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Marking layout and inspection"
+        }
+      }
+    },
+    {
+      "id": "related",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Sourcing and services",
+          "that go with it."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "Safety signs & marking supplies",
+          "links": [
+            {
+              "label": "Floor marking paints and tapes",
+              "href": "/products"
+            },
+            {
+              "label": "Safety signs and signage",
+              "href": "/products"
+            },
+            {
+              "label": "Pavement signs and symbols",
+              "href": "/products"
+            },
+            {
+              "label": "Barriers and safety equipment",
+              "href": "/products"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Connected services",
+          "links": [
+            {
+              "label": "Industrial flooring",
+              "href": "/services/floors"
+            },
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services/coatings"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services/prepare"
+            },
+            {
+              "label": "Civil & facility support",
+              "href": "/services/facility"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "plain"
+    },
+    {
+      "id": "boundaries",
+      "className": "bnd",
+      "type": "boundaries",
+      "heading": {
+        "eyebrow": "Boundaries and qualifications",
+        "title": [
+          "What to expect,",
+          "stated plainly."
+        ]
+      },
+      "layers": [
+        {
+          "band": "Surface",
+          "label": "Review",
+          "title": "Assessed per project",
+          "text": "Every requirement is reviewed on its own layout, site and feasibility before any quote."
+        },
+        {
+          "band": "System",
+          "label": "Selection",
+          "title": "Materials confirmed after assessment",
+          "text": "Marking materials are selected once the surface and traffic are known."
+        },
+        {
+          "band": "Standards",
+          "label": "Site rules",
+          "title": "Your site rules apply",
+          "text": "Colour conventions and safety rules from your site are followed where you provide them."
+        },
+        {
+          "band": "Finish",
+          "label": "Inspection",
+          "title": "Checked against the layout",
+          "text": "The finished markings are inspected against the agreed layout before handover."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "className": "proj",
+      "type": "evidence-grid",
+      "heading": {
+        "eyebrow": "Projects & evidence",
+        "title": [
+          "Verified work",
+          "will appear here."
+        ],
+        "intro": "Project photos, datasheets and references are published only once Omnex has confirmed them and holds client permission."
+      },
+      "cards": [
+        {
+          "title": "Project photos",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Before and after records",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Marking layouts",
+          "status": "Added where available"
+        },
+        {
+          "title": "Client references",
+          "status": "Only with permission"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "className": "ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Where marking",
+          "requirements come from."
+        ],
+        "intro": "Typical buyer sectors for floor marking and safety line enquiries."
+      },
+      "chips": [
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Commercial & Corporate Facilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        },
+        {
+          "label": "Construction & Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Food, Chemical & Pharmaceutical Production",
+          "href": "/industries"
+        },
+        {
+          "label": "Healthcare & Laboratories",
+          "href": "/industries"
+        },
+        {
+          "label": "Defence & Public Sector Procurement",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Floor marking enquiry",
+      "title": [
+        "Describe",
+        "the job."
+      ],
+      "text": "Share the area, surface and layout. Drawings and photos help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your scope",
+          "text": "Site, surface, area, conditions and files."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how the work can be executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "kind": "hidden",
+              "id": "type",
+              "label": "",
+              "value": "Services & contracting"
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Site and scope details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "service",
+              "label": "Service *",
+              "kind": "select",
+              "options": [
+                "Warehouse and forklift lines",
+                "Safety zoning and 5S visual management",
+                "Parking and road markings",
+                "Pavement signs and symbols",
+                "Marking layout and inspection",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Facility or site address *",
+              "kind": "text",
+              "required": true,
+              "placeholder": "Facility name, area and city"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "substrate",
+              "label": "Surface, asset or area",
+              "kind": "text",
+              "placeholder": "e.g. concrete floor, asphalt car park"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "area",
+              "label": "Approximate area",
+              "kind": "text",
+              "placeholder": "e.g. 1,200 sq ft"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 40 steel members, 12 tanks, 3 floors"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "conditions",
+              "label": "Operating conditions",
+              "kind": "text",
+              "placeholder": "e.g. forklift traffic, outdoor, wet area"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "window",
+              "label": "Preferred work window",
+              "kind": "text",
+              "placeholder": "e.g. weekends, shutdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Colour or standard preference",
+              "kind": "text",
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "access",
+              "label": "Access restrictions and safety requirements",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "spec",
+              "label": "Scope of work *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "What needs marking, current surface and any layout or colour rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Additional notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know: budget range, colour conventions, previous markings"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+/* scope: sourcing */
+:where([data-page="sourcing"]) .pwt {grid-template-columns:1fr!important}

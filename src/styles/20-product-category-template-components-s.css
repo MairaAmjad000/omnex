@@ -1,0 +1,103 @@
+/* scope: contact, industries, projects, rfq, services-hub, sourcing */
+/* ===== product category template: components specific to this page ===== */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) header .navlinks a[aria-current="page"] {color:var(--bronze)}
+
+/* service template: site conditions (icon cells) */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sitec {background:#fff}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc {display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(170,118,73,.5);border-left:1px solid rgba(25,41,50,.12)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i {padding:36px 34px 40px;border-right:1px solid rgba(25,41,50,.12);border-bottom:1px solid rgba(25,41,50,.12);transition:background-color .35s ease}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i .ic {width:60px;height:60px;border:0!important;background:none!important;display:grid;place-items:center;color:var(--bronze);margin-bottom:24px;transition:color .3s ease}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i svg {width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i h3 {font:500 clamp(19px,1.6vw,23px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--charcoal);margin:0 0 8px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i p {font:400 15.5px/1.6 var(--sans);color:#4D5659;margin:0}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i:hover {background:var(--ivory)}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i:hover .ic {background:none}
+}
+@media(max-width:900px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc {grid-template-columns:1fr}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i {padding:28px 22px 30px}
+}
+
+/* service template: work sequence rail */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seqs {background:#fff}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0 30px;position:relative}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l:before {content:"";position:absolute;left:0;right:0;top:23px;height:1px;background:linear-gradient(90deg,var(--bronze),rgba(170,118,73,.2))}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l li {position:relative}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l .nd {position:relative;z-index:1;width:46px;height:46px;border-radius:50%;background:#fff;border:1.5px solid var(--bronze);display:grid;place-items:center;font:500 12px/1 var(--mono);letter-spacing:.08em;color:#7A4E22;margin-bottom:26px;transition:background-color .3s ease,color .3s ease}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l h3 {font:500 clamp(18px,1.5vw,21px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--charcoal);margin:0 0 8px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l p {font:400 15px/1.6 var(--sans);color:#4D5659;margin:0}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l li:hover .nd {background:var(--bronze);color:var(--ivory)}
+}
+@media(max-width:1000px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l {grid-template-columns:1fr}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l:before {left:23px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,var(--bronze),rgba(170,118,73,.2))}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l li {padding:0 0 34px 74px}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l li:last-child {padding-bottom:0}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .seq-l .nd {position:absolute;left:0;top:0;margin:0}
+}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .svc-apps {background:var(--ivory)}
+
+/* contact page */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cn-note {margin-top:38px;font:400 14.5px/1.6 var(--sans);color:#4D5659}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cn-note a {color:#7A4E22;border-bottom:1px solid currentColor}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i .v {display:block;font:400 15.5px/1.6 var(--sans);color:#4D5659;font-style:italic}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act {background:var(--charcoal)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act .ic {border-color:var(--muted-gold);color:var(--muted-gold)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act h3 {color:var(--ivory)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act p {color:var(--sandstone)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act a.go {display:inline-flex;gap:8px;margin-top:18px;font:500 14px var(--sans);color:var(--muted-gold);border-bottom:1px solid currentColor;padding-bottom:2px}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act:hover {background:#0f1d24}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i.act:hover .ic {background:none}
+}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapsec {background:var(--ivory)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapgrid {display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:stretch}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapinfo {display:flex;flex-direction:column;gap:30px;justify-content:center}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapinfo dl {margin:0}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapinfo dt {font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#7A4E22;margin-bottom:10px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapinfo dd {margin:0;font:400 17px/1.55 var(--sans);color:#4D5659;font-style:italic;padding-bottom:26px;border-bottom:1px solid rgba(25,41,50,.14)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapinfo dl+dl dd:last-child {border:0}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapsec .cmap {height:100%;min-height:380px;border-radius:24px;grid-column:auto}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .cform {grid-template-columns:.9fr 1.1fr}
+@media(max-width:900px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapgrid {grid-template-columns:1fr}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .mapsec .cmap {min-height:280px}
+}
+
+/* contact directory */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-sec {background:#fff}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir {display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,96px);align-items:start}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-l {position:sticky;top:120px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-l .head {display:block;text-align:left;margin-bottom:36px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-l .head .tag {justify-content:flex-start}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-l .intro {margin:22px 0 0;max-width:420px;text-align:left}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .rfqbox {background:var(--ivory);border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze);padding:30px 32px 34px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .rfqbox h3 {font:500 clamp(20px,1.8vw,26px)/1.2 var(--disp);letter-spacing:-.02em;color:var(--charcoal);margin:0 0 10px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .rfqbox p {font:400 15.5px/1.6 var(--sans);color:#4D5659;margin:0 0 24px}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-r {border-top:1px solid var(--bronze)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr {display:grid;grid-template-columns:150px 1fr auto;align-items:center;gap:20px;padding:34px 0;border-bottom:1px solid rgba(25,41,50,.14);transition:padding-left .4s var(--ease-out)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr .k {font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#7A4E22;transition:color .3s}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr .v {font:400 clamp(17px,1.5vw,21px)/1.4 var(--sans);font-style:italic;color:#4D5659}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr .st {font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7A4E22;border:1px solid rgba(170,118,73,.5);border-radius:100px;padding:8px 14px;white-space:nowrap}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr:hover {padding-left:14px}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr:hover .k {color:var(--bronze)}
+}
+@media(max-width:900px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir {grid-template-columns:1fr}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dir-l {position:static}
+}
+@media(max-width:620px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr {grid-template-columns:1fr;gap:10px;padding:26px 0}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .dr .st {justify-self:start}
+}
+
+/* related on white */
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .rel.w {background:#fff}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .rel.w .relbox {background:var(--ivory)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .pcta .btn {margin:0}

@@ -1,0 +1,28 @@
+/* scope: all pages */
+:root {--mono:var(--sans)}
+
+/* plain labels: no tracked uppercase, no rule before eyebrows */
+.tag,.pl,.axis span,.lay .lt,.proj-card span,.band b,.band i,.tx .k,.sign .rte em,.mapinfo dt,.dr .k,.dr .st,.ct-c .k,.vs-i .k,.ct-c .st,.cd-rfq .k,.cd-hd,.cd-r .k,.cd-r .st,.vz-card .k,.vz-card .st,.chip2,.tbc,.pkb .n,.shp,.v-rs em,.sg-t,.rg-t,.spg h4,.pd dt,.ix .k {text-transform:none!important;letter-spacing:.01em!important}
+.tag:before,.hero-rework .tag:before,.hero.sub .tag:before {display:none!important;content:none!important}
+
+/* no thick accent top borders */
+.rfqbox,.ct-c,.vs-info,.cd-panel,.vz-card,.rf-form,.ptb,.pk,.shr,.pwr {border-top-width:1px!important;border-top-color:rgba(170,118,73,.4)!important}
+
+/* no gradients, no glass blur, no shine sweep */
+.hero-rework .btn,.hero-rework .hero-cta .btn:not(.ghost) {background-image:none!important}
+.hero-rework .hero-cta .btn:not(.ghost):after {display:none!important}
+.hero .chip,.hero-rework .chip,.sv-body li,header.scrolled {-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.hero .chip,.hero-rework .chip {background:rgba(25,41,50,.85)!important}
+
+/* no dot in pills */
+.sign .pill:before {display:none!important}
+
+/* plain list markers instead of tick icons */
+main li>svg:first-child {display:none!important}
+main li:has(>svg:first-child)::before {content:"\2013";flex:none;color:var(--bronze);margin-right:2px}
+
+/* no entrance or scroll animation */
+h1 .c,h1 .l,h1 .w {animation:none!important;transform:none!important;opacity:1!important;filter:none!important;visibility:visible!important}
+h1 [data-split] {visibility:visible!important}
+.js [data-r],.js [data-r].in,[data-r],.js .cat:not(.in) {opacity:1!important;filter:none!important;visibility:visible!important;transition:background-color .25s,color .25s,border-color .25s,box-shadow .25s,transform .25s!important}
+.crumb,.hero .tag,.hero h1,.hero-desc,.hero-cta,.hero-alt,.hero-trust,.hero-bottom,.hero-bottom>*,.hero-photo {animation:none!important}

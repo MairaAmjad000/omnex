@@ -1,0 +1,18 @@
+/* scope: about */
+:where([data-page="about"]) .ab-doc .st,:where([data-page="about"]) .ab-doc .st.ok {border:0!important;padding:0!important;background:none!important;border-radius:0!important}
+:where([data-page="about"]) .ab-groups {display:grid;gap:14px}
+:where([data-page="about"]) .ab-gh {margin:18px 0 2px;font:600 15px/1.3 var(--sans);letter-spacing:.01em;color:#7A4E22}
+:where([data-page="about"]) .ab-gh:first-child {margin-top:0}
+:where([data-page="about"]) .ab-doc {border:1px solid rgba(170,118,73,.45)}
+:where([data-page="about"]) .ab-doc>div {min-width:0;flex:1}
+:where([data-page="about"]) .ab-meta {margin-top:6px;font-size:14.5px;line-height:1.4;color:var(--body)}
+:where([data-page="about"]) .ab-doc .st.ok:before {background:var(--bronze)}
+:where([data-page="about"]) .ab-get {margin-top:14px;display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;font:500 15px var(--sans);color:var(--charcoal);background:transparent;border:1px solid var(--charcoal);border-radius:0;cursor:pointer;transition:background-color .2s,color .2s}
+:where([data-page="about"]) .ab-get:hover {background:var(--charcoal);color:var(--ivory)}
+:where([data-page="about"]) .ab-get:focus-visible {outline:2px solid var(--charcoal);outline-offset:3px}
+@media(min-width:900px) {
+  :where([data-page="about"]) .ab-shelf {grid-template-columns:1fr 1fr!important}
+}
+@media(max-width:520px) {
+  :where([data-page="about"]) .ab-get {width:100%;justify-content:center}
+}

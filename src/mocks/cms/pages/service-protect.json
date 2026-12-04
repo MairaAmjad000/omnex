@@ -1,0 +1,723 @@
+{
+  "key": "service",
+  "slug": "protect",
+  "path": "/services/protect",
+  "seo": {
+    "title": "Corrosion protection — OMNEX Enterprises",
+    "description": "Corrosion protection enquiries with OMNEX Enterprises: anti-corrosion systems, coating inspections and corrosion control in Pakistan."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.pexels.com/photos/37235036/pexels-photo-37235036.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting",
+          "href": "/services"
+        },
+        {
+          "label": "Corrosion protection"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Corrosion protection",
+        "for steel and plant."
+      ],
+      "description": "Systems that keep steel and plant from deteriorating, specified to the environment and the asset being protected.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq",
+          "prefill": {
+            "svc": "Anti-corrosion and anti-rust systems"
+          }
+        },
+        {
+          "label": "View service scope",
+          "href": "#scope",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Service scope",
+        "title": [
+          "What this",
+          "service covers."
+        ],
+        "intro": "Each requirement is assessed individually. The scope below describes work Omnex can review, not a promise of availability."
+      },
+      "items": [
+        {
+          "title": "Anti-corrosion & anti-rust systems",
+          "text": "Multi-coat systems chosen for the environment and the asset.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1688987473282-28e31a687cef?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Rusted metal surface showing corrosion"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Anti-corrosion and anti-rust systems"
+          }
+        },
+        {
+          "title": "Coating inspections",
+          "text": "Inspection of existing and new coatings against the specification.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Coating inspections"
+          }
+        },
+        {
+          "title": "Corrosion-control systems",
+          "text": "Control measures reviewed for steel, plant and structures.",
+          "image": {
+            "src": "https://images.pexels.com/photos/37235036/pexels-photo-37235036.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": "Protected steel and plant"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Corrosion-control systems"
+          }
+        },
+        {
+          "title": "Cathodic protection with specialist partners",
+          "text": "Delivered only through competent specialist execution partners.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1785257272547-f8dd0b6aa3f5?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction workers on a large steel structure"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Cathodic protection with specialist partners"
+          }
+        },
+        {
+          "title": "Protection planning",
+          "text": "Environment, asset life and maintenance access considered up front.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1781157076377-3c17f8c365ee?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Blue painted structural steel beams against the sky"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Protection planning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "className": "ind",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Site conditions",
+        "title": [
+          "Site, scope",
+          "and conditions."
+        ],
+        "intro": "These details decide how the work is planned and executed."
+      },
+      "rows": [
+        {
+          "label": "Assets",
+          "value": "Steelwork, tanks, pipework, plant, structures"
+        },
+        {
+          "label": "Environment",
+          "value": "Coastal, chemical, humid, buried, immersed"
+        },
+        {
+          "label": "Condition",
+          "value": "New work or existing corrosion, coating history"
+        },
+        {
+          "label": "Access",
+          "value": "Height, confined spaces, permits, PPE"
+        },
+        {
+          "label": "Operations",
+          "value": "Live plant, shutdown, maintenance window"
+        },
+        {
+          "label": "Documents",
+          "value": "Drawings, inspection reports, photos, specification"
+        },
+        {
+          "label": "Service area",
+          "value": "Pakistan-based. Site coverage is confirmed for each enquiry.",
+          "placeholder": "Cities and regions served to be confirmed by Omnex.",
+          "full": true
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "How a protection",
+        "job runs."
+      ],
+      "text": "From first enquiry to handover, each job follows the same path, so you always know what comes next.",
+      "cta": {
+        "label": "Start with an RFQ",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Anti-corrosion and anti-rust systems"
+        }
+      },
+      "steps": [
+        {
+          "title": "Receive scope",
+          "text": "You send the asset, location, current condition and any inspection reports or photos."
+        },
+        {
+          "title": "Assess the exposure",
+          "text": "Environment, corrosion condition and access are reviewed before a system is proposed."
+        },
+        {
+          "title": "Select system and route",
+          "text": "The protection system and execution route are matched to the specification."
+        },
+        {
+          "title": "Quote",
+          "text": "You receive a commercial response once technical fit is confirmed."
+        },
+        {
+          "title": "Coordinate execution",
+          "text": "Preparation, application and any specialist work within your work window."
+        },
+        {
+          "title": "Inspect and hand over",
+          "text": "Inspection and handover against the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "className": "ind prep",
+      "type": "lenses",
+      "heading": {
+        "eyebrow": "Assessment and inspection",
+        "title": [
+          "Know the exposure",
+          "first."
+        ],
+        "intro": "Protection is specified to the environment and the asset. Assessment and inspection come before and after the work."
+      },
+      "items": [
+        {
+          "letter": "A",
+          "title": "Condition survey",
+          "text": "Current corrosion and coating condition reviewed on the asset.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1762286993278-2f3d6ef1fcfa?auto=format&fit=crop&w=700&q=80",
+            "alt": "Close-up of rusty metal with a crack"
+          }
+        },
+        {
+          "letter": "B",
+          "title": "Surface preparation",
+          "text": "Preparation scoped to the system, with specialist items offered only where qualified.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=700&q=80",
+            "alt": "Worker using an angle grinder on metal"
+          }
+        },
+        {
+          "letter": "C",
+          "title": "System application",
+          "text": "Coating or control system applied to the agreed specification.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1781157076377-3c17f8c365ee?auto=format&fit=crop&w=700&q=80",
+            "alt": "Blue painted structural steel beams against the sky"
+          }
+        },
+        {
+          "letter": "D",
+          "title": "Coating inspection",
+          "text": "Checks on preparation, application and the finished coat, so the work is verified, not assumed.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          }
+        }
+      ],
+      "cta": {
+        "label": "Ask about inspection",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Coating inspections"
+        }
+      }
+    },
+    {
+      "id": "related",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Sourcing and services",
+          "that go with it."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "Coatings, tapes & chemicals",
+          "links": [
+            {
+              "label": "Zinc-rich and epoxy coatings",
+              "href": "/products"
+            },
+            {
+              "label": "Anti-corrosion tapes and wraps",
+              "href": "/products"
+            },
+            {
+              "label": "Heat-resistant coatings and linings",
+              "href": "/products"
+            },
+            {
+              "label": "Inhibitors and cleaning chemicals",
+              "href": "/products"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Connected services",
+          "links": [
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services/coatings"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services/prepare"
+            },
+            {
+              "label": "Industrial flooring",
+              "href": "/services/floors"
+            },
+            {
+              "label": "Civil & facility support",
+              "href": "/services/facility"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "plain"
+    },
+    {
+      "id": "boundaries",
+      "className": "bnd",
+      "type": "boundaries",
+      "heading": {
+        "eyebrow": "Boundaries and qualifications",
+        "title": [
+          "What to expect,",
+          "stated plainly."
+        ]
+      },
+      "layers": [
+        {
+          "band": "Asset",
+          "label": "Review",
+          "title": "Assessed per project",
+          "text": "Every requirement is reviewed on its own asset, environment and feasibility before any quote."
+        },
+        {
+          "band": "System",
+          "label": "Selection",
+          "title": "Systems confirmed after assessment",
+          "text": "Protection systems are selected once the exposure and the specification are known."
+        },
+        {
+          "band": "Specialist",
+          "label": "Qualified only",
+          "title": "Specialist work only where qualified",
+          "text": "Abrasive blasting or lining work is offered only where qualified resources exist."
+        },
+        {
+          "band": "Partners",
+          "label": "Cathodic",
+          "title": "Cathodic protection via specialists",
+          "text": "Cathodic protection is delivered only through competent specialist execution partners."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "className": "proj",
+      "type": "evidence-grid",
+      "heading": {
+        "eyebrow": "Projects & evidence",
+        "title": [
+          "Verified work",
+          "will appear here."
+        ],
+        "intro": "Project photos, datasheets and references are published only once Omnex has confirmed them and holds client permission."
+      },
+      "cards": [
+        {
+          "title": "Project photos",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Inspection records",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Coating datasheets",
+          "status": "Added where available"
+        },
+        {
+          "title": "Client references",
+          "status": "Only with permission"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "className": "ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Where protection",
+          "requirements come from."
+        ],
+        "intro": "Typical buyer sectors for corrosion protection enquiries."
+      },
+      "chips": [
+        {
+          "label": "Oil, Gas & Energy",
+          "href": "/industries"
+        },
+        {
+          "label": "Power & Utilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Construction & Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        },
+        {
+          "label": "Food, Chemical & Pharmaceutical Production",
+          "href": "/industries"
+        },
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Defence & Public Sector Procurement",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Corrosion protection enquiry",
+      "title": [
+        "Describe",
+        "the job."
+      ],
+      "text": "Share the asset, location and current condition. Photos and inspection reports help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your scope",
+          "text": "Site, surface, area, conditions and files."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how the work can be executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "kind": "hidden",
+              "id": "type",
+              "label": "",
+              "value": "Services & contracting"
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Site and scope details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "service",
+              "label": "Service *",
+              "kind": "select",
+              "options": [
+                "Anti-corrosion and anti-rust systems",
+                "Coating inspections",
+                "Corrosion-control systems",
+                "Cathodic protection with specialist partners",
+                "Protection planning",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Facility or site address *",
+              "kind": "text",
+              "required": true,
+              "placeholder": "Facility name, area and city"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "substrate",
+              "label": "Surface, asset or area",
+              "kind": "text",
+              "placeholder": "e.g. steel tank, pipework, structure"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "area",
+              "label": "Approximate area",
+              "kind": "text",
+              "placeholder": "e.g. 1,200 sq ft"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 40 steel members, 12 tanks, 3 floors"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "conditions",
+              "label": "Operating conditions",
+              "kind": "text",
+              "placeholder": "e.g. coastal, chemical exposure, humid"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "window",
+              "label": "Preferred work window",
+              "kind": "text",
+              "placeholder": "e.g. weekends, shutdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "System or standard preference",
+              "kind": "text",
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "access",
+              "label": "Access restrictions and safety requirements",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "spec",
+              "label": "Scope of work *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "What needs protecting, current condition and any specification"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Additional notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know: budget range, inspection history, previous protection"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

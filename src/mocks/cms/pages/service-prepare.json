@@ -1,0 +1,723 @@
+{
+  "key": "service",
+  "slug": "prepare",
+  "path": "/services/prepare",
+  "seo": {
+    "title": "Surface preparation & restoration — OMNEX Enterprises",
+    "description": "Surface preparation and restoration enquiries with OMNEX Enterprises: cleaning, abrasive blasting where qualified, concrete repair and waterproofing in Pakistan."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.pexels.com/photos/1145434/pexels-photo-1145434.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting",
+          "href": "/services"
+        },
+        {
+          "label": "Surface preparation & restoration"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Surface preparation &",
+        "restoration works."
+      ],
+      "description": "Good preparation is what every coating and floor system depends on, so it is scoped before anything is applied.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq",
+          "prefill": {
+            "svc": "Surface cleaning and preparation"
+          }
+        },
+        {
+          "label": "View service scope",
+          "href": "#scope",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Service scope",
+        "title": [
+          "What this",
+          "service covers."
+        ],
+        "intro": "Each requirement is assessed individually. The scope below describes work Omnex can review, not a promise of availability."
+      },
+      "items": [
+        {
+          "title": "Surface cleaning & preparation",
+          "text": "Removal of dirt, oil, loose paint and contamination.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1762286993278-2f3d6ef1fcfa?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Close-up of rusty metal with a crack"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Surface cleaning and preparation"
+          }
+        },
+        {
+          "title": "Abrasive blasting where qualified",
+          "text": "Confirmed per job, depending on the site and on qualified resources.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Worker using an angle grinder on metal"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Abrasive blasting where qualified"
+          }
+        },
+        {
+          "title": "Concrete repair & waterproofing",
+          "text": "Repair of defects and waterproofing, scoped to the surface and exposure.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Worker smoothing a concrete slab with a trowel"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Concrete repair and waterproofing"
+          }
+        },
+        {
+          "title": "Epoxy injection & lining where qualified",
+          "text": "Crack injection and tank or containment lining, offered only where qualified.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1688987473282-28e31a687cef?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Rusted metal surface showing corrosion"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Epoxy injection and tank or containment lining"
+          }
+        },
+        {
+          "title": "Inspection of prepared surfaces",
+          "text": "Prepared surfaces are checked before the next stage starts.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Inspection of prepared surfaces"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "className": "ind",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Site conditions",
+        "title": [
+          "Site, scope",
+          "and conditions."
+        ],
+        "intro": "These details decide how the work is planned and executed."
+      },
+      "rows": [
+        {
+          "label": "Surfaces",
+          "value": "Steel, concrete, tanks, facades, floors"
+        },
+        {
+          "label": "Condition",
+          "value": "Rust, old coatings, cracks, contamination"
+        },
+        {
+          "label": "Environment",
+          "value": "Indoor or outdoor, coastal, chemical"
+        },
+        {
+          "label": "Access",
+          "value": "Height, confined spaces, permits, PPE"
+        },
+        {
+          "label": "Operations",
+          "value": "Live plant, shutdown, night or weekend work"
+        },
+        {
+          "label": "Documents",
+          "value": "Drawings, BoQ, photos, specification"
+        },
+        {
+          "label": "Service area",
+          "value": "Pakistan-based. Site coverage is confirmed for each enquiry.",
+          "placeholder": "Cities and regions served to be confirmed by Omnex.",
+          "full": true
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "How a preparation",
+        "job runs."
+      ],
+      "text": "From first enquiry to handover, each job follows the same path, so you always know what comes next.",
+      "cta": {
+        "label": "Start with an RFQ",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Surface cleaning and preparation"
+        }
+      },
+      "steps": [
+        {
+          "title": "Receive scope",
+          "text": "You send site details, area, surface condition and any drawings or photos."
+        },
+        {
+          "title": "Assess the surface",
+          "text": "Condition, contamination and access are reviewed before a method is proposed."
+        },
+        {
+          "title": "Select method and route",
+          "text": "The preparation method and execution route are matched to the surface and the next stage."
+        },
+        {
+          "title": "Quote",
+          "text": "You receive a commercial response once technical fit is confirmed."
+        },
+        {
+          "title": "Coordinate execution",
+          "text": "Preparation and repair work planned within your work window."
+        },
+        {
+          "title": "Inspect and hand over",
+          "text": "Prepared surfaces are inspected and handed over against the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "className": "ind prep",
+      "type": "lenses",
+      "heading": {
+        "eyebrow": "Methods and inspection",
+        "title": [
+          "Right method,",
+          "right surface."
+        ],
+        "intro": "The preparation method depends on the surface and on what comes next. Specialist items are offered only where qualified resources exist."
+      },
+      "items": [
+        {
+          "letter": "A",
+          "title": "Surface cleaning",
+          "text": "Removal of dirt, oil, loose paint and contamination.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1762286993278-2f3d6ef1fcfa?auto=format&fit=crop&w=700&q=80",
+            "alt": "Close-up of rusty metal with a crack"
+          }
+        },
+        {
+          "letter": "B",
+          "title": "Abrasive blasting where qualified",
+          "text": "Confirmed per job, depending on the site and on qualified resources being available.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=700&q=80",
+            "alt": "Worker using an angle grinder on metal"
+          }
+        },
+        {
+          "letter": "C",
+          "title": "Repair and waterproofing",
+          "text": "Concrete repair and waterproofing scoped to the surface, confirmed per job.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=700&q=80",
+            "alt": "Worker smoothing a concrete slab with a trowel"
+          }
+        },
+        {
+          "letter": "D",
+          "title": "Inspection",
+          "text": "Checks on the prepared surface before the next stage, so the work is verified, not assumed.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          }
+        }
+      ],
+      "cta": {
+        "label": "Ask about preparation",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Inspection of prepared surfaces"
+        }
+      }
+    },
+    {
+      "id": "related",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Sourcing and services",
+          "that go with it."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "Repair, waterproofing & chemicals",
+          "links": [
+            {
+              "label": "Concrete repair compounds",
+              "href": "/products"
+            },
+            {
+              "label": "Waterproofing materials",
+              "href": "/products"
+            },
+            {
+              "label": "Epoxy primers and injection resins",
+              "href": "/products"
+            },
+            {
+              "label": "Cleaning chemicals and abrasives",
+              "href": "/products"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Connected services",
+          "links": [
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services/coatings"
+            },
+            {
+              "label": "Industrial flooring",
+              "href": "/services/floors"
+            },
+            {
+              "label": "Corrosion protection",
+              "href": "/services/protect"
+            },
+            {
+              "label": "Civil & facility support",
+              "href": "/services/facility"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "plain"
+    },
+    {
+      "id": "boundaries",
+      "className": "bnd",
+      "type": "boundaries",
+      "heading": {
+        "eyebrow": "Boundaries and qualifications",
+        "title": [
+          "What to expect,",
+          "stated plainly."
+        ]
+      },
+      "layers": [
+        {
+          "band": "Surface",
+          "label": "Review",
+          "title": "Assessed per project",
+          "text": "Every requirement is reviewed on its own surface, site and feasibility before any quote."
+        },
+        {
+          "band": "Method",
+          "label": "Selection",
+          "title": "Methods confirmed after assessment",
+          "text": "Preparation methods are selected once the surface and the next stage are known."
+        },
+        {
+          "band": "Specialist",
+          "label": "Qualified only",
+          "title": "Specialist work only where qualified",
+          "text": "Abrasive blasting, epoxy injection or tank lining are offered only where qualified resources exist."
+        },
+        {
+          "band": "Finish",
+          "label": "Inspection",
+          "title": "Inspected before the next stage",
+          "text": "Prepared surfaces are inspected before coating or flooring begins."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "className": "proj",
+      "type": "evidence-grid",
+      "heading": {
+        "eyebrow": "Projects & evidence",
+        "title": [
+          "Verified work",
+          "will appear here."
+        ],
+        "intro": "Project photos, datasheets and references are published only once Omnex has confirmed them and holds client permission."
+      },
+      "cards": [
+        {
+          "title": "Project photos",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Before and after records",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Method statements",
+          "status": "Added where available"
+        },
+        {
+          "title": "Client references",
+          "status": "Only with permission"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "className": "ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Where preparation",
+          "requirements come from."
+        ],
+        "intro": "Typical buyer sectors for surface preparation and restoration enquiries."
+      },
+      "chips": [
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Power & Utilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Oil, Gas & Energy",
+          "href": "/industries"
+        },
+        {
+          "label": "Construction & Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Commercial & Corporate Facilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        },
+        {
+          "label": "Defence & Public Sector Procurement",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Surface preparation enquiry",
+      "title": [
+        "Describe",
+        "the job."
+      ],
+      "text": "Share the site, surface and scope. Photos and drawings help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your scope",
+          "text": "Site, surface, area, conditions and files."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how the work can be executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "kind": "hidden",
+              "id": "type",
+              "label": "",
+              "value": "Services & contracting"
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Site and scope details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "service",
+              "label": "Service *",
+              "kind": "select",
+              "options": [
+                "Surface cleaning and preparation",
+                "Abrasive blasting where qualified",
+                "Concrete repair and waterproofing",
+                "Epoxy injection and tank or containment lining",
+                "Inspection of prepared surfaces",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Facility or site address *",
+              "kind": "text",
+              "required": true,
+              "placeholder": "Facility name, area and city"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "substrate",
+              "label": "Surface, asset or area",
+              "kind": "text",
+              "placeholder": "e.g. steel structure, concrete wall"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "area",
+              "label": "Approximate area",
+              "kind": "text",
+              "placeholder": "e.g. 1,200 sq ft"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 40 steel members, 12 tanks, 3 floors"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "conditions",
+              "label": "Operating conditions",
+              "kind": "text",
+              "placeholder": "e.g. outdoor, coastal, chemical exposure"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "window",
+              "label": "Preferred work window",
+              "kind": "text",
+              "placeholder": "e.g. weekends, shutdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Method or standard preference",
+              "kind": "text",
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "access",
+              "label": "Access restrictions and safety requirements",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "spec",
+              "label": "Scope of work *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "What needs preparing or restoring, current condition and any specification"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Additional notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know: budget range, what follows the preparation, history of the surface"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

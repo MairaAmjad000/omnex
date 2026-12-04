@@ -1,0 +1,7 @@
+/* scope: contact, industries, projects, rfq, services-hub, sourcing */
+/* hero length matched to the product-category page (~585px at 1360 wide) */
+@media(min-width:761px) {
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .hero.hero-rework.sub-rework {padding:136px 0 52px}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sub-rework h1 {font-size:clamp(34px,4.4vw,64px);margin:16px 0 18px}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sub-rework .hero-desc {margin-bottom:28px}
+}

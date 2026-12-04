@@ -1,0 +1,723 @@
+{
+  "key": "service",
+  "slug": "facility",
+  "path": "/services/facility",
+  "seo": {
+    "title": "Civil & facility support — OMNEX Enterprises",
+    "description": "Civil and facility support enquiries with OMNEX Enterprises: renovation, minor civil and repair works, plumbing, electrical, HVAC and maintenance in Pakistan."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting",
+          "href": "/services"
+        },
+        {
+          "label": "Civil & facility support"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Civil & facility",
+        "support works."
+      ],
+      "description": "Renovation, repair and building-services support for commercial and industrial facilities, coordinated on site.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq",
+          "prefill": {
+            "svc": "Renovation, minor civil and repair works"
+          }
+        },
+        {
+          "label": "View service scope",
+          "href": "#scope",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Service scope",
+        "title": [
+          "What this",
+          "service covers."
+        ],
+        "intro": "Each requirement is assessed individually. The scope below describes work Omnex can review, not a promise of availability."
+      },
+      "items": [
+        {
+          "title": "Renovation, minor civil & repair works",
+          "text": "Refurbishment and repair of commercial and industrial spaces.",
+          "image": {
+            "src": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": "Facility maintenance work"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Renovation, minor civil and repair works"
+          }
+        },
+        {
+          "title": "Plumbing, electrical & general repairs",
+          "text": "General repair work scoped to the site and the requirement.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Plumbing, electrical and general repairs"
+          }
+        },
+        {
+          "title": "HVAC installation & service",
+          "text": "Installation and service of HVAC equipment, with qualified resources confirmed per job.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Industrial technical work on site"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "HVAC installation and service"
+          }
+        },
+        {
+          "title": "Facility maintenance & site coordination",
+          "text": "Recurring maintenance and coordination across trades on site.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1772164521270-cbb6ff895111?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Workers painting a large wall from a lift"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Facility maintenance and site coordination"
+          }
+        },
+        {
+          "title": "Site assessment",
+          "text": "The site is reviewed before work is scoped, so the plan matches conditions.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1785257272547-f8dd0b6aa3f5?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction workers on a large steel structure"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Site assessment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "className": "ind",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Site conditions",
+        "title": [
+          "Site, scope",
+          "and conditions."
+        ],
+        "intro": "These details decide how the work is planned and executed."
+      },
+      "rows": [
+        {
+          "label": "Facility",
+          "value": "Office, plant, warehouse, institution"
+        },
+        {
+          "label": "Scope",
+          "value": "Repair, renovation, services, maintenance"
+        },
+        {
+          "label": "Trades",
+          "value": "Civil, plumbing, electrical, HVAC"
+        },
+        {
+          "label": "Access",
+          "value": "Permits, induction, working hours, PPE"
+        },
+        {
+          "label": "Operations",
+          "value": "Occupied building, live plant, phased work"
+        },
+        {
+          "label": "Documents",
+          "value": "Drawings, BoQ, photos, specification"
+        },
+        {
+          "label": "Service area",
+          "value": "Pakistan-based. Site coverage is confirmed for each enquiry.",
+          "placeholder": "Cities and regions served to be confirmed by Omnex.",
+          "full": true
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "How a facility",
+        "job runs."
+      ],
+      "text": "From first enquiry to handover, each job follows the same path, so you always know what comes next.",
+      "cta": {
+        "label": "Start with an RFQ",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Renovation, minor civil and repair works"
+        }
+      },
+      "steps": [
+        {
+          "title": "Receive scope",
+          "text": "You send site details, the work required, and any drawings or photos."
+        },
+        {
+          "title": "Assess the site",
+          "text": "Conditions, access and trades involved are reviewed before a plan is proposed."
+        },
+        {
+          "title": "Plan the route",
+          "text": "Scope is matched to in-house coordination or verified execution partners."
+        },
+        {
+          "title": "Quote",
+          "text": "You receive a commercial response once technical fit is confirmed."
+        },
+        {
+          "title": "Coordinate execution",
+          "text": "Trades and site access coordinated within your work window."
+        },
+        {
+          "title": "Inspect and hand over",
+          "text": "Inspection and handover against the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "className": "ind prep",
+      "type": "lenses",
+      "heading": {
+        "eyebrow": "Coordination and inspection",
+        "title": [
+          "Coordinated",
+          "before it starts."
+        ],
+        "intro": "Facility work involves several trades and an occupied site. Planning and coordination are scoped before work begins."
+      },
+      "items": [
+        {
+          "letter": "A",
+          "title": "Site assessment",
+          "text": "Conditions, access and constraints reviewed on site.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1785257272547-f8dd0b6aa3f5?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction workers on a large steel structure"
+          }
+        },
+        {
+          "letter": "B",
+          "title": "Trade coordination",
+          "text": "Civil, plumbing, electrical and HVAC work sequenced so trades do not clash.",
+          "image": {
+            "src": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=700",
+            "alt": "Facility maintenance work"
+          }
+        },
+        {
+          "letter": "C",
+          "title": "Works on site",
+          "text": "Repair and renovation work carried out to the agreed scope.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1772164521270-cbb6ff895111?auto=format&fit=crop&w=700&q=80",
+            "alt": "Workers painting a large wall from a lift"
+          }
+        },
+        {
+          "letter": "D",
+          "title": "Inspection and handover",
+          "text": "Work checked against the scope before handover, so it is verified, not assumed.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          }
+        }
+      ],
+      "cta": {
+        "label": "Ask about site assessment",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Site assessment"
+        }
+      }
+    },
+    {
+      "id": "related",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Sourcing and services",
+          "that go with it."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "Building & maintenance supplies",
+          "links": [
+            {
+              "label": "Plumbing and electrical items",
+              "href": "/products"
+            },
+            {
+              "label": "HVAC equipment and spares",
+              "href": "/products"
+            },
+            {
+              "label": "Construction and repair materials",
+              "href": "/products"
+            },
+            {
+              "label": "Safety and maintenance supplies",
+              "href": "/products"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Connected services",
+          "links": [
+            {
+              "label": "Industrial flooring",
+              "href": "/services/floors"
+            },
+            {
+              "label": "Floor marking & safety lines",
+              "href": "/services/safety"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services/prepare"
+            },
+            {
+              "label": "Technical installation & IT services",
+              "href": "/services/systems"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "plain"
+    },
+    {
+      "id": "boundaries",
+      "className": "bnd",
+      "type": "boundaries",
+      "heading": {
+        "eyebrow": "Boundaries and qualifications",
+        "title": [
+          "What to expect,",
+          "stated plainly."
+        ]
+      },
+      "layers": [
+        {
+          "band": "Site",
+          "label": "Review",
+          "title": "Assessed per project",
+          "text": "Every requirement is reviewed on its own site, scope and feasibility before any quote."
+        },
+        {
+          "band": "Scope",
+          "label": "Selection",
+          "title": "Scope confirmed after assessment",
+          "text": "Work is scoped once site conditions, access and trades are known."
+        },
+        {
+          "band": "Specialist",
+          "label": "Qualified only",
+          "title": "Qualified trades only",
+          "text": "Electrical, HVAC and similar work is assigned only to qualified resources."
+        },
+        {
+          "band": "Partners",
+          "label": "Execution",
+          "title": "Verified execution partners",
+          "text": "Specialist work is delivered through verified execution partners where required."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "className": "proj",
+      "type": "evidence-grid",
+      "heading": {
+        "eyebrow": "Projects & evidence",
+        "title": [
+          "Verified work",
+          "will appear here."
+        ],
+        "intro": "Project photos, datasheets and references are published only once Omnex has confirmed them and holds client permission."
+      },
+      "cards": [
+        {
+          "title": "Project photos",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Before and after records",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Completion records",
+          "status": "Added where available"
+        },
+        {
+          "title": "Client references",
+          "status": "Only with permission"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "className": "ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Where facility",
+          "requirements come from."
+        ],
+        "intro": "Typical buyer sectors for civil and facility support enquiries."
+      },
+      "chips": [
+        {
+          "label": "Commercial & Corporate Facilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Healthcare & Laboratories",
+          "href": "/industries"
+        },
+        {
+          "label": "Education & Research",
+          "href": "/industries"
+        },
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Defence & Public Sector Procurement",
+          "href": "/industries"
+        },
+        {
+          "label": "Construction & Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Facility support enquiry",
+      "title": [
+        "Describe",
+        "the job."
+      ],
+      "text": "Share the site, the work required and your access rules. Photos and drawings help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your scope",
+          "text": "Site, surface, area, conditions and files."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how the work can be executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "kind": "hidden",
+              "id": "type",
+              "label": "",
+              "value": "Services & contracting"
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Site and scope details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "service",
+              "label": "Service *",
+              "kind": "select",
+              "options": [
+                "Renovation, minor civil and repair works",
+                "Plumbing, electrical and general repairs",
+                "HVAC installation and service",
+                "Facility maintenance and site coordination",
+                "Site assessment",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Facility or site address *",
+              "kind": "text",
+              "required": true,
+              "placeholder": "Facility name, area and city"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "substrate",
+              "label": "Surface, asset or area",
+              "kind": "text",
+              "placeholder": "e.g. office floor, plant room, roof"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "area",
+              "label": "Approximate area",
+              "kind": "text",
+              "placeholder": "e.g. 1,200 sq ft"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 40 steel members, 12 tanks, 3 floors"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "conditions",
+              "label": "Operating conditions",
+              "kind": "text",
+              "placeholder": "e.g. occupied building, live plant"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "window",
+              "label": "Preferred work window",
+              "kind": "text",
+              "placeholder": "e.g. weekends, shutdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Standard or specification preference",
+              "kind": "text",
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "access",
+              "label": "Access restrictions and safety requirements",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "spec",
+              "label": "Scope of work *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "What work is required, current condition and any specification"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Additional notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know: budget range, trades involved, previous works"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

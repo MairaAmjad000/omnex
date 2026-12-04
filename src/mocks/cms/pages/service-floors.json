@@ -1,0 +1,723 @@
+{
+  "key": "service",
+  "slug": "floors",
+  "path": "/services/floors",
+  "seo": {
+    "title": "Industrial flooring — OMNEX Enterprises",
+    "description": "Industrial flooring enquiries with OMNEX Enterprises: epoxy and polyurethane systems, self-levelling floors and heavy-duty finishes in Pakistan."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.pexels.com/photos/36217330/pexels-photo-36217330.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting",
+          "href": "/services"
+        },
+        {
+          "label": "Industrial flooring"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Industrial flooring systems",
+        "chosen for the loads on site."
+      ],
+      "description": "Durable floor systems for plants, warehouses and facilities, chosen for the loads, chemicals and traffic they will see.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq",
+          "prefill": {
+            "svc": "Epoxy and polyurethane systems"
+          }
+        },
+        {
+          "label": "View service scope",
+          "href": "#scope",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Service scope",
+        "title": [
+          "What this",
+          "service covers."
+        ],
+        "intro": "Each requirement is assessed individually. The scope below describes work Omnex can review, not a promise of availability."
+      },
+      "items": [
+        {
+          "title": "Epoxy and polyurethane systems",
+          "text": "Resin floor systems for plants, workshops, warehouses and commercial areas.",
+          "image": {
+            "src": "https://images.pexels.com/photos/36217330/pexels-photo-36217330.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": "Industrial floor surface"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Epoxy and polyurethane systems"
+          }
+        },
+        {
+          "title": "Self-levelling floors",
+          "text": "Levelled working surfaces where the substrate and site allow it.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Worker smoothing a concrete slab with a trowel"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Self-levelling floors"
+          }
+        },
+        {
+          "title": "Heavy-duty, chemical-resistant & anti-slip finishes",
+          "text": "Finishes chosen for wheel loads, spills and wet or oily areas.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Warehouse shelving with industrial items"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Heavy-duty, chemical-resistant and anti-slip finishes"
+          }
+        },
+        {
+          "title": "Anti-static & specialised systems",
+          "text": "Offered only after technical confirmation of the requirement and the execution route.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Industrial technical work on site"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Anti-static or specialised systems"
+          }
+        },
+        {
+          "title": "Floor preparation & inspection",
+          "text": "The substrate is reviewed before application, and the work is inspected afterwards.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Worker using an angle grinder on metal"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Floor preparation and inspection"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "className": "ind",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Site conditions",
+        "title": [
+          "Site, scope",
+          "and conditions."
+        ],
+        "intro": "These details decide how the work is planned and executed."
+      },
+      "rows": [
+        {
+          "label": "Substrate",
+          "value": "Concrete slab, screed, existing coating"
+        },
+        {
+          "label": "Loads",
+          "value": "Foot traffic, forklifts, heavy wheel loads"
+        },
+        {
+          "label": "Exposure",
+          "value": "Chemicals, oils, washdown, temperature"
+        },
+        {
+          "label": "Condition",
+          "value": "New slab or refurbishment, cracks, moisture"
+        },
+        {
+          "label": "Operations",
+          "value": "Live area, phased work, shutdown window"
+        },
+        {
+          "label": "Documents",
+          "value": "Drawings, BoQ, floor photos, specification"
+        },
+        {
+          "label": "Service area",
+          "value": "Pakistan-based. Site coverage is confirmed for each enquiry.",
+          "placeholder": "Cities and regions served to be confirmed by Omnex.",
+          "full": true
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "How a flooring",
+        "job runs."
+      ],
+      "text": "From first enquiry to handover, each job follows the same path, so you always know what comes next.",
+      "cta": {
+        "label": "Start with an RFQ",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Epoxy and polyurethane systems"
+        }
+      },
+      "steps": [
+        {
+          "title": "Receive scope",
+          "text": "You send the area, current floor condition, use of the space and any drawings or photos."
+        },
+        {
+          "title": "Assess the substrate",
+          "text": "Slab condition, moisture, levels and exposure are reviewed before a system is proposed."
+        },
+        {
+          "title": "Select system and route",
+          "text": "The floor system and execution route are matched to loads, chemicals and traffic."
+        },
+        {
+          "title": "Quote",
+          "text": "You receive a commercial response once technical fit is confirmed."
+        },
+        {
+          "title": "Coordinate execution",
+          "text": "Preparation, application and curing planned around your operating window."
+        },
+        {
+          "title": "Inspect and hand over",
+          "text": "Inspection and handover against the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "className": "ind prep",
+      "type": "lenses",
+      "heading": {
+        "eyebrow": "Preparation and inspection",
+        "title": [
+          "The floor depends",
+          "on the slab."
+        ],
+        "intro": "A floor system performs only as well as the substrate beneath it. Preparation is scoped before application, and specialist items are offered only where qualified."
+      },
+      "items": [
+        {
+          "letter": "A",
+          "title": "Substrate assessment",
+          "text": "Condition, cracks, levels and moisture are reviewed before a system is chosen.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=700&q=80",
+            "alt": "Worker smoothing a concrete slab with a trowel"
+          }
+        },
+        {
+          "letter": "B",
+          "title": "Surface preparation",
+          "text": "Cleaning and mechanical preparation to give the system a sound base.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1559527530-dedb553c65c7?auto=format&fit=crop&w=700&q=80",
+            "alt": "Worker using an angle grinder on metal"
+          }
+        },
+        {
+          "letter": "C",
+          "title": "Repair and levelling",
+          "text": "Defects and levels addressed ahead of application where the slab needs it, confirmed per job.",
+          "image": {
+            "src": "https://images.pexels.com/photos/36217330/pexels-photo-36217330.jpeg?auto=compress&cs=tinysrgb&w=700",
+            "alt": "Industrial floor surface"
+          }
+        },
+        {
+          "letter": "D",
+          "title": "Floor inspection",
+          "text": "Checks on preparation, application and the finished floor, so the work is verified, not assumed.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          }
+        }
+      ],
+      "cta": {
+        "label": "Ask about floor preparation",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Floor preparation and inspection"
+        }
+      }
+    },
+    {
+      "id": "related",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Sourcing and services",
+          "that go with it."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "Floor coatings, epoxies & chemicals",
+          "links": [
+            {
+              "label": "Epoxy and polyurethane resins",
+              "href": "/products"
+            },
+            {
+              "label": "Primers, hardeners and fillers",
+              "href": "/products"
+            },
+            {
+              "label": "Waterproofing and repair compounds",
+              "href": "/products"
+            },
+            {
+              "label": "Floor marking paints",
+              "href": "/products"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Connected services",
+          "links": [
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services/coatings"
+            },
+            {
+              "label": "Floor marking & safety lines",
+              "href": "/services/safety"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services/prepare"
+            },
+            {
+              "label": "Corrosion protection",
+              "href": "/services/protect"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "plain"
+    },
+    {
+      "id": "boundaries",
+      "className": "bnd",
+      "type": "boundaries",
+      "heading": {
+        "eyebrow": "Boundaries and qualifications",
+        "title": [
+          "What to expect,",
+          "stated plainly."
+        ]
+      },
+      "layers": [
+        {
+          "band": "Surface",
+          "label": "Review",
+          "title": "Assessed per project",
+          "text": "Every requirement is reviewed on its own specification, site and feasibility before any quote."
+        },
+        {
+          "band": "System",
+          "label": "Selection",
+          "title": "Systems confirmed after assessment",
+          "text": "Floor systems are selected once loads, chemicals and the substrate condition are known."
+        },
+        {
+          "band": "Specialist",
+          "label": "Technical confirmation",
+          "title": "Specialised systems only after confirmation",
+          "text": "Anti-static and other specialised floors are offered only after technical confirmation."
+        },
+        {
+          "band": "Finish",
+          "label": "Partners",
+          "title": "Execution partners where required",
+          "text": "Specialist work is delivered through verified execution partners where required."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "className": "proj",
+      "type": "evidence-grid",
+      "heading": {
+        "eyebrow": "Projects & evidence",
+        "title": [
+          "Verified work",
+          "will appear here."
+        ],
+        "intro": "Project photos, datasheets and references are published only once Omnex has confirmed them and holds client permission."
+      },
+      "cards": [
+        {
+          "title": "Project photos",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Before and after records",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Floor system datasheets",
+          "status": "Added where available"
+        },
+        {
+          "title": "Client references",
+          "status": "Only with permission"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "className": "ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Where flooring",
+          "requirements come from."
+        ],
+        "intro": "Typical buyer sectors for industrial flooring enquiries."
+      },
+      "chips": [
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Food, Chemical & Pharmaceutical Production",
+          "href": "/industries"
+        },
+        {
+          "label": "Commercial & Corporate Facilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Healthcare & Laboratories",
+          "href": "/industries"
+        },
+        {
+          "label": "Construction & Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        },
+        {
+          "label": "Power & Utilities",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Flooring enquiry",
+      "title": [
+        "Describe",
+        "the job."
+      ],
+      "text": "Share the area, current floor and use of the space. Photos and drawings help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your scope",
+          "text": "Site, surface, area, conditions and files."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how the work can be executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "kind": "hidden",
+              "id": "type",
+              "label": "",
+              "value": "Services & contracting"
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Site and scope details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "service",
+              "label": "Service *",
+              "kind": "select",
+              "options": [
+                "Epoxy and polyurethane systems",
+                "Self-levelling floors",
+                "Heavy-duty, chemical-resistant and anti-slip finishes",
+                "Anti-static or specialised systems",
+                "Floor preparation and inspection",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Facility or site address *",
+              "kind": "text",
+              "required": true,
+              "placeholder": "Facility name, area and city"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "substrate",
+              "label": "Surface, asset or area",
+              "kind": "text",
+              "placeholder": "e.g. concrete slab, existing epoxy"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "area",
+              "label": "Approximate area",
+              "kind": "text",
+              "placeholder": "e.g. 1,200 sq ft"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 40 steel members, 12 tanks, 3 floors"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "conditions",
+              "label": "Operating conditions",
+              "kind": "text",
+              "placeholder": "e.g. forklifts, chemicals, washdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "window",
+              "label": "Preferred work window",
+              "kind": "text",
+              "placeholder": "e.g. weekends, shutdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "System, product or standard preference",
+              "kind": "text",
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "access",
+              "label": "Access restrictions and safety requirements",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "spec",
+              "label": "Scope of work *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "What floor is needed, current condition, loads and any specification"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Additional notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know: budget range, colour, previous floor history"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+/* scope: rfq */
+:where([data-page="rfq"]) .rfqp {background:var(--gold)!important}
+:where([data-page="rfq"]) .rfqp li,:where([data-page="rfq"]) .rfqp .pr-li,:where([data-page="rfq"]) .rfqp ul li {color:var(--charcoal)!important}

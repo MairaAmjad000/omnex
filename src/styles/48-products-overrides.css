@@ -1,0 +1,3 @@
+/* scope: products */
+:where([data-page="products"]) .catalog .dp .sg-t>span:only-child,:where([data-page="products"]) .catalog .dp .rg-t>span:only-child,:where([data-page="products"]) .sg-t>span:only-child,:where([data-page="products"]) .rg-t>span:only-child {display:inline!important;min-width:0!important;height:auto!important;padding:0!important;background:none!important;color:var(--charcoal)!important;font:600 15px/1.3 var(--sans)!important;letter-spacing:-.005em!important;text-transform:none!important}
+:where([data-page="products"]) .catalog .dp .sg-t,:where([data-page="products"]) .catalog .dp .rg-t {font:600 15px/1.3 var(--sans);padding-bottom:12px}

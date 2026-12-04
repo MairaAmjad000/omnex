@@ -1,0 +1,9 @@
+/* scope: services-hub */
+:where([data-page="services-hub"]) .sha {display:flex;flex-wrap:wrap;gap:12px}
+:where([data-page="services-hub"]) .sha .btn.ghost {background:transparent;border:1px solid var(--charcoal);color:var(--charcoal)}
+:where([data-page="services-hub"]) .sha .btn.ghost:hover {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+:where([data-page="services-hub"]) .sha .btn.ghost i {transition:transform .25s}
+:where([data-page="services-hub"]) .sha .btn.ghost:hover i {transform:translateX(3px)}
+@media(max-width:640px) {
+  :where([data-page="services-hub"]) .sha {flex-direction:column}
+}

@@ -1,0 +1,73 @@
+/* scope: sourcing */
+/* ===== sourcing & procurement page ===== */
+:where([data-page="sourcing"]) .pws {background:var(--ivory);padding:64px 0}
+:where([data-page="sourcing"]) .pws .head,:where([data-page="sourcing"]) .seqs .head,:where([data-page="sourcing"]) .sitec .head,:where([data-page="sourcing"]) .rel .head {margin-bottom:40px}
+:where([data-page="sourcing"]) .pwx {display:grid;grid-template-columns:.8fr 1.2fr;gap:16px;align-items:stretch}
+:where([data-page="sourcing"]) .pwl {display:flex;flex-direction:column;gap:12px}
+:where([data-page="sourcing"]) .pwt {all:unset;box-sizing:border-box;flex:1;display:grid;grid-template-columns:32px 1fr 24px;gap:16px;align-items:center;padding:24px;background:#fff;border:1px solid rgba(170,118,73,.4);cursor:pointer;color:var(--charcoal);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+:where([data-page="sourcing"]) .pwt .n {font:500 12px/1 var(--mono);letter-spacing:.12em;color:#7A4E22;transition:color .25s}
+:where([data-page="sourcing"]) .pwt .tx {display:flex;flex-direction:column;gap:8px}
+:where([data-page="sourcing"]) .pwt b {font:600 20px/1.25 var(--disp);letter-spacing:-.02em}
+:where([data-page="sourcing"]) .pwt .tx span {font-size:16px;line-height:1.5;color:var(--body);transition:color .25s}
+:where([data-page="sourcing"]) .pwt .ar {font-size:20px;color:var(--bronze);transition:transform .25s ease,color .25s}
+:where([data-page="sourcing"]) .pwt:hover,:where([data-page="sourcing"]) .pwt.on {background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+:where([data-page="sourcing"]) .pwt:hover .n,:where([data-page="sourcing"]) .pwt.on .n,:where([data-page="sourcing"]) .pwt:hover .ar,:where([data-page="sourcing"]) .pwt.on .ar {color:var(--gold)}
+:where([data-page="sourcing"]) .pwt:hover .tx span,:where([data-page="sourcing"]) .pwt.on .tx span {color:var(--sandstone)}
+:where([data-page="sourcing"]) .pwt.on .ar {transform:translateX(4px)}
+:where([data-page="sourcing"]) .pwt:focus-visible {outline:2px solid var(--charcoal);outline-offset:3px}
+:where([data-page="sourcing"]) .pwr {background:#fff;border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze)}
+:where([data-page="sourcing"]) .pwp {display:none;grid-template-columns:1fr;grid-template-rows:220px 1fr;height:100%}
+:where([data-page="sourcing"]) .pwp.on {display:grid;animation:pwin .35s var(--ease-out)}
+@keyframes pwin {from{opacity:0;transform:translateY(8px)}}
+:where([data-page="sourcing"]) .pwi {position:relative;min-height:220px;background:var(--sandstone);overflow:hidden}
+:where([data-page="sourcing"]) .pwi img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+:where([data-page="sourcing"]) .chip2 {position:absolute;left:16px;top:16px;padding:8px 12px;background:var(--ivory);font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7A4E22}
+:where([data-page="sourcing"]) .pwb {padding:32px;display:flex;flex-direction:column}
+:where([data-page="sourcing"]) .pwb h3 {font:600 24px/1.25 var(--disp);letter-spacing:-.02em;color:var(--charcoal)}
+:where([data-page="sourcing"]) .pwb>p {margin-top:8px;font-size:16px;line-height:1.6;color:var(--body)}
+:where([data-page="sourcing"]) .pwb dl {margin:24px 0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+:where([data-page="sourcing"]) .pd {padding:16px 0;border-top:1px solid rgba(170,118,73,.3)}
+:where([data-page="sourcing"]) .pd.wide {grid-column:1/-1}
+:where([data-page="sourcing"]) .pd dt {font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7A4E22;margin-bottom:8px}
+:where([data-page="sourcing"]) .pd dd {margin:0;font-size:16px;line-height:1.5;color:var(--charcoal)}
+:where([data-page="sourcing"]) .pwb .btn {align-self:flex-start;margin-top:auto;min-height:48px;font-size:16px}
+:where([data-page="sourcing"]) .seqs,:where([data-page="sourcing"]) .sitec {padding:64px 0}
+:where([data-page="sourcing"]) .seqs {background:#fff}
+:where([data-page="sourcing"]) .sitec {background:var(--ivory)}
+:where([data-page="sourcing"]) .sc4 {grid-template-columns:repeat(4,1fr);background:#fff}
+:where([data-page="sourcing"]) .sc4 .sc-i {padding:32px 24px}
+:where([data-page="sourcing"]) .sc4 .sc-i .ic {margin-bottom:24px}
+:where([data-page="sourcing"]) .sc4 .sc-i h3 {font-size:20px}
+:where([data-page="sourcing"]) .sc4 .sc-i p {font-size:16px}
+:where([data-page="sourcing"]) .exps {background:#fff;padding:64px 0}
+:where([data-page="sourcing"]) .exg {display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:start}
+:where([data-page="sourcing"]) .exl .tag {display:inline-flex;align-items:center;gap:12px;color:#7A4E22;opacity:1;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+:where([data-page="sourcing"]) .exl .tag:before {content:"";width:36px;height:3px;background:var(--bronze)}
+:where([data-page="sourcing"]) .exl .title {margin:12px 0 16px}
+:where([data-page="sourcing"]) .exl p {font-size:16px;line-height:1.6;color:var(--body);margin-bottom:24px;max-width:440px}
+:where([data-page="sourcing"]) .exn {margin:0;max-width:none}
+:where([data-page="sourcing"]) .exn li {padding:24px 0}
+:where([data-page="sourcing"]) .exn b {font-size:20px}
+:where([data-page="sourcing"]) .exn span {font-size:16px;line-height:1.55}
+@media(max-width:1100px) {
+  :where([data-page="sourcing"]) .sc4 {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px) {
+  :where([data-page="sourcing"]) .pwx {grid-template-columns:1fr}
+  :where([data-page="sourcing"]) .pwl {flex-direction:column}
+}
+@media(max-width:900px) {
+  :where([data-page="sourcing"]) .pws,:where([data-page="sourcing"]) .seqs,:where([data-page="sourcing"]) .sitec,:where([data-page="sourcing"]) .exps {padding:48px 0}
+  :where([data-page="sourcing"]) .exg {grid-template-columns:1fr}
+}
+@media(max-width:560px) {
+  :where([data-page="sourcing"]) .sc4 {grid-template-columns:1fr}
+  :where([data-page="sourcing"]) .pwt {grid-template-columns:24px 1fr;padding:20px 16px}
+  :where([data-page="sourcing"]) .pwt .ar {display:none}
+  :where([data-page="sourcing"]) .pwb {padding:24px 16px}
+  :where([data-page="sourcing"]) .pwb dl {grid-template-columns:1fr}
+  :where([data-page="sourcing"]) .pwb .btn {width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce) {
+  :where([data-page="sourcing"]) .pwp.on {animation:none}
+}

@@ -1,0 +1,35 @@
+/* scope: industries */
+/* ===== industries hub: image mosaic ===== */
+:where([data-page="industries"]) .iag {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+:where([data-page="industries"]) .ix {position:relative;grid-column:span 2;min-height:480px;overflow:hidden;background:var(--charcoal);color:var(--ivory);isolation:isolate}
+:where([data-page="industries"]) .ix:nth-child(5n+1),:where([data-page="industries"]) .ix:nth-child(5n+2) {grid-column:span 3}
+:where([data-page="industries"]) .ix>img {position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease-out)}
+:where([data-page="industries"]) .ix:after {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(25,41,50,.96) 22%,rgba(25,41,50,.7) 55%,rgba(25,41,50,.2) 100%)}
+:where([data-page="industries"]) .ix:hover>img {transform:scale(1.06)}
+:where([data-page="industries"]) .ixc {position:absolute;left:0;right:0;bottom:0;padding:28px}
+:where([data-page="industries"]) .ix h3 {margin:0 0 18px;font:600 clamp(22px,2vw,28px)/1.15 var(--disp);letter-spacing:-.02em;color:#fff}
+:where([data-page="industries"]) .ixg+.ixg {margin-top:14px}
+:where([data-page="industries"]) .ix .k {display:block;margin-bottom:8px;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+:where([data-page="industries"]) .ixp {display:flex;flex-wrap:wrap;gap:4px 0;font:400 15px/1.5 var(--sans)}
+:where([data-page="industries"]) .ixp a {color:rgba(246,243,236,.92);transition:color .2s}
+:where([data-page="industries"]) .ixp a+a:before {content:"·";margin:0 10px;color:var(--gold)}
+:where([data-page="industries"]) .ixp a:hover {color:var(--gold)}
+:where([data-page="industries"]) .ixs {display:grid;gap:4px}
+:where([data-page="industries"]) .ixs a {display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid rgba(246,243,236,.18);font:500 15px/1.4 var(--sans);color:#fff;transition:color .2s,border-color .2s}
+:where([data-page="industries"]) .ixs a i {font-style:normal;color:var(--gold);transition:transform .25s}
+:where([data-page="industries"]) .ixs a:hover {color:var(--gold);border-color:var(--gold)}
+:where([data-page="industries"]) .ixs a:hover i {transform:translate(3px,-3px)}
+:where([data-page="industries"]) .ixe {display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:12px 18px;background:var(--gold);color:var(--charcoal);font:600 14px/1 var(--sans);transition:background-color .2s,gap .25s}
+:where([data-page="industries"]) .ixe:hover {background:#fff;gap:14px}
+@media(max-width:1100px) {
+  :where([data-page="industries"]) .iag {grid-template-columns:repeat(2,minmax(0,1fr))}
+  :where([data-page="industries"]) .ix,:where([data-page="industries"]) .ix:nth-child(5n+1),:where([data-page="industries"]) .ix:nth-child(5n+2) {grid-column:auto}
+}
+@media(max-width:640px) {
+  :where([data-page="industries"]) .iag {grid-template-columns:1fr}
+  :where([data-page="industries"]) .ix {min-height:460px}
+  :where([data-page="industries"]) .ixc {padding:20px}
+}
+@media(prefers-reduced-motion:reduce) {
+  :where([data-page="industries"]) .ix>img,:where([data-page="industries"]) .ixe {transition:none}
+}

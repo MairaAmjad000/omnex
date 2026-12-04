@@ -1,0 +1,281 @@
+/* scope: products */
+/* hero length: match the sourcing & procurement subpage (~565px at 1365px wide) */
+@media(min-width:761px) {
+  :where([data-page="products"]) .hero.hero-rework.sub-rework {padding:136px 0 67px}
+}
+
+/* ===== Catalogue v2: light directory layout (category rail + detail panel) ===== */
+:where([data-page="products"]) .catalog {background:var(--ivory)}
+
+/* toolbar: one joined search bar */
+:where([data-page="products"]) .tb {position:static;grid-template-columns:minmax(0,1fr) 280px;gap:0;padding:0;background:#fff;border:1px solid var(--dline);border-bottom:1px solid var(--dline)}
+:where([data-page="products"]) .srch input {border:0;background:transparent;min-height:58px;box-shadow:none;padding-left:50px}
+:where([data-page="products"]) .srch svg {left:18px}
+:where([data-page="products"]) .srch input:focus {border-color:transparent;box-shadow:none}
+:where([data-page="products"]) .tb:focus-within {border-color:var(--charcoal)}
+:where([data-page="products"]) .indsel select {border:0;border-left:1px solid var(--dline);background:transparent;min-height:58px;padding-inline:16px}
+:where([data-page="products"]) .indsel select:focus {border-color:var(--dline);box-shadow:none}
+:where([data-page="products"]) .sum {margin:18px 0 16px}
+
+/* category rail */
+:where([data-page="products"]) .tiles {display:flex;flex-direction:column;gap:6px}
+:where([data-page="products"]) .tile {flex-direction:row;align-items:stretch;background:#fff;border:1px solid var(--dline);border-left:4px solid transparent;color:var(--charcoal)}
+:where([data-page="products"]) .tile {transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+:where([data-page="products"]) .tile,:where([data-page="products"]) .tile b,:where([data-page="products"]) .tile em {color:var(--charcoal)}
+:where([data-page="products"]) .tile:hover {background:var(--sandstone);color:var(--charcoal);border-color:var(--bronze);border-left-color:var(--bronze);transform:none}
+:where([data-page="products"]) .tile:hover b {color:var(--charcoal)}
+:where([data-page="products"]) .tile:hover .t-img img {transform:scale(1.08)}
+:where([data-page="products"]) .tile:hover em i {transform:translateX(4px)}
+:where([data-page="products"]) .tile .t-img {flex:0 0 84px;width:84px;height:84px;aspect-ratio:auto;overflow:visible}
+:where([data-page="products"]) .tile .t-img img {object-fit:cover}
+:where([data-page="products"]) .tile .t-img:after {background:linear-gradient(to top,rgba(25,41,50,.55),rgba(25,41,50,0) 70%)}
+:where([data-page="products"]) .t-n {left:8px;bottom:7px;font:600 14px/1 var(--mono);letter-spacing:.02em}
+:where([data-page="products"]) .t-hit {top:-6px;right:-6px;min-width:20px;height:20px;padding:0 5px;font-size:11px}
+:where([data-page="products"]) .t-body {justify-content:center;gap:6px;padding:12px 18px}
+:where([data-page="products"]) .t-body b {font-size:16.5px;line-height:1.22}
+:where([data-page="products"]) .t-body em {margin-top:0;font-size:12.5px;color:#7A4E22;opacity:1}
+:where([data-page="products"]) .tile:hover em {color:#7A4E22}
+:where([data-page="products"]) .tile[aria-pressed="true"],:where([data-page="products"]) .tile[aria-pressed="true"]:hover {color:var(--charcoal);background:#fff;border-color:var(--charcoal);border-left-color:var(--bronze);transform:none}
+:where([data-page="products"]) .tile[aria-pressed="true"] b,:where([data-page="products"]) .tile[aria-pressed="true"]:hover b {font-weight:600;color:var(--charcoal)}
+:where([data-page="products"]) .tile[aria-pressed="true"] em,:where([data-page="products"]) .tile[aria-pressed="true"]:hover em {color:var(--charcoal)}
+:where([data-page="products"]) .tile.dim {opacity:.4}
+
+/* no decorative numbers */
+:where([data-page="products"]) .t-n,:where([data-page="products"]) .v-n {display:none}
+:where([data-page="products"]) .t-img:after,:where([data-page="products"]) .v-img:after {display:none}
+
+/* detail panel */
+:where([data-page="products"]) section.dp {padding:0}
+:where([data-page="products"]) .dp {margin-top:0;padding:0;display:block;min-height:0;overflow:visible;background:#fff;color:var(--charcoal);border:1px solid var(--dline)}
+:where([data-page="products"]) .dp-bar {background:var(--ivory);border-bottom:1px solid var(--dline);color:var(--body);padding:12px 24px}
+:where([data-page="products"]) .dp-bar b {color:#7A4E22}
+:where([data-page="products"]) .dp .stp button {border-color:rgba(25,41,50,.4);color:var(--charcoal);background:#fff}
+:where([data-page="products"]) .dp .stp button:hover {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+:where([data-page="products"]) .dp :focus-visible {outline-color:var(--charcoal)}
+:where([data-page="products"]) .view {display:block}
+:where([data-page="products"]) .v-left {display:grid;grid-template-columns:230px minmax(0,1fr);column-gap:28px;row-gap:0;align-items:start;padding:24px;border-right:0;border-bottom:1px solid var(--dline)}
+:where([data-page="products"]) .v-left>*:not(.v-img) {grid-column:2;margin:0 0 12px}
+:where([data-page="products"]) .v-img {grid-column:1;grid-row:1/span 7;aspect-ratio:auto;align-self:stretch;min-height:200px;background:var(--sandstone)}
+:where([data-page="products"]) .v-left h3 {font-size:clamp(24px,2.3vw,32px);color:var(--charcoal)}
+:where([data-page="products"]) .v-left p {color:var(--body);max-width:60ch}
+:where([data-page="products"]) .flag {justify-self:start;border-color:var(--bronze);color:#7A4E22;background:var(--ivory)}
+:where([data-page="products"]) .v-rs em {color:#7A4E22}
+:where([data-page="products"]) .v-rs a {color:var(--charcoal);border-bottom-color:var(--bronze)}
+:where([data-page="products"]) .v-rs a:hover {color:var(--bronze)}
+:where([data-page="products"]) .dp .btn {justify-self:start;background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory);margin-bottom:0}
+:where([data-page="products"]) .dp .btn:hover {background:var(--gold);border-color:var(--gold);color:var(--charcoal)}
+
+/* item groups as cards, items as chips */
+:where([data-page="products"]) .dp ul {margin:0;border-top:0}
+:where([data-page="products"]) .dp li {display:block;grid-template-columns:none;gap:0;padding:0;border-bottom:0;font-weight:inherit;font-size:inherit;max-width:100%;min-width:0}
+:where([data-page="products"]) .v-right {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;padding:20px 24px 24px}
+:where([data-page="products"]) .sg,:where([data-page="products"]) .rg {padding:16px 18px 18px;background:var(--ivory);border:1px solid var(--dline)}
+:where([data-page="products"]) .sg:only-child,:where([data-page="products"]) .sg:last-child:nth-child(odd) {grid-column:1/-1}
+:where([data-page="products"]) .sg-t,:where([data-page="products"]) .rg-t {align-items:center;color:#7A4E22;border-bottom:1px solid var(--bronze)}
+:where([data-page="products"]) .sg-t span:last-child {display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;background:var(--gold);color:var(--charcoal);font-size:11px;letter-spacing:0}
+:where([data-page="products"]) .rg-t:hover {color:var(--charcoal)}
+:where([data-page="products"]) .rg-t:focus-visible {outline-color:var(--charcoal)}
+:where([data-page="products"]) .sg ul,:where([data-page="products"]) .rg ul {display:flex;flex-wrap:wrap;gap:8px;padding-top:14px}
+:where([data-page="products"]) .itm {display:inline-flex;max-width:100%;padding:9px 12px;gap:10px;background:#fff;border:1px solid rgba(25,41,50,.22);color:var(--charcoal);font-size:14px}
+:where([data-page="products"]) .itm i {color:var(--bronze)}
+:where([data-page="products"]) .itm:hover,:where([data-page="products"]) .itm:focus-visible {background:var(--gold);border-color:var(--gold);color:var(--charcoal);padding:9px 12px}
+:where([data-page="products"]) .itm:hover i,:where([data-page="products"]) .itm:focus-visible i {color:var(--charcoal)}
+:where([data-page="products"]) .dp .itm:focus-visible {outline-color:var(--charcoal)}
+
+/* search results + empty state */
+:where([data-page="products"]) .results {padding:8px 24px 24px}
+:where([data-page="products"]) .rg {margin-top:14px}
+:where([data-page="products"]) .r-head h3,:where([data-page="products"]) .none h3 {color:var(--charcoal)}
+:where([data-page="products"]) .none p {color:var(--body)}
+:where([data-page="products"]) .dp .lk {color:var(--charcoal)}
+:where([data-page="products"]) .dp .lk:hover {color:var(--bronze)}
+:where([data-page="products"]) .dp .lk:focus-visible {outline-color:var(--charcoal)}
+
+/* desktop: two-column directory */
+@media(min-width:981px) {
+  :where([data-page="products"]) .catalog .wrap {display:grid;grid-template-columns:minmax(340px,400px) minmax(0,1fr);column-gap:28px;align-items:start}
+  :where([data-page="products"]) .catalog .wrap>.head,:where([data-page="products"]) .catalog .wrap>.tb,:where([data-page="products"]) .catalog .wrap>.sum,:where([data-page="products"]) .catalog .wrap>.note {grid-column:1/-1}
+}
+
+/* tablet / mobile: rail becomes a swipeable strip, panel stacks */
+@media(max-width:980px) {
+  :where([data-page="products"]) .tiles {flex-direction:row;overflow-x:auto;gap:10px;scroll-snap-type:x proximity;padding:10px var(--gutter) 12px;margin-inline:calc(var(--gutter) * -1)}
+  :where([data-page="products"]) .tile {flex:0 0 280px;scroll-snap-align:start}
+  :where([data-page="products"]) .dp {margin-top:10px}
+  :where([data-page="products"]) .v-left {grid-template-columns:1fr}
+  :where([data-page="products"]) .v-left>*:not(.v-img) {grid-column:1}
+  :where([data-page="products"]) .v-img {grid-column:1;grid-row:auto;aspect-ratio:16/9;min-height:0;margin-bottom:16px}
+  :where([data-page="products"]) .v-right {grid-template-columns:1fr}
+}
+@media(max-width:900px) {
+  :where([data-page="products"]) .tb {position:static;grid-template-columns:1fr}
+  :where([data-page="products"]) .indsel select {border-left:0;border-top:1px solid var(--dline)}
+}
+@media(max-width:700px) {
+  :where([data-page="products"]) .dp-bar {padding:12px 16px}
+  :where([data-page="products"]) .v-left,:where([data-page="products"]) .v-right,:where([data-page="products"]) .results {padding-left:16px;padding-right:16px}
+  :where([data-page="products"]) .tile {flex-basis:260px}
+}
+
+/* hide decorative numbers (kept last so nothing overrides them) */
+:where([data-page="products"]) .catalog .dp .sg-t>span:last-child,:where([data-page="products"]) .catalog .dp .rg-t>span:last-child,:where([data-page="products"]) .catalog .t-n,:where([data-page="products"]) .catalog .v-n {display:none!important}
+
+/* item group cards v3: white cards, aligned rows instead of chips */
+:where([data-page="products"]) .catalog .dp .v-right,:where([data-page="products"]) .catalog .dp .view.results {background:var(--ivory)}
+:where([data-page="products"]) .catalog .dp .v-right {gap:16px;padding:20px 24px 24px}
+:where([data-page="products"]) .catalog .dp .sg,:where([data-page="products"]) .catalog .dp .rg {background:#fff;border:1px solid var(--dline);padding:18px 22px 8px}
+:where([data-page="products"]) .catalog .dp .rg {margin-top:16px}
+:where([data-page="products"]) .catalog .dp .sg-t,:where([data-page="products"]) .catalog .dp .rg-t {justify-content:flex-start;gap:10px;align-items:center;padding-bottom:10px;border-bottom:0;color:var(--charcoal);font:600 13px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+:where([data-page="products"]) .catalog .dp .sg-t:before,:where([data-page="products"]) .catalog .dp .rg-t:before {content:"";flex:none;width:8px;height:8px;background:var(--bronze)}
+:where([data-page="products"]) .catalog .dp .sg ul,:where([data-page="products"]) .catalog .dp .rg ul {display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));column-gap:24px;row-gap:0;padding-top:0;border-top:1px solid var(--dline)}
+:where([data-page="products"]) .catalog .dp .sg li,:where([data-page="products"]) .catalog .dp .rg li {border-bottom:1px solid var(--dline)}
+:where([data-page="products"]) .catalog .dp .itm {display:flex;justify-content:space-between;align-items:center;width:100%;padding:13px 4px;gap:12px;border:0;background:transparent;font-size:15px;line-height:1.3;color:var(--charcoal);transition:background-color .2s ease,padding .2s ease}
+:where([data-page="products"]) .catalog .dp .itm i {color:var(--bronze);opacity:.55;transition:transform .2s ease,opacity .2s ease,color .2s ease}
+:where([data-page="products"]) .catalog .dp .itm:hover,:where([data-page="products"]) .catalog .dp .itm:focus-visible {background:var(--ivory);padding:13px 12px;color:var(--charcoal)}
+:where([data-page="products"]) .catalog .dp .itm:hover i,:where([data-page="products"]) .catalog .dp .itm:focus-visible i {opacity:1;color:var(--charcoal);transform:translate(3px,-3px)}
+:where([data-page="products"]) .catalog .dp .rg-t:hover {color:var(--bronze)}
+@media(max-width:980px) {
+  :where([data-page="products"]) .catalog .dp .v-right {padding:16px}
+  :where([data-page="products"]) .catalog .dp .view.results {padding:8px 16px 16px}
+}
+
+/* v4: flat, airy catalogue - dividers instead of boxes */
+
+/* category rail: plain rows */
+:where([data-page="products"]) .catalog .tiles {gap:0;border-top:1px solid var(--dline)}
+:where([data-page="products"]) .catalog .tile,:where([data-page="products"]) .catalog .tile:hover,:where([data-page="products"]) .catalog .tile[aria-pressed="true"],:where([data-page="products"]) .catalog .tile[aria-pressed="true"]:hover {border:0;border-bottom:1px solid var(--dline);border-left:3px solid transparent;background:transparent;transform:none}
+:where([data-page="products"]) .catalog .tile {padding:0}
+:where([data-page="products"]) .catalog .tile:hover {background:rgba(255,255,255,.65);border-left-color:var(--bronze)}
+:where([data-page="products"]) .catalog .tile[aria-pressed="true"],:where([data-page="products"]) .catalog .tile[aria-pressed="true"]:hover {background:#fff;border-left-color:var(--bronze)}
+:where([data-page="products"]) .catalog .tile .t-img {flex-basis:76px;width:76px;height:76px;margin:8px 0 8px 10px}
+:where([data-page="products"]) .catalog .t-body {padding:8px 16px}
+
+/* panel: one white sheet, no outline, no inner strips */
+:where([data-page="products"]) .catalog .dp {border:0;background:#fff}
+:where([data-page="products"]) .catalog .dp-bar {background:transparent;border-bottom:1px solid var(--dline);padding:16px 32px}
+:where([data-page="products"]) .catalog .dp .stp button {border-color:transparent;background:transparent;font-size:20px}
+:where([data-page="products"]) .catalog .dp .stp button:hover {background:var(--ivory);border-color:transparent;color:var(--charcoal)}
+:where([data-page="products"]) .catalog .v-left {padding:32px;border-bottom:0}
+:where([data-page="products"]) .catalog .dp .v-right,:where([data-page="products"]) .catalog .dp .view.results {background:#fff}
+:where([data-page="products"]) .catalog .dp .v-right {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;row-gap:36px;padding:8px 32px 40px}
+:where([data-page="products"]) .catalog .dp .view.results {padding:8px 32px 40px}
+
+/* groups: open columns, no card */
+:where([data-page="products"]) .catalog .dp .sg,:where([data-page="products"]) .catalog .dp .rg {background:transparent;border:0;padding:0}
+:where([data-page="products"]) .catalog .dp .rg {margin-top:32px}
+:where([data-page="products"]) .catalog .dp .sg-t,:where([data-page="products"]) .catalog .dp .rg-t {padding-bottom:12px}
+:where([data-page="products"]) .catalog .dp .sg ul,:where([data-page="products"]) .catalog .dp .rg ul {display:block;border-top:1px solid var(--charcoal)}
+:where([data-page="products"]) .catalog .dp .itm {padding:13px 0}
+:where([data-page="products"]) .catalog .dp .itm:hover,:where([data-page="products"]) .catalog .dp .itm:focus-visible {background:transparent;padding:13px 0 13px 10px;color:var(--bronze)}
+:where([data-page="products"]) .catalog .dp .itm:hover i,:where([data-page="products"]) .catalog .dp .itm:focus-visible i {color:var(--bronze)}
+:where([data-page="products"]) .catalog .dp .itm i {opacity:.7}
+:where([data-page="products"]) .catalog .dp .itm:focus-visible {outline-offset:-2px}
+
+/* note: plain text */
+:where([data-page="products"]) .catalog .note {background:transparent;border:0;border-top:1px solid var(--dline);padding:20px 0 0;margin-top:36px}
+@media(max-width:980px) {
+  :where([data-page="products"]) .catalog .tiles {border-top:0;gap:10px}
+  :where([data-page="products"]) .catalog .tile,:where([data-page="products"]) .catalog .tile:hover,:where([data-page="products"]) .catalog .tile[aria-pressed="true"] {border:1px solid var(--dline);border-left:3px solid transparent}
+  :where([data-page="products"]) .catalog .tile[aria-pressed="true"] {border-left-color:var(--bronze)}
+  :where([data-page="products"]) .catalog .dp-bar {padding:12px 16px}
+  :where([data-page="products"]) .catalog .v-left {padding:20px 16px}
+  :where([data-page="products"]) .catalog .dp .v-right {grid-template-columns:1fr;row-gap:28px;padding:8px 16px 28px}
+  :where([data-page="products"]) .catalog .dp .view.results {padding:8px 16px 28px}
+}
+
+/* v5: spacing instead of lines */
+
+/* item lists */
+:where([data-page="products"]) .catalog .dp .sg ul,:where([data-page="products"]) .catalog .dp .rg ul {display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));column-gap:20px;row-gap:2px;border-top:0;padding-top:4px}
+:where([data-page="products"]) .catalog .dp .sg li,:where([data-page="products"]) .catalog .dp .rg li {border-bottom:0}
+:where([data-page="products"]) .catalog .dp .sg-t,:where([data-page="products"]) .catalog .dp .rg-t {padding-bottom:10px}
+:where([data-page="products"]) .catalog .dp .itm {padding:10px 12px;margin-left:-12px;width:calc(100% + 12px);color:var(--charcoal)}
+:where([data-page="products"]) .catalog .dp .itm i {opacity:0;transform:translate(-4px,4px)}
+:where([data-page="products"]) .catalog .dp .itm:hover,:where([data-page="products"]) .catalog .dp .itm:focus-visible {background:var(--ivory);padding:10px 12px;color:var(--charcoal)}
+:where([data-page="products"]) .catalog .dp .itm:hover i,:where([data-page="products"]) .catalog .dp .itm:focus-visible i {opacity:1;color:var(--bronze);transform:none}
+:where([data-page="products"]) .catalog .dp .v-right {row-gap:28px}
+
+/* category rail: no row dividers */
+:where([data-page="products"]) .catalog .tiles {border-top:0;gap:4px}
+:where([data-page="products"]) .catalog .tile,:where([data-page="products"]) .catalog .tile:hover,:where([data-page="products"]) .catalog .tile[aria-pressed="true"],:where([data-page="products"]) .catalog .tile[aria-pressed="true"]:hover {border-bottom:0}
+@media(max-width:980px) {
+  :where([data-page="products"]) .catalog .tiles {gap:10px}
+  :where([data-page="products"]) .catalog .tile,:where([data-page="products"]) .catalog .tile:hover,:where([data-page="products"]) .catalog .tile[aria-pressed="true"] {border:1px solid var(--dline);border-left:3px solid transparent}
+  :where([data-page="products"]) .catalog .tile[aria-pressed="true"] {border-left-color:var(--bronze)}
+  :where([data-page="products"]) .catalog .dp .itm {margin-left:0;width:100%}
+}
+
+/* v6: soft filled item tiles - clickable but not boxy */
+:where([data-page="products"]) .catalog .dp .sg ul,:where([data-page="products"]) .catalog .dp .rg ul {column-gap:10px;row-gap:8px;padding-top:2px}
+:where([data-page="products"]) .catalog .dp .itm {margin-left:0;width:100%;padding:13px 16px;background:var(--ivory);border:0;color:var(--charcoal);font-weight:500}
+:where([data-page="products"]) .catalog .dp .itm i {opacity:1;color:var(--bronze);transform:none}
+:where([data-page="products"]) .catalog .dp .itm:hover,:where([data-page="products"]) .catalog .dp .itm:focus-visible {background:var(--gold);color:var(--charcoal);padding:13px 16px}
+:where([data-page="products"]) .catalog .dp .itm:hover i,:where([data-page="products"]) .catalog .dp .itm:focus-visible i {color:var(--charcoal);transform:translate(3px,-3px)}
+:where([data-page="products"]) .catalog .dp .itm:focus-visible {outline:2px solid var(--charcoal);outline-offset:2px}
+:where([data-page="products"]) .catalog .dp .v-right {row-gap:32px}
+
+/* item cards with icons */
+:where([data-page="products"]) .catalog .dp .itm.has-ic {justify-content:flex-start;gap:14px;width:100%;padding:10px 14px 10px 10px;background:var(--ivory);border:1px solid transparent;border-radius:10px;color:var(--charcoal);transition:background-color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease}
+:where([data-page="products"]) .catalog .dp .sg li:has(.has-ic),:where([data-page="products"]) .catalog .dp .rg li:has(.has-ic) {border-bottom:0;margin-bottom:8px}
+:where([data-page="products"]) .catalog .dp .sg ul:has(.has-ic),:where([data-page="products"]) .catalog .dp .rg ul:has(.has-ic) {border-top:0;padding-top:12px}
+:where([data-page="products"]) .catalog .dp .itm.has-ic .ic {flex:none;box-sizing:content-box;width:22px;height:22px;padding:9px;background:#fff;border:1px solid var(--dline);border-radius:8px;color:var(--bronze);transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+:where([data-page="products"]) .catalog .dp .itm.has-ic>span {flex:1;min-width:0;font-weight:500}
+:where([data-page="products"]) .catalog .dp .itm.has-ic i {margin-left:auto;opacity:.6}
+:where([data-page="products"]) .catalog .dp .itm.has-ic:hover,:where([data-page="products"]) .catalog .dp .itm.has-ic:focus-visible {background:#fff;border-color:var(--bronze);padding:10px 14px 10px 10px;color:var(--charcoal);transform:translateY(-1px);box-shadow:0 6px 16px -8px rgba(25,41,50,.35)}
+:where([data-page="products"]) .catalog .dp .itm.has-ic:hover .ic,:where([data-page="products"]) .catalog .dp .itm.has-ic:focus-visible .ic {background:var(--bronze);border-color:var(--bronze);color:#fff}
+:where([data-page="products"]) .catalog .dp .itm.has-ic:hover i,:where([data-page="products"]) .catalog .dp .itm.has-ic:focus-visible i {color:var(--bronze);opacity:1}
+@media(prefers-reduced-motion:reduce) {
+  :where([data-page="products"]) .catalog .dp .itm.has-ic {transition:none}
+  :where([data-page="products"]) .catalog .dp .itm.has-ic:hover {transform:none}
+}
+
+/* remove square bullets before group titles */
+:where([data-page="products"]) .catalog .dp .sg-t:before,:where([data-page="products"]) .catalog .dp .rg-t:before,:where([data-page="products"]) .sg-t:before,:where([data-page="products"]) .rg-t:before {content:none!important;display:none!important}
+
+/* remove category counter */
+:where([data-page="products"]) #dpl {display:none!important}
+:where([data-page="products"]) .catalog .dp-bar .stp {margin-left:auto}
+
+/* category stepper buttons */
+:where([data-page="products"]) .catalog .dp-bar {padding:12px 32px}
+:where([data-page="products"]) .catalog .dp .stp {gap:10px}
+:where([data-page="products"]) .catalog .dp .stp button {display:inline-grid;place-items:center;width:42px;height:42px;padding:0;border-radius:50%;border:1px solid var(--dline);background:#fff;color:var(--charcoal);font-size:0;line-height:0;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .2s ease,box-shadow .2s ease}
+:where([data-page="products"]) .catalog .dp .stp button svg {display:block;transition:transform .2s ease}
+:where([data-page="products"]) .catalog .dp .stp button:hover {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory);transform:none;box-shadow:0 6px 14px -8px rgba(25,41,50,.5)}
+:where([data-page="products"]) .catalog .dp .stp #prev:hover svg {transform:translateX(-2px)}
+:where([data-page="products"]) .catalog .dp .stp #next:hover svg {transform:translateX(2px)}
+:where([data-page="products"]) .catalog .dp .stp button:active {transform:scale(.93);background:var(--bronze);border-color:var(--bronze);color:#fff;box-shadow:none}
+:where([data-page="products"]) .catalog .dp .stp button:focus-visible {outline:2px solid var(--bronze);outline-offset:3px}
+:where([data-page="products"]) .catalog .dp .stp button:focus:not(:focus-visible) {outline:none}
+@media(max-width:700px) {
+  :where([data-page="products"]) .catalog .dp-bar {padding:10px 16px}
+  :where([data-page="products"]) .catalog .dp .stp button {width:40px;height:40px}
+}
+@media(prefers-reduced-motion:reduce) {
+  :where([data-page="products"]) .catalog .dp .stp button,:where([data-page="products"]) .catalog .dp .stp button svg {transition:none}
+}
+
+/* remove the top bar row; stepper floats over the card corner */
+:where([data-page="products"]) .catalog .dp {position:relative}
+:where([data-page="products"]) .catalog .dp-bar {height:0;min-height:0;padding:0;border:0;margin:0;overflow:visible;background:transparent}
+:where([data-page="products"]) .catalog .dp .stp {position:absolute;top:16px;right:24px;z-index:3;margin:0}
+@media(max-width:700px) {
+  :where([data-page="products"]) .catalog .dp .stp {top:12px;right:12px}
+}
+
+/* keep header text clear of the floating stepper buttons */
+@media(min-width:1180px) {
+  :where([data-page="products"]) .catalog .v-left>*:not(.v-img) {box-sizing:border-box;padding-right:108px}
+}
+@media(min-width:981px) and (max-width:1179px) {
+  :where([data-page="products"]) .catalog .v-left {grid-template-columns:1fr}
+  :where([data-page="products"]) .catalog .v-left>*:not(.v-img) {grid-column:1}
+}
+
+/* flag note: plain text, not a boxed pill */
+:where([data-page="products"]) .catalog .v-left .flag,:where([data-page="products"]) .flag {display:block;padding:0;border:0;border-radius:0;background:transparent;font:500 14px/1.5 var(--sans);letter-spacing:0;text-transform:none;color:var(--bronze)}
+
+/* hide "N item types" counts on category tiles */
+:where([data-page="products"]) .catalog .t-body em>span {display:none}
+:where([data-page="products"]) .catalog .t-body em {justify-content:flex-end}
+:where([data-page="products"]) #sum:empty {display:none}

@@ -1,0 +1,147 @@
+/* scope: about */
+/* ===== About page (light) ===== */
+:where([data-page="about"]) .ab-intro .tag,:where([data-page="about"]) .ab-docs .tag {display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7A4E22;opacity:1;font-weight:500}
+:where([data-page="about"]) .ab-intro .tag:before,:where([data-page="about"]) .ab-docs .tag:before {content:"";width:36px;height:3px;background:var(--bronze)}
+
+/* collage */
+
+/* proposition strip */
+
+/* intro */
+:where([data-page="about"]) .ab-intro {background:#fff}
+:where([data-page="about"]) .ab-intro-grid {display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,96px);align-items:start}
+:where([data-page="about"]) .ab-lead {font:400 clamp(22px,2.1vw,30px)/1.32 var(--sans);letter-spacing:-.018em;margin:18px 0 22px;color:var(--charcoal);text-wrap:pretty;max-width:30em}
+:where([data-page="about"]) .ab-lead strong,:where([data-page="about"]) .ab-lead b {font-weight:600}
+:where([data-page="about"]) .ab-sub {font-size:17px;color:var(--body);max-width:560px}
+:where([data-page="about"]) .ab-dl {margin:0;border-top:1px solid rgba(170,118,73,.45)}
+:where([data-page="about"]) .ab-dl>div {display:grid;grid-template-columns:130px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(170,118,73,.45)}
+:where([data-page="about"]) .ab-dl dt {font-size:14px;font-weight:500;color:#7A4E22;padding-top:3px}
+:where([data-page="about"]) .ab-dl dd {margin:0;font:500 17px/1.4 var(--sans);letter-spacing:-.015em}
+
+/* what we do / do not claim */
+:where([data-page="about"]) .ab-honest {background:#fff}
+:where([data-page="about"]) .ab-two {display:grid;grid-template-columns:1fr 1fr;gap:16px}
+:where([data-page="about"]) .ab-panel {padding:clamp(26px,3vw,40px);border-radius:0;box-sizing:border-box}
+:where([data-page="about"]) .ab-panel.yes {background:var(--ivory);border:1px solid rgba(170,118,73,.4);border-top:4px solid var(--bronze)}
+:where([data-page="about"]) .ab-panel.no {background:#fff;border:1px solid rgba(25,41,50,.35);border-top:4px solid var(--charcoal)}
+:where([data-page="about"]) .ab-panel h3 {font-size:clamp(24px,2.4vw,34px);line-height:1.05;letter-spacing:-.04em;margin-bottom:20px}
+:where([data-page="about"]) .ab-panel li {position:relative;padding:14px 0 14px 38px;border-top:1px solid rgba(170,118,73,.3);font-size:16.5px;line-height:1.5}
+:where([data-page="about"]) .ab-panel li:before {position:absolute;left:0;top:14px;width:24px;height:24px;border-radius:0;display:grid;place-items:center;font:600 13px/1 var(--sans)}
+:where([data-page="about"]) .ab-panel.yes li:before {content:"✓";background:var(--bronze);color:#fff}
+:where([data-page="about"]) .ab-panel.no li:before {content:"–";border:1px solid rgba(25,41,50,.45);color:var(--charcoal);font-size:15px}
+
+/* three sourcing routes */
+:where([data-page="about"]) .ab-routes {background:#EFE9DE}
+:where([data-page="about"]) .ab-rgrid {display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+:where([data-page="about"]) .ab-route {display:flex;flex-direction:column;background:#fff;border:1px solid rgba(170,118,73,.35);border-top:4px solid var(--bronze);border-radius:0;overflow:hidden;padding:26px 26px 28px}
+:where([data-page="about"]) .ab-rimg {margin:-26px -26px 24px;aspect-ratio:16/10;overflow:hidden;background:#EFE9DE}
+:where([data-page="about"]) .ab-rimg img {width:100%;height:100%;object-fit:cover;display:block}
+:where([data-page="about"]) .ab-flow {display:flex;align-items:center;gap:8px;margin-bottom:26px;font-size:12.5px;font-weight:500}
+:where([data-page="about"]) .ab-flow span {padding:8px 12px;border:1px solid rgba(170,118,73,.6);border-radius:999px;background:var(--ivory);text-align:center;line-height:1.2}
+:where([data-page="about"]) .ab-flow i {position:relative;flex:1;min-width:22px;height:1px;background:var(--bronze)}
+:where([data-page="about"]) .ab-flow i:after {content:"";position:absolute;right:0;top:-4px;border:4px solid transparent;border-left:7px solid var(--bronze);border-right:0}
+:where([data-page="about"]) .ab-route h3 {font-size:clamp(22px,2vw,28px);line-height:1.08;letter-spacing:-.04em;margin-bottom:12px}
+:where([data-page="about"]) .ab-route p {font-size:15.5px;line-height:1.55;color:var(--body)}
+:where([data-page="about"]) .ab-route ul {margin:18px 0 24px;border-top:1px solid rgba(170,118,73,.3)}
+:where([data-page="about"]) .ab-route li {padding:10px 0;border-bottom:1px solid rgba(170,118,73,.3);font-size:15px}
+:where([data-page="about"]) .ab-route .go {margin-top:auto;align-self:flex-start;display:inline-flex;gap:8px;padding-bottom:3px;border-bottom:1px solid currentColor;font-weight:600;font-size:14px;transition:color .25s}
+:where([data-page="about"]) .ab-route .go:hover {color:var(--bronze)}
+
+/* credentials & downloads */
+:where([data-page="about"]) .ab-docs {background:var(--ivory)}
+:where([data-page="about"]) .ab-docs-grid {display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,90px);align-items:start}
+:where([data-page="about"]) .ab-docs-copy {position:sticky;top:130px}
+:where([data-page="about"]) .ab-docs-copy h2 {font-size:clamp(34px,4.4vw,64px);line-height:.96;letter-spacing:-.06em;margin:16px 0 18px}
+:where([data-page="about"]) .ab-docs-copy p {color:var(--body);font-size:17px;max-width:420px}
+:where([data-page="about"]) .ab-shelf {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+:where([data-page="about"]) .ab-doc {display:flex;gap:16px;align-items:flex-start;padding:20px;background:#fff;border:1.5px dashed rgba(170,118,73,.6);border-radius:16px}
+:where([data-page="about"]) .ab-file {flex:none;display:grid;place-items:end center;width:40px;height:50px;padding-bottom:6px;background:var(--sandstone);clip-path:polygon(0 0,68% 0,100% 24%,100% 100%,0 100%);font:600 10px/1 var(--sans);letter-spacing:.06em;color:#7A4E22}
+:where([data-page="about"]) .ab-doc h3 {font-size:18px;line-height:1.2;letter-spacing:-.025em;font-weight:500}
+:where([data-page="about"]) .ab-doc .st {display:flex;align-items:center;gap:8px;margin-top:8px;font-size:13.5px;line-height:1.35;color:var(--body)}
+:where([data-page="about"]) .ab-doc .st:before {content:"";flex:none;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--bronze)}
+
+/* bento grid: photos only, fully filled */
+:where([data-page="about"]) .ab-intro-grid {grid-template-columns:.95fr 1.05fr;align-items:center}
+:where([data-page="about"]) .ab-bento {display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:12px;min-height:0;height:clamp(340px,30vw,400px)}
+:where([data-page="about"]) .ab-bento .bt {position:relative;margin:0;overflow:hidden;border-radius:0;min-width:0;min-height:0;background:var(--sandstone)}
+:where([data-page="about"]) .ab-bento img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease-out)}
+:where([data-page="about"]) .ab-bento .bt:hover img {transform:scale(1.06)}
+:where([data-page="about"]) .ab-bento .a {grid-column:1/3;grid-row:1/3}
+:where([data-page="about"]) .ab-bento .b {grid-column:3;grid-row:1/3}
+:where([data-page="about"]) .ab-bento .c {grid-column:1;grid-row:3}
+:where([data-page="about"]) .ab-bento .d {grid-column:2;grid-row:3}
+:where([data-page="about"]) .ab-bento .e {grid-column:3;grid-row:3}
+
+/* profile strip below the intro */
+:where([data-page="about"]) .ab-profile {background:#fff;padding-top:0}
+:where([data-page="about"]) .ab-profile .ab-dl {display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid rgba(170,118,73,.45)}
+:where([data-page="about"]) .ab-profile .ab-dl>div {display:block;padding:22px 22px 26px 0;border-bottom:0}
+:where([data-page="about"]) .ab-profile .ab-dl>div+div {padding-left:22px;border-left:1px solid rgba(170,118,73,.3)}
+:where([data-page="about"]) .ab-profile .ab-dl dt {padding:0 0 8px}
+:where([data-page="about"]) .ab-profile .ab-dl dd {font-size:16px}
+@media(max-width:1000px) {
+  :where([data-page="about"]) .ab-profile .ab-dl {grid-template-columns:repeat(2,1fr)}
+  :where([data-page="about"]) .ab-profile .ab-dl>div,:where([data-page="about"]) .ab-profile .ab-dl>div+div {padding:18px 18px 20px 0;border-left:0;border-top:1px solid rgba(170,118,73,.3)}
+  :where([data-page="about"]) .ab-profile .ab-dl>div:first-child,:where([data-page="about"]) .ab-profile .ab-dl>div:nth-child(2) {border-top:0}
+}
+@media(max-width:900px) {
+  :where([data-page="about"]) .ab-intro-grid {grid-template-columns:1fr}
+  :where([data-page="about"]) .ab-bento {height:400px}
+}
+@media(max-width:600px) {
+  :where([data-page="about"]) .ab-profile .ab-dl {grid-template-columns:1fr}
+  :where([data-page="about"]) .ab-profile .ab-dl>div:nth-child(2) {border-top:1px solid rgba(170,118,73,.3)}
+  :where([data-page="about"]) .ab-bento {grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,1fr);height:380px}
+  :where([data-page="about"]) .ab-bento .a {grid-column:1/3;grid-row:1/3}
+  :where([data-page="about"]) .ab-bento .b {grid-column:1;grid-row:3/5}
+  :where([data-page="about"]) .ab-bento .c {grid-column:2;grid-row:3}
+  :where([data-page="about"]) .ab-bento .d {grid-column:2;grid-row:4}
+  :where([data-page="about"]) .ab-bento .e {display:none}
+}
+
+/* section backgrounds for rhythm */
+:where([data-page="about"]) #industries.ab-ind {background:#fff}
+@media(max-width:1000px) {
+  :where([data-page="about"]) .ab-rgrid {grid-template-columns:1fr}
+  :where([data-page="about"]) .ab-route {max-width:640px}
+}
+@media(max-width:900px) {
+  :where([data-page="about"]) .ab-intro-grid,:where([data-page="about"]) .ab-two,:where([data-page="about"]) .ab-docs-grid {grid-template-columns:1fr}
+  :where([data-page="about"]) .ab-docs-copy {position:static}
+  :where([data-page="about"]) .ab-route {max-width:none}
+}
+@media(max-width:600px) {
+  :where([data-page="about"]) .ab-shelf {grid-template-columns:1fr}
+  :where([data-page="about"]) .ab-dl>div {grid-template-columns:1fr;gap:4px}
+}
+
+/* coverage redesign */
+:where([data-page="about"]) .rel .relg {grid-template-columns:1fr;gap:20px}
+:where([data-page="about"]) .rel .relbox {display:grid;grid-template-columns:minmax(260px,.8fr) 2fr;padding:0;border:1px solid var(--dline);border-top:4px solid var(--bronze);background:#fff;overflow:hidden}
+:where([data-page="about"]) .rel .rimg {position:relative;margin:0;min-height:260px;background:var(--charcoal)}
+:where([data-page="about"]) .rel .rimg img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+:where([data-page="about"]) .rel .rimg figcaption {position:relative;z-index:1;height:100%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:28px;color:#fff}
+:where([data-page="about"]) .rel .rimg .tag {color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+:where([data-page="about"]) .rel .rimg h3 {margin:0;color:#fff;font-size:clamp(26px,2.6vw,36px);line-height:1.05}
+:where([data-page="about"]) .rel .rimg .cnt {font-size:13px;color:rgba(255,255,255,.75)}
+:where([data-page="about"]) .rel .relist {display:grid;grid-template-columns:1fr 1fr;align-content:center;padding:12px 32px}
+:where([data-page="about"]) .rel .relist a {display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;padding:16px 0;border-top:1px solid var(--dline);font-weight:500;line-height:1.3}
+:where([data-page="about"]) .rel .relist a:nth-child(-n+2) {border-top:0}
+:where([data-page="about"]) .rel .relist a b {font:500 12px/1 var(--mono,monospace);color:var(--bronze);letter-spacing:.06em}
+:where([data-page="about"]) .rel .relist a em {font-style:normal}
+:where([data-page="about"]) .rel .relist a span {color:var(--bronze);transition:transform .25s}
+:where([data-page="about"]) .rel .relist a:hover {color:var(--bronze);padding-left:0}
+:where([data-page="about"]) .rel .relist a:hover span {transform:translate(3px,-3px)}
+:where([data-page="about"]) .rel .relist a:nth-child(odd) {padding-right:20px}
+:where([data-page="about"]) .rel .relist a:nth-child(even) {padding-left:20px;border-left:1px solid var(--dline);grid-template-columns:34px 1fr auto}
+@media(max-width:900px) {
+  :where([data-page="about"]) .rel .relbox {grid-template-columns:1fr}
+  :where([data-page="about"]) .rel .rimg {min-height:180px}
+  :where([data-page="about"]) .rel .relist {padding:8px 22px}
+}
+@media(max-width:600px) {
+  :where([data-page="about"]) .rel .relist {grid-template-columns:1fr}
+  :where([data-page="about"]) .rel .relist a:nth-child(2) {border-top:1px solid var(--dline)}
+  :where([data-page="about"]) .rel .relist a:nth-child(even) {border-left:0;padding-left:0}
+  :where([data-page="about"]) .rel .relist a:nth-child(odd) {padding-right:0}
+}

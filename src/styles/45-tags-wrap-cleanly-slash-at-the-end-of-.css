@@ -1,0 +1,26 @@
+/* scope: about, category, contact, home, industries, products, projects, rfq, services-hub, sourcing */
+/* tags: wrap cleanly, slash at the end of each item, readable on dark cards */
+:where([data-page]:not([data-page="service"])) .ci-tags {display:flex;flex-wrap:wrap;gap:2px 0;padding:0;margin-left:0}
+:where([data-page]:not([data-page="service"])) .ci-tags li {margin:0!important;display:inline}
+:where([data-page]:not([data-page="service"])) .ci-tags li+li:before {content:none!important}
+:where([data-page]:not([data-page="service"])) .ci-tags li:not(:last-child):after {content:"/";margin:0 9px;opacity:.45}
+:where([data-page]:not([data-page="service"])) .ci-tags li {color:var(--bronze)!important}
+:where([data-page]:not([data-page="service"])) .ci.dark .ci-tags li,:where([data-page]:not([data-page="service"])) .ci[data-dark] .ci-tags li,:where([data-page]:not([data-page="service"])) [class*="dark"] .ci-tags li {color:#D7AA7F!important}
+
+/* text links: same underline position, bigger tap area added above the text */
+@media(pointer:coarse) {
+  :where([data-page]:not([data-page="service"])) a.go,:where([data-page]:not([data-page="service"])) a.ixe {display:inline-block!important;min-height:0!important;padding-top:14px;margin-top:-14px}
+  :where([data-page]:not([data-page="service"])) .ixs a,:where([data-page]:not([data-page="service"])) .ixp a {display:inline-block;min-height:0;padding-block:11px}
+}
+:where([data-page]:not([data-page="service"])) .ci a.go {margin-left:0!important;margin-right:24px}
+:where([data-page]:not([data-page="service"])) .ci-tags li,:where([data-page]:not([data-page="service"])) .ci .ci-tags li {color:inherit!important;opacity:.82;font-size:14px}
+@media(max-width:700px) {
+  :where([data-page]:not([data-page="service"])) .ci-tags {display:block}
+  :where([data-page]:not([data-page="service"])) .ci-tags li {display:block;padding:2px 0!important}
+  :where([data-page]:not([data-page="service"])) .ci-tags li:after {content:none!important}
+}
+:where([data-page]:not([data-page="service"])) .ci a.go {margin-right:20px}
+@media(max-width:760px) {
+  :where([data-page]:not([data-page="service"])) header .nav>a.btn {display:none!important}
+  :where([data-page]:not([data-page="service"])) header .menu-btn {margin-left:auto}
+}

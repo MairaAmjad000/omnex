@@ -1,0 +1,2 @@
+/* scope: industries, projects, services-hub, sourcing */
+:where([data-page="industries"],[data-page="projects"],[data-page="services-hub"],[data-page="sourcing"]) .rfq-copy .nx li {grid-template-columns:1fr!important}

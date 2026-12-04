@@ -1,0 +1,663 @@
+{
+  "key": "services-hub",
+  "slug": "services",
+  "path": "/services",
+  "seo": {
+    "title": "Services & Contracting — OMNEX Enterprises",
+    "description": "Industrial painting, protective coatings, flooring, floor marking, surface preparation, corrosion protection, facility support and technical installation. Services are scoped to each site, with specialist work through verified partners."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2200&q=80",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Technical Services.",
+        "Practical Execution."
+      ],
+      "description": "Industrial flooring, protective coatings, facility support and other selected service capabilities, scoped to each site. Specialist work uses verified execution partners where required.",
+      "ctas": [
+        {
+          "label": "Submit an RFQ",
+          "href": "/rfq?type=Services%20%26%20Contracting"
+        },
+        {
+          "label": "Explore Services",
+          "href": "#services",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "className": "shs",
+      "type": "service-showcase",
+      "heading": {
+        "eyebrow": "Service Types",
+        "title": [
+          "Seven Service",
+          "Capabilities."
+        ],
+        "intro": "Select a service to see its scope. Procurement support is covered separately under"
+      },
+      "introLink": {
+        "label": "Sourcing & Procurement",
+        "href": "/sourcing",
+        "after": "."
+      },
+      "services": [
+        {
+          "id": "coatings",
+          "icon": "<rect height=\"6\" rx=\"2\" width=\"16\" x=\"2\" y=\"2\"></rect><path d=\"M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2\"></path><rect height=\"6\" rx=\"1\" width=\"4\" x=\"8\" y=\"16\"></rect>",
+          "navLabel": "Industrial painting & protective coatings",
+          "title": "Industrial painting & protective coatings",
+          "text": "Protective finishes for steel, plant and building surfaces, selected against the specification and site conditions.",
+          "image": {
+            "src": "https://images.pexels.com/photos/36184230/pexels-photo-36184230.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Interior and exterior commercial painting",
+            "Industrial steelwork",
+            "Spray application and protective linings",
+            "Systems chosen to the specification"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/coatings"
+          }
+        },
+        {
+          "id": "floors",
+          "icon": "<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"></path><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"></path><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"></path>",
+          "navLabel": "Industrial flooring",
+          "title": "Industrial flooring",
+          "text": "The working surface of a facility: durable floor systems chosen for the loads, chemicals and traffic they will see.",
+          "image": {
+            "src": "https://images.pexels.com/photos/36217330/pexels-photo-36217330.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Epoxy and polyurethane systems",
+            "Self-levelling floors",
+            "Heavy-duty, chemical-resistant and anti-slip finishes",
+            "Anti-static or specialised systems only after technical confirmation"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/floors"
+          },
+          "reverse": true
+        },
+        {
+          "id": "safety",
+          "icon": "<path d=\"M8 3 5 21\"></path><path d=\"m16 3 3 18\"></path><path d=\"M12 4v3M12 10.5v3M12 17v3\"></path>",
+          "navLabel": "Floor marking & safety lines",
+          "title": "Floor marking & safety lines",
+          "text": "The markings that organise safe movement across warehouses, plants, car parks and roads.",
+          "image": {
+            "src": "https://images.pexels.com/photos/31601977/pexels-photo-31601977.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Warehouse and forklift lines",
+            "Safety zoning and 5S visual management",
+            "Parking and road markings",
+            "Pavement signs and symbols"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/safety"
+          }
+        },
+        {
+          "id": "prepare",
+          "icon": "<path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z\"></path>",
+          "navLabel": "Surface preparation & restoration",
+          "title": "Surface preparation & restoration",
+          "text": "Good preparation is what every coating and floor system depends on, so it is scoped before anything is applied.",
+          "image": {
+            "src": "https://images.pexels.com/photos/1145434/pexels-photo-1145434.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Surface cleaning and preparation",
+            "Abrasive blasting where qualified",
+            "Concrete repair and waterproofing",
+            "Epoxy injection and tank or containment lining where qualified"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/prepare"
+          },
+          "reverse": true
+        },
+        {
+          "id": "protect",
+          "icon": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path><path d=\"m9 12 2 2 4-4\"></path>",
+          "navLabel": "Corrosion protection",
+          "title": "Corrosion protection",
+          "text": "Systems that keep steel and plant from deteriorating, specified to the environment and the asset.",
+          "image": {
+            "src": "https://images.pexels.com/photos/37235036/pexels-photo-37235036.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Anti-corrosion and anti-rust systems",
+            "Coating inspections",
+            "Corrosion-control systems",
+            "Cathodic protection only with competent specialist partners"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/protect"
+          }
+        },
+        {
+          "id": "facility",
+          "icon": "<rect height=\"20\" rx=\"2\" width=\"16\" x=\"4\" y=\"2\"></rect><path d=\"M9 22v-4h6v4\"></path><path d=\"M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01\"></path>",
+          "navLabel": "Civil & facility support",
+          "title": "Civil & facility support",
+          "text": "Renovation, repair and building-services support for commercial and industrial facilities.",
+          "image": {
+            "src": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Renovation, minor civil and repair works",
+            "Plumbing, electrical and general repairs",
+            "HVAC installation and service",
+            "Facility maintenance and site coordination"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/facility"
+          },
+          "reverse": true
+        },
+        {
+          "id": "systems",
+          "icon": "<rect height=\"14\" rx=\"2\" width=\"20\" x=\"2\" y=\"3\"></rect><path d=\"M8 21h8M12 17v4\"></path>",
+          "navLabel": "Technical installation & IT services",
+          "title": "Technical installation & IT services",
+          "text": "Supplied equipment and technical items installed and coordinated on site.",
+          "image": {
+            "src": "https://images.pexels.com/photos/10871737/pexels-photo-10871737.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "bullets": [
+            "Installation of supplied equipment",
+            "CCTV and networking installation",
+            "IT technical support and systems work",
+            "Executed with verified partners"
+          ],
+          "enquire": {
+            "label": "Enquire About This Service",
+            "href": "/rfq?type=Services%20%26%20Contracting"
+          },
+          "view": {
+            "label": "View Service",
+            "href": "/services/systems"
+          }
+        }
+      ]
+    },
+    {
+      "className": "sitec",
+      "type": "icon-cards",
+      "heading": {
+        "eyebrow": "Site Conditions",
+        "title": [
+          "What We Assess",
+          "Before Quoting."
+        ],
+        "intro": "Service quotations depend on the site. These are the details that shape scope, system choice and schedule."
+      },
+      "gridClassName": "sc",
+      "items": [
+        {
+          "icon": "<path d=\"M3 17h18M3 12h18M3 7h18\"></path>",
+          "title": "Surface or substrate",
+          "text": "Concrete, steel or other surface, and its current condition."
+        },
+        {
+          "icon": "<rect height=\"16\" width=\"16\" x=\"4\" y=\"4\"></rect><path d=\"M4 12h16M12 4v16\"></path>",
+          "title": "Area and access",
+          "text": "Approximate area, and how the work areas can be reached."
+        },
+        {
+          "icon": "<path d=\"M12 3v18M3 12h18M6 6l12 12M18 6 6 18\"></path>",
+          "title": "Operating conditions",
+          "text": "Traffic, loads, chemical exposure and temperature in use."
+        },
+        {
+          "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 7v5l3 2\"></path>",
+          "title": "Work window",
+          "text": "Whether work is possible on weekdays, weekends or night shifts."
+        },
+        {
+          "icon": "<path d=\"M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z\"></path><path d=\"m9 12 2 2 4-4\"></path>",
+          "title": "Safety and site rules",
+          "text": "Permits, inductions, PPE, working-at-height and hot-work rules."
+        },
+        {
+          "icon": "<path d=\"M6 3h9l4 4v14H6z\"></path><path d=\"M14 3v5h5M9 13h7M9 17h5\"></path>",
+          "title": "Specification",
+          "text": "The system, standard or finish the site requires."
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "From Site Brief",
+        "to Handover."
+      ],
+      "text": "The same five steps apply to every service. Each job is scoped, specified and routed before work is planned and handed over.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "steps": [
+        {
+          "title": "Scope the site",
+          "text": "Facility, surface, area, conditions and access are recorded."
+        },
+        {
+          "title": "Confirm the specification",
+          "text": "The system and standard are matched to the conditions."
+        },
+        {
+          "title": "Confirm the route",
+          "text": "Omnex confirms whether execution is direct or through a verified partner."
+        },
+        {
+          "title": "Plan the work",
+          "text": "Work window, safety and site rules are agreed before work starts."
+        },
+        {
+          "title": "Execute and hand over",
+          "text": "Work is coordinated on site and handed over against the agreed scope."
+        }
+      ]
+    },
+    {
+      "className": "exps",
+      "type": "expectations",
+      "eyebrow": "Boundaries",
+      "title": [
+        "Clear Limits",
+        "of Scope."
+      ],
+      "text": "Services are only useful when they are honest about what is confirmed. These principles apply to every enquiry.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "/rfq?type=Services%20%26%20Contracting"
+      },
+      "items": [
+        {
+          "title": "Scoped per site",
+          "text": "Each service is defined from the site, not from a standard package."
+        },
+        {
+          "title": "Qualified work only",
+          "text": "Specialist items are offered only where Omnex or its partner is qualified."
+        },
+        {
+          "title": "Verified partners",
+          "text": "Execution partners are verified before specialist work is represented."
+        },
+        {
+          "title": "Evidence before claims",
+          "text": "Project photos, references and approvals appear only once supported by evidence."
+        }
+      ]
+    },
+    {
+      "className": "pair",
+      "type": "pairs",
+      "heading": {
+        "eyebrow": "Products & Services",
+        "title": [
+          "Materials for",
+          "Every Service."
+        ],
+        "intro": "Each service pairs with product categories Omnex can supply and source, so materials and execution can be assessed in one enquiry."
+      },
+      "pairs": [
+        {
+          "left": "Industrial painting & protective coatings",
+          "right": "Protective Coatings, Paints & Chemicals",
+          "href": "/products?q=coatings"
+        },
+        {
+          "left": "Industrial flooring",
+          "right": "Epoxies, sealants and adhesives",
+          "href": "/products?q=epoxies"
+        },
+        {
+          "left": "Floor marking & safety lines",
+          "right": "Safety signs and barriers",
+          "href": "/products?q=safety signs"
+        },
+        {
+          "left": "Surface preparation & restoration",
+          "right": "Waterproofing and concrete materials",
+          "href": "/products?q=waterproofing"
+        },
+        {
+          "left": "Civil & facility support",
+          "right": "Construction & Institutional Supply",
+          "href": "/products?q=construction"
+        },
+        {
+          "left": "Technical installation & IT services",
+          "right": "IT, Security & Office Technology",
+          "href": "/products?q=cctv"
+        }
+      ]
+    },
+    {
+      "className": "pcta2",
+      "type": "cta-band",
+      "title": "Have a Site Requirement?",
+      "text": "Share the site, surface, area and conditions. Omnex will assess the scope and the execution route before quoting. No timeline or capability is promised in advance.",
+      "actions": [
+        {
+          "label": "Submit an RFQ",
+          "href": "/rfq?type=Services%20%26%20Contracting"
+        },
+        {
+          "label": "Browse Products",
+          "href": "/products",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Request for quotation",
+      "title": [
+        "Submit",
+        "an RFQ."
+      ],
+      "text": "Tell us what you need, where it is needed and by when. Drawings, BoQs and specifications help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your requirement",
+          "text": "Item or service, quantity, specification and location."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how it can be sourced or executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Your requirement"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "enquiry",
+              "label": "Enquiry type *",
+              "kind": "select",
+              "emptyLabel": "Select type",
+              "options": [
+                "Trading & Supplies",
+                "Service or contracting",
+                "Pakistan procurement",
+                "Import sourcing into Pakistan",
+                "Sourcing for an overseas buyer",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "category",
+              "label": "Category",
+              "kind": "select",
+              "emptyLabel": "Select category",
+              "options": [
+                "Electrical, electronics & automation",
+                "Mechanical, process & piping",
+                "Tools, workshop & machinery",
+                "Metals, structural & fastening",
+                "Protective coatings, paints & chemicals",
+                "Safety, PPE, fire & HSE",
+                "Industrial gases, lab & specialist equipment",
+                "IT, security & office technology",
+                "Construction & institutional items",
+                "Special industry items",
+                "Painting & protective coatings",
+                "Industrial flooring",
+                "Floor marking & safety lines",
+                "Surface preparation & restoration",
+                "Corrosion protection",
+                "Civil & facility support",
+                "Not sure"
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "item",
+              "label": "Product model, specification or service *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "e.g. 4 mm armoured cable, centrifugal pump, epoxy floor coating"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 500 m, 12 units, 800 sq m"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Delivery location or project site *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "Facility, area and city or country"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Certification or brand preference",
+              "kind": "text",
+              "full": true,
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know. For contracting work, add the substrate, approximate area, operating conditions, access restrictions and work window."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "key": "service",
+  "slug": "systems",
+  "path": "/services/systems",
+  "seo": {
+    "title": "Technical installation & IT services — OMNEX Enterprises",
+    "description": "Technical installation and IT service enquiries with OMNEX Enterprises: installation of supplied equipment, CCTV and networking, and IT support in Pakistan."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.pexels.com/photos/10871737/pexels-photo-10871737.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services & Contracting",
+          "href": "/services"
+        },
+        {
+          "label": "Technical installation & IT services"
+        }
+      ],
+      "eyebrow": "Services & Contracting",
+      "titleLines": [
+        "Technical installation",
+        "& IT services."
+      ],
+      "description": "Supplied equipment and technical items installed and coordinated on site, executed with verified partners.",
+      "ctas": [
+        {
+          "label": "Submit RFQ",
+          "href": "#rfq",
+          "prefill": {
+            "svc": "Installation of supplied equipment"
+          }
+        },
+        {
+          "label": "View service scope",
+          "href": "#scope",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "className": "cats scope",
+      "type": "card-grid",
+      "heading": {
+        "eyebrow": "Service scope",
+        "title": [
+          "What this",
+          "service covers."
+        ],
+        "intro": "Each requirement is assessed individually. The scope below describes work Omnex can review, not a promise of availability."
+      },
+      "items": [
+        {
+          "title": "Installation of supplied equipment",
+          "text": "Equipment supplied through Omnex or by you, installed and coordinated on site.",
+          "image": {
+            "src": "https://images.pexels.com/photos/10871737/pexels-photo-10871737.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": "Technical installation work"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Installation of supplied equipment"
+          }
+        },
+        {
+          "title": "CCTV & networking installation",
+          "text": "Cabling, cameras and network equipment installed to the agreed layout.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Industrial technical work on site"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "CCTV and networking installation"
+          }
+        },
+        {
+          "title": "IT technical support & systems work",
+          "text": "Technical support and systems work scoped to the requirement.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "IT technical support and systems work"
+          }
+        },
+        {
+          "title": "Execution with verified partners",
+          "text": "Specialist installation delivered through verified execution partners.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1785257272547-f8dd0b6aa3f5?auto=format&fit=crop&w=1000&q=80",
+            "alt": "Construction workers on a large steel structure"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Execution with verified partners"
+          }
+        },
+        {
+          "title": "Installation planning",
+          "text": "Layout, access and dependencies agreed before installation begins.",
+          "image": {
+            "src": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": "Facility maintenance work"
+          },
+          "href": "#rfq",
+          "actionLabel": "Enquire",
+          "prefill": {
+            "svc": "Installation planning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "className": "ind",
+      "type": "row-list",
+      "heading": {
+        "eyebrow": "Site conditions",
+        "title": [
+          "Site, scope",
+          "and conditions."
+        ],
+        "intro": "These details decide how the work is planned and executed."
+      },
+      "rows": [
+        {
+          "label": "Equipment",
+          "value": "Supplied by Omnex or by you"
+        },
+        {
+          "label": "Systems",
+          "value": "CCTV, networking, IT, technical equipment"
+        },
+        {
+          "label": "Site",
+          "value": "Building, plant, server or comms room"
+        },
+        {
+          "label": "Access",
+          "value": "Permits, induction, working hours, PPE"
+        },
+        {
+          "label": "Operations",
+          "value": "Occupied site, live systems, phased work"
+        },
+        {
+          "label": "Documents",
+          "value": "Layout drawings, equipment list, specification"
+        },
+        {
+          "label": "Service area",
+          "value": "Pakistan-based. Site coverage is confirmed for each enquiry.",
+          "placeholder": "Cities and regions served to be confirmed by Omnex.",
+          "full": true
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "className": "about dark",
+      "type": "process-steps",
+      "eyebrow": "Execution approach",
+      "title": [
+        "How an installation",
+        "job runs."
+      ],
+      "text": "From first enquiry to handover, each job follows the same path, so you always know what comes next.",
+      "cta": {
+        "label": "Start with an RFQ",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Installation of supplied equipment"
+        }
+      },
+      "steps": [
+        {
+          "title": "Receive scope",
+          "text": "You send the equipment list, site details and any drawings or photos."
+        },
+        {
+          "title": "Assess the site",
+          "text": "Layout, access, power and dependencies are reviewed before a plan is proposed."
+        },
+        {
+          "title": "Plan the route",
+          "text": "Installation is matched to in-house coordination or verified execution partners."
+        },
+        {
+          "title": "Quote",
+          "text": "You receive a commercial response once technical fit is confirmed."
+        },
+        {
+          "title": "Coordinate execution",
+          "text": "Installation and testing planned within your work window."
+        },
+        {
+          "title": "Test and hand over",
+          "text": "Systems are tested and handed over against the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "className": "ind prep",
+      "type": "lenses",
+      "heading": {
+        "eyebrow": "Planning and testing",
+        "title": [
+          "Planned before",
+          "it is installed."
+        ],
+        "intro": "Installations depend on layout, access and dependencies. These are settled before work starts and checked before handover."
+      },
+      "items": [
+        {
+          "letter": "A",
+          "title": "Site survey",
+          "text": "Layout, cable routes and access reviewed on site.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1785257272547-f8dd0b6aa3f5?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction workers on a large steel structure"
+          }
+        },
+        {
+          "letter": "B",
+          "title": "Equipment readiness",
+          "text": "Supplied equipment checked against the equipment list before installation.",
+          "image": {
+            "src": "https://images.pexels.com/photos/10871737/pexels-photo-10871737.jpeg?auto=compress&cs=tinysrgb&w=700",
+            "alt": "Technical installation work"
+          }
+        },
+        {
+          "letter": "C",
+          "title": "Installation",
+          "text": "Equipment and cabling installed to the agreed layout.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80",
+            "alt": "Industrial technical work on site"
+          }
+        },
+        {
+          "letter": "D",
+          "title": "Testing and handover",
+          "text": "Systems tested against the scope before handover, so the work is verified, not assumed.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1623489254637-a2dd8375243d?auto=format&fit=crop&w=700&q=80",
+            "alt": "Construction worker inspecting a metal grate"
+          }
+        }
+      ],
+      "cta": {
+        "label": "Ask about installation planning",
+        "href": "#rfq",
+        "prefill": {
+          "svc": "Installation planning"
+        }
+      }
+    },
+    {
+      "id": "related",
+      "className": "rel",
+      "type": "related",
+      "heading": {
+        "eyebrow": "Related",
+        "title": [
+          "Sourcing and services",
+          "that go with it."
+        ]
+      },
+      "boxes": [
+        {
+          "tag": "Trading & Supplies",
+          "title": "IT, networking & security",
+          "links": [
+            {
+              "label": "CCTV cameras and recorders",
+              "href": "/products"
+            },
+            {
+              "label": "Networking and structured cabling",
+              "href": "/products"
+            },
+            {
+              "label": "Computers and peripherals",
+              "href": "/products"
+            },
+            {
+              "label": "Lighting and electrical items",
+              "href": "/products"
+            }
+          ]
+        },
+        {
+          "tag": "Services",
+          "title": "Connected services",
+          "links": [
+            {
+              "label": "Civil & facility support",
+              "href": "/services/facility"
+            },
+            {
+              "label": "Industrial flooring",
+              "href": "/services/floors"
+            },
+            {
+              "label": "Floor marking & safety lines",
+              "href": "/services/safety"
+            },
+            {
+              "label": "Corrosion protection",
+              "href": "/services/protect"
+            }
+          ]
+        }
+      ],
+      "linkStyle": "plain"
+    },
+    {
+      "id": "boundaries",
+      "className": "bnd",
+      "type": "boundaries",
+      "heading": {
+        "eyebrow": "Boundaries and qualifications",
+        "title": [
+          "What to expect,",
+          "stated plainly."
+        ]
+      },
+      "layers": [
+        {
+          "band": "Site",
+          "label": "Review",
+          "title": "Assessed per project",
+          "text": "Every requirement is reviewed on its own site, scope and feasibility before any quote."
+        },
+        {
+          "band": "Scope",
+          "label": "Selection",
+          "title": "Scope confirmed after assessment",
+          "text": "Installation is scoped once layout, equipment and access are known."
+        },
+        {
+          "band": "Specialist",
+          "label": "Qualified only",
+          "title": "Qualified resources only",
+          "text": "Electrical and network work is assigned only to qualified resources."
+        },
+        {
+          "band": "Partners",
+          "label": "Execution",
+          "title": "Verified execution partners",
+          "text": "Specialist installation is delivered through verified execution partners."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "className": "proj",
+      "type": "evidence-grid",
+      "heading": {
+        "eyebrow": "Projects & evidence",
+        "title": [
+          "Verified work",
+          "will appear here."
+        ],
+        "intro": "Project photos, datasheets and references are published only once Omnex has confirmed them and holds client permission."
+      },
+      "cards": [
+        {
+          "title": "Project photos",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Installation records",
+          "status": "Added once verified"
+        },
+        {
+          "title": "Equipment datasheets",
+          "status": "Added where available"
+        },
+        {
+          "title": "Client references",
+          "status": "Only with permission"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "className": "ind",
+      "type": "chips",
+      "heading": {
+        "eyebrow": "Industries",
+        "title": [
+          "Where installation",
+          "requirements come from."
+        ],
+        "intro": "Typical buyer sectors for technical installation and IT service enquiries."
+      },
+      "chips": [
+        {
+          "label": "Commercial & Corporate Facilities",
+          "href": "/industries"
+        },
+        {
+          "label": "Telecom & IT Infrastructure",
+          "href": "/industries"
+        },
+        {
+          "label": "Education & Research",
+          "href": "/industries"
+        },
+        {
+          "label": "Healthcare & Laboratories",
+          "href": "/industries"
+        },
+        {
+          "label": "Manufacturing & Engineering",
+          "href": "/industries"
+        },
+        {
+          "label": "Warehousing & Logistics",
+          "href": "/industries"
+        },
+        {
+          "label": "Defence & Public Sector Procurement",
+          "href": "/industries"
+        },
+        {
+          "label": "Aviation & Transport",
+          "href": "/industries"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Installation and IT enquiry",
+      "title": [
+        "Describe",
+        "the job."
+      ],
+      "text": "Share the site, equipment and scope. Layout drawings and photos help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your scope",
+          "text": "Site, surface, area, conditions and files."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how the work can be executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "kind": "hidden",
+              "id": "type",
+              "label": "",
+              "value": "Services & contracting"
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Site and scope details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "service",
+              "label": "Service *",
+              "kind": "select",
+              "options": [
+                "Installation of supplied equipment",
+                "CCTV and networking installation",
+                "IT technical support and systems work",
+                "Execution with verified partners",
+                "Installation planning",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Facility or site address *",
+              "kind": "text",
+              "required": true,
+              "placeholder": "Facility name, area and city"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "substrate",
+              "label": "Surface, asset or area",
+              "kind": "text",
+              "placeholder": "e.g. server room, office floor"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "area",
+              "label": "Approximate area",
+              "kind": "text",
+              "placeholder": "e.g. 1,200 sq ft"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 40 steel members, 12 tanks, 3 floors"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "conditions",
+              "label": "Operating conditions",
+              "kind": "text",
+              "placeholder": "e.g. occupied building, live systems"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "window",
+              "label": "Preferred work window",
+              "kind": "text",
+              "placeholder": "e.g. weekends, shutdown"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Brand or standard preference",
+              "kind": "text",
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "access",
+              "label": "Access restrictions and safety requirements",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Permits, induction, PPE, working-at-height or hot-work rules"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "spec",
+              "label": "Scope of work *",
+              "kind": "textarea",
+              "required": true,
+              "full": true,
+              "placeholder": "What needs installing or supporting, site details and any specification"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Additional notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know: budget range, brands, existing systems"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

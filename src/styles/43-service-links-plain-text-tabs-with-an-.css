@@ -1,0 +1,19 @@
+/* scope: all pages */
+/* service links: plain text tabs with an underline, no capsule */
+.shn {display:flex;flex-wrap:wrap;justify-content:center;gap:4px 34px}
+.shc {border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:10px 0!important;gap:9px;transform:none!important;font-weight:500}
+.shc:hover,.shc:focus-visible {background:transparent!important;border-bottom-color:var(--bronze)!important;color:var(--charcoal)!important}
+.shc svg {width:17px;height:17px}
+@media(max-width:700px) {
+  .shn {display:grid;grid-template-columns:1fr;gap:0;max-width:420px;margin-inline:auto}
+  .shc {border-bottom:1px solid rgba(25,41,50,.14)!important;padding:14px 2px!important;justify-content:flex-start}
+}
+
+/* tags: flat text separated by slashes */
+.ci-tags,.sv-body ul.tags {display:flex;flex-wrap:wrap;gap:4px 0}
+.ci-tags li,.sv-body li.tag-li {border:0!important;background:transparent!important;border-radius:0!important;padding:0!important;color:var(--bronze)!important;font-size:13.5px}
+.ci-tags li+li:before {content:"/";margin:0 10px;color:rgba(25,41,50,.3)}
+
+/* status labels, step arrows, letter badges, icon badges: square, not round */
+.st,.cd-r .st,.vz-card .st,.ct-c .st,.stp button,.lens .lb,.lens-img .lb,.seq-l .nd,span.nd,.sc-i .ic,.ct-c .ic,.vs-i .ic,.cd-r .ic,.vz-row .ic,.vz-s .ic {border-radius:0!important}
+.st {background:transparent!important;border:1px solid currentColor!important;padding:4px 9px}

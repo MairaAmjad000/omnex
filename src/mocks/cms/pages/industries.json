@@ -1,0 +1,766 @@
+{
+  "key": "industries",
+  "slug": "industries",
+  "path": "/industries",
+  "seo": {
+    "title": "Industries — OMNEX Enterprises",
+    "description": "Industry pathways into the product categories and services Omnex can supply, source and coordinate, from power and utilities to healthcare, logistics, telecom and production. Proposed pathways, not client claims."
+  },
+  "blocks": [
+    {
+      "type": "page-hero",
+      "image": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=2200&q=80",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Industries"
+        }
+      ],
+      "eyebrow": "Industries",
+      "titleLines": [
+        "Supporting Diverse",
+        "Operating Environments."
+      ],
+      "description": "Each industry is a gateway into the relevant product and service categories. These are proposed industry pathways, not a claim of existing clients in every sector.",
+      "ctas": [
+        {
+          "label": "Submit an RFQ",
+          "href": "/rfq"
+        },
+        {
+          "label": "Explore Sectors",
+          "href": "#sectors",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "sectors",
+      "className": "shs ihs2",
+      "type": "industry-pathways",
+      "heading": {
+        "eyebrow": "Industry Pathways",
+        "title": [
+          "Twelve Sectors,",
+          "One Starting Point."
+        ],
+        "intro": "Pick your sector to see the product categories and services most often relevant to it. Anything outside the list can still be assessed."
+      },
+      "sectors": [
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/236089/pexels-photo-236089.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Power & Utilities",
+          "products": [
+            {
+              "label": "Electrical, Electronics & Automation",
+              "href": "/products?q=electrical"
+            },
+            {
+              "label": "Cables and wires",
+              "href": "/products?q=cables"
+            },
+            {
+              "label": "UPS and batteries",
+              "href": "/products?q=ups"
+            }
+          ],
+          "services": [
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services#coatings"
+            },
+            {
+              "label": "Corrosion protection",
+              "href": "/services#protect"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Power%20%26%20Utilities"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/31403876/pexels-photo-31403876.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Oil, Gas & Energy",
+          "products": [
+            {
+              "label": "Valves and pumps",
+              "href": "/products?q=valves"
+            },
+            {
+              "label": "Industrial gas equipment",
+              "href": "/products?q=gas"
+            },
+            {
+              "label": "Gas detectors",
+              "href": "/products?q=gas%20detectors"
+            }
+          ],
+          "services": [
+            {
+              "label": "Corrosion protection",
+              "href": "/services#protect"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services#prepare"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Oil%2C%20Gas%20%26%20Energy"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/2845220/pexels-photo-2845220.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Manufacturing & Engineering",
+          "products": [
+            {
+              "label": "Tools and machinery",
+              "href": "/products?q=tools"
+            },
+            {
+              "label": "Steel and fasteners",
+              "href": "/products?q=steel"
+            },
+            {
+              "label": "Bearings and seals",
+              "href": "/products?q=bearings"
+            }
+          ],
+          "services": [
+            {
+              "label": "Industrial flooring",
+              "href": "/services#floors"
+            },
+            {
+              "label": "Floor marking & safety lines",
+              "href": "/services#safety"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Manufacturing%20%26%20Engineering"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/1145434/pexels-photo-1145434.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Construction & Infrastructure",
+          "products": [
+            {
+              "label": "Construction supply",
+              "href": "/products?q=construction"
+            },
+            {
+              "label": "Structural steel",
+              "href": "/products?q=steel"
+            },
+            {
+              "label": "Waterproofing",
+              "href": "/products?q=waterproofing"
+            }
+          ],
+          "services": [
+            {
+              "label": "Civil & facility support",
+              "href": "/services#facility"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services#prepare"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Construction%20%26%20Infrastructure"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/20185389/pexels-photo-20185389.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Defence & Public Sector Procurement",
+          "products": [
+            {
+              "label": "Safety equipment",
+              "href": "/products?q=safety"
+            },
+            {
+              "label": "Office furniture",
+              "href": "/products?q=furniture"
+            },
+            {
+              "label": "Computers",
+              "href": "/products?q=computers"
+            }
+          ],
+          "services": [
+            {
+              "label": "Tender-led supply",
+              "href": "/sourcing"
+            },
+            {
+              "label": "Purchasing coordination",
+              "href": "/sourcing"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Defence%20%26%20Public%20Sector%20Procurement"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/3735709/pexels-photo-3735709.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Education & Research",
+          "products": [
+            {
+              "label": "Laboratory equipment",
+              "href": "/products?q=laboratory"
+            },
+            {
+              "label": "Computers",
+              "href": "/products?q=computers"
+            },
+            {
+              "label": "Furniture",
+              "href": "/products?q=furniture"
+            }
+          ],
+          "services": [
+            {
+              "label": "Technical installation & IT services",
+              "href": "/services#systems"
+            },
+            {
+              "label": "Civil & facility support",
+              "href": "/services#facility"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Education%20%26%20Research"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/207601/pexels-photo-207601.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Healthcare & Laboratories",
+          "products": [
+            {
+              "label": "Laboratory instruments",
+              "href": "/products?q=laboratory"
+            },
+            {
+              "label": "First-aid supplies",
+              "href": "/products?q=first-aid"
+            },
+            {
+              "label": "Cleaning products",
+              "href": "/products?q=cleaning"
+            }
+          ],
+          "services": [
+            {
+              "label": "Civil & facility support",
+              "href": "/services#facility"
+            },
+            {
+              "label": "Industrial flooring",
+              "href": "/services#floors"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Healthcare%20%26%20Laboratories"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/31601977/pexels-photo-31601977.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Warehousing & Logistics",
+          "products": [
+            {
+              "label": "Material handling",
+              "href": "/products?q=material%20handling"
+            },
+            {
+              "label": "Safety signs",
+              "href": "/products?q=safety%20signs"
+            },
+            {
+              "label": "Rigging and lifting",
+              "href": "/products?q=rigging"
+            }
+          ],
+          "services": [
+            {
+              "label": "Floor marking & safety lines",
+              "href": "/services#safety"
+            },
+            {
+              "label": "Industrial flooring",
+              "href": "/services#floors"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Warehousing%20%26%20Logistics"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Commercial & Corporate Facilities",
+          "products": [
+            {
+              "label": "Janitorial supplies",
+              "href": "/products?q=janitorial"
+            },
+            {
+              "label": "Networking",
+              "href": "/products?q=networking"
+            },
+            {
+              "label": "Lighting",
+              "href": "/products?q=lighting"
+            }
+          ],
+          "services": [
+            {
+              "label": "Civil & facility support",
+              "href": "/services#facility"
+            },
+            {
+              "label": "Industrial painting & protective coatings",
+              "href": "/services#coatings"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Commercial%20%26%20Corporate%20Facilities"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/2834804/pexels-photo-2834804.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Aviation & Transport",
+          "products": [
+            {
+              "label": "Airport lighting",
+              "href": "/products?q=airport"
+            },
+            {
+              "label": "Traffic cones and barriers",
+              "href": "/products?q=traffic"
+            },
+            {
+              "label": "Lighting",
+              "href": "/products?q=lighting"
+            }
+          ],
+          "services": [
+            {
+              "label": "Floor marking & safety lines",
+              "href": "/services#safety"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services#prepare"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Aviation%20%26%20Transport"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/10871737/pexels-photo-10871737.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Telecom & IT Infrastructure",
+          "products": [
+            {
+              "label": "Structured cabling",
+              "href": "/products?q=structured%20cabling"
+            },
+            {
+              "label": "Telecom items",
+              "href": "/products?q=telecom"
+            },
+            {
+              "label": "UPS and batteries",
+              "href": "/products?q=ups"
+            }
+          ],
+          "services": [
+            {
+              "label": "Technical installation & IT services",
+              "href": "/services#systems"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Telecom%20%26%20IT%20Infrastructure"
+          }
+        },
+        {
+          "image": {
+            "src": "https://images.pexels.com/photos/4299431/pexels-photo-4299431.jpeg?auto=compress&cs=tinysrgb&w=1000",
+            "alt": ""
+          },
+          "title": "Food, Chemical & Pharmaceutical Production",
+          "products": [
+            {
+              "label": "Facility consumables",
+              "href": "/products?q=food"
+            },
+            {
+              "label": "Filtration",
+              "href": "/products?q=filtration"
+            },
+            {
+              "label": "Industrial chemicals",
+              "href": "/products?q=chemicals"
+            }
+          ],
+          "services": [
+            {
+              "label": "Industrial flooring",
+              "href": "/services#floors"
+            },
+            {
+              "label": "Surface preparation & restoration",
+              "href": "/services#prepare"
+            }
+          ],
+          "cta": {
+            "label": "Enquire for this sector",
+            "href": "/rfq?notes=Industry%3A%20Food%2C%20Chemical%20%26%20Pharmaceutical%20Production"
+          }
+        }
+      ]
+    },
+    {
+      "className": "exps",
+      "type": "expectations",
+      "eyebrow": "How To Read This Page",
+      "title": [
+        "Pathways,",
+        "Not Promises."
+      ],
+      "text": "Industries help you find the right category quickly. They are not a statement of who Omnex has served.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "/rfq"
+      },
+      "items": [
+        {
+          "title": "Pathways, not client claims",
+          "text": "Sectors are entry points into relevant categories. They do not imply existing clients or projects."
+        },
+        {
+          "title": "Requirements first",
+          "text": "Each enquiry is assessed against its own specification and site, whatever the sector."
+        },
+        {
+          "title": "Pages only when substantive",
+          "text": "Individual sector pages are added only when there is real material to show."
+        }
+      ]
+    },
+    {
+      "className": "pcta2",
+      "type": "cta-band",
+      "title": "Sector Not Listed?",
+      "text": "Send the requirement with its specification, quantity and delivery location. Omnex will assess whether and how it can be sourced or executed. No stock, capability or timeline is promised in advance.",
+      "actions": [
+        {
+          "label": "Submit an RFQ",
+          "href": "/rfq"
+        },
+        {
+          "label": "Browse Products",
+          "href": "/products",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "rfq",
+      "className": "rfq",
+      "type": "enquiry",
+      "eyebrow": "Request for quotation",
+      "title": [
+        "Submit",
+        "an RFQ."
+      ],
+      "text": "Tell us what you need, where it is needed and by when. Drawings, BoQs and specifications help us assess the requirement accurately.",
+      "steps": [
+        {
+          "title": "Send your requirement",
+          "text": "Item or service, quantity, specification and location."
+        },
+        {
+          "title": "We assess it",
+          "text": "Each enquiry is reviewed on its own specification and feasibility."
+        },
+        {
+          "title": "Route confirmed",
+          "text": "You are told how it can be sourced or executed, and what comes next."
+        }
+      ],
+      "form": {
+        "formName": "rfq",
+        "items": [
+          {
+            "kind": "heading",
+            "text": "Your details"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "name",
+              "label": "Name *",
+              "kind": "text",
+              "required": true,
+              "autoComplete": "name"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "company",
+              "label": "Company",
+              "kind": "text",
+              "autoComplete": "organization"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "email",
+              "label": "Email *",
+              "kind": "email",
+              "required": true,
+              "autoComplete": "email",
+              "placeholder": "name@company.com"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "phone",
+              "label": "Phone",
+              "kind": "tel",
+              "autoComplete": "tel",
+              "placeholder": "+92 ..."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "location",
+              "label": "Buyer location *",
+              "kind": "select",
+              "emptyLabel": "Select location",
+              "optionsRef": "locations",
+              "required": true,
+              "full": true
+            }
+          },
+          {
+            "kind": "heading",
+            "text": "Your requirement"
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "enquiry",
+              "label": "Enquiry type *",
+              "kind": "select",
+              "emptyLabel": "Select type",
+              "options": [
+                "Trading & Supplies",
+                "Service or contracting",
+                "Pakistan procurement",
+                "Import sourcing into Pakistan",
+                "Sourcing for an overseas buyer",
+                "Not sure"
+              ],
+              "required": true
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "category",
+              "label": "Category",
+              "kind": "select",
+              "emptyLabel": "Select category",
+              "options": [
+                "Electrical, electronics & automation",
+                "Mechanical, process & piping",
+                "Tools, workshop & machinery",
+                "Metals, structural & fastening",
+                "Protective coatings, paints & chemicals",
+                "Safety, PPE, fire & HSE",
+                "Industrial gases, lab & specialist equipment",
+                "IT, security & office technology",
+                "Construction & institutional items",
+                "Special industry items",
+                "Painting & protective coatings",
+                "Industrial flooring",
+                "Floor marking & safety lines",
+                "Surface preparation & restoration",
+                "Corrosion protection",
+                "Civil & facility support",
+                "Not sure"
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "item",
+              "label": "Product model, specification or service *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "e.g. 4 mm armoured cable, centrifugal pump, epoxy floor coating"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "quantity",
+              "label": "Quantity / unit",
+              "kind": "text",
+              "placeholder": "e.g. 500 m, 12 units, 800 sq m"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "deadline",
+              "label": "Required date",
+              "kind": "date"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "siteaddr",
+              "label": "Delivery location or project site *",
+              "kind": "text",
+              "required": true,
+              "full": true,
+              "placeholder": "Facility, area and city or country"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "brand",
+              "label": "Certification or brand preference",
+              "kind": "text",
+              "full": true,
+              "placeholder": "Optional"
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "notes",
+              "label": "Notes",
+              "kind": "textarea",
+              "full": true,
+              "placeholder": "Anything else we should know. For contracting work, add the substrate, approximate area, operating conditions, access restrictions and work window."
+            }
+          },
+          {
+            "kind": "field",
+            "field": {
+              "id": "files",
+              "label": "BoQ, drawings or photos",
+              "kind": "file",
+              "full": true,
+              "help": "Attach specifications, drawings or site photos if you have them."
+            }
+          }
+        ],
+        "consent": "I agree that Omnex may use these details to respond to my enquiry.",
+        "submitLabel": "Send enquiry",
+        "successMessage": "Thank you. Your enquiry has been received and will be reviewed against its specification and feasibility. No quote or timeline is promised.",
+        "errorMessage": "Sorry, your enquiry could not be sent. Please try again or contact us directly."
+      }
+    },
+    {
+      "id": "contact",
+      "className": "contact",
+      "type": "contact",
+      "eyebrow": "Contact",
+      "title": "Discuss a Requirement.",
+      "text": "For quotations, drawings and BoQs, the RFQ form is the fastest route. For anything else, discuss your requirement with the team directly.",
+      "cta": {
+        "label": "Submit an RFQ",
+        "href": "#rfq"
+      },
+      "channels": [
+        {
+          "label": "Email",
+          "text": "Verified email address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Telephone",
+          "text": "Verified telephone number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "WhatsApp",
+          "text": "Verified WhatsApp number to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Office address",
+          "text": "Verified office address to be added",
+          "placeholder": true
+        },
+        {
+          "label": "Working hours",
+          "text": "To be added once confirmed",
+          "placeholder": true
+        }
+      ],
+      "mapNote": "Embedded map will appear here once the office address is verified."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+/* scope: contact */
+:where([data-page="contact"]) .vz-map {overflow:hidden;background:#E9E1D4!important}
+:where([data-page="contact"]) .vz-map .fake-map {position:absolute;inset:0;width:100%;height:100%;display:block}
+:where([data-page="contact"]) .vz-map:before,:where([data-page="contact"]) .vz-map:after {display:none!important}
+:where([data-page="contact"]) .vz-map .cm,:where([data-page="contact"]) .vz-map .vz-n {z-index:2}
+:where([data-page="contact"]) .vz-map .vz-pin {z-index:3}
+:where([data-page="contact"]) .vz-map .vz-pin svg {filter:drop-shadow(0 4px 6px rgba(25,41,50,.35))}

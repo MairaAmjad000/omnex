@@ -1,0 +1,5 @@
+/* scope: contact */
+:where([data-page="contact"]) .cd-panel {border:0!important;background:transparent!important;box-shadow:none!important}
+:where([data-page="contact"]) .cd-r {grid-template-columns:auto 1fr!important;gap:22px!important}
+:where([data-page="contact"]) .cd-r .tx .v {font-style:normal!important;color:var(--charcoal)!important;font-size:17px}
+:where([data-page="contact"]) .cd-r:first-child {border-top:1px solid var(--dline)}

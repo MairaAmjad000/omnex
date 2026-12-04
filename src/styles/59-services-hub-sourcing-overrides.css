@@ -1,0 +1,4 @@
+/* scope: services-hub, sourcing */
+:where([data-page="services-hub"],[data-page="sourcing"]) section.rfq {background:var(--gold)!important}
+:where([data-page="services-hub"],[data-page="sourcing"]) section.rfq .tag {color:#7A4E22!important}
+:where([data-page="services-hub"],[data-page="sourcing"]) section.rfq .rfq-copy p,:where([data-page="services-hub"],[data-page="sourcing"]) section.rfq .nx span {color:var(--charcoal)!important}

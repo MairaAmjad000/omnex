@@ -1,0 +1,91 @@
+/* scope: industries, projects, rfq, services-hub, sourcing */
+/* ===== submit RFQ page ===== */
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rfqp {background:var(--ivory);padding:64px 0}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf {display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf [hidden] {display:none!important}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side {position:sticky;top:116px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side .tag {display:inline-flex;align-items:center;gap:12px;color:#7A4E22;opacity:1;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side .tag:before {content:"";width:36px;height:3px;background:var(--bronze)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side .title {margin:12px 0 24px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-ck {display:grid;gap:12px;margin:0 0 8px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-ck li {display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;font-size:16px;line-height:1.5;color:var(--body)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-ck svg {width:24px;height:24px;fill:none;stroke:var(--bronze);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side .nx {margin-top:32px;max-width:none}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-note {margin-top:24px;padding:20px 24px;background:var(--sandstone);border-left:3px solid var(--gold)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-note b {display:block;font:600 16px/1.3 var(--disp);color:var(--charcoal)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-note span {display:block;margin-top:4px;font-size:15px;line-height:1.55;color:var(--body)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side .cn-note {margin-top:24px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-form {background:#fff;border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze);padding:40px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fs {border:0;margin:0 0 40px;padding:0;min-width:0}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fs legend {display:flex;align-items:center;gap:16px;width:100%;padding:0 0 16px;margin-bottom:24px;border-bottom:1px solid rgba(170,118,73,.3);font:600 20px/1.3 var(--disp);letter-spacing:-.02em;color:var(--charcoal)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fs legend i {font:500 12px/1 var(--mono);font-style:normal;letter-spacing:.12em;color:#7A4E22;border:1px solid var(--bronze);border-radius:100px;padding:6px 10px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fg,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .cgroup {display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .cgroup {grid-column:1/-1}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field {gap:8px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field.full {grid-column:1/-1}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field label {font-size:14px;font-weight:500;line-height:1.4}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field input:not([type=file]),:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field select,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field textarea {min-height:48px;padding:12px 14px;font-size:16px;border-radius:0;background:var(--ivory)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field textarea {min-height:112px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field small {font-size:13px;line-height:1.4}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field input:focus,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field select:focus,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf .field textarea:focus {background:#fff}
+
+/* enquiry type cards */
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tcg {display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc {position:relative;display:block;cursor:pointer}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s2 {grid-column:span 2}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s3 {grid-column:span 3}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc input {position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tb {display:flex;flex-direction:column;gap:4px;height:100%;min-height:88px;padding:16px 16px 16px 48px;position:relative;background:var(--ivory);border:1px solid rgba(170,118,73,.4);transition:background-color .2s ease,border-color .2s ease}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tb:before {content:"";position:absolute;left:16px;top:18px;width:20px;height:20px;border:1.5px solid var(--bronze);border-radius:50%;background:#fff;transition:box-shadow .2s ease,background-color .2s ease}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tb b {font:600 16px/1.3 var(--disp);letter-spacing:-.01em;color:var(--charcoal)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tb span {font-size:14px;line-height:1.45;color:var(--body)}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc:hover .tb {border-color:var(--bronze);background:var(--sandstone)}
+}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc input:checked+.tb {background:var(--sandstone);border-color:var(--bronze);box-shadow:inset 0 0 0 1px var(--bronze)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc input:checked+.tb:before {background:var(--bronze);box-shadow:inset 0 0 0 4px #fff}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc input:focus-visible+.tb {outline:2px solid var(--charcoal);outline-offset:3px}
+
+/* upload */
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .sr {position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .drop {display:grid;justify-items:center;gap:4px;padding:32px 24px;text-align:center;background:var(--ivory);border:1.5px dashed var(--bronze);cursor:pointer;transition:background-color .2s ease,border-color .2s ease}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .drop svg {width:32px;height:32px;fill:none;stroke:var(--bronze);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .drop b {font:600 16px/1.3 var(--disp);color:var(--charcoal)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .drop span {font-size:14px;line-height:1.5;color:var(--body)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .drop:hover,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .drop.over {background:var(--sandstone);border-color:var(--charcoal)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .sr:focus-visible+.fl,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) #files:focus-visible~.fl {outline:none}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl {display:grid;gap:8px;margin:0}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl:empty {display:none}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl li {display:grid;grid-template-columns:1fr auto auto;gap:16px;align-items:center;padding:12px 16px;background:var(--ivory);border:1px solid rgba(170,118,73,.3);font-size:14px}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl li span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--charcoal);font-weight:500}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl em {font-style:normal;color:var(--body)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl button {background:none;border:0;padding:8px;min-height:40px;font:500 14px var(--sans);color:#7A4E22;cursor:pointer;border-bottom:1px solid currentColor}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl button:hover {color:var(--charcoal)}
+
+/* consent + submit */
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-form .consent {margin:0 0 24px;font-size:14px;line-height:1.5;align-items:flex-start}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-act {display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-form .submit {min-height:48px;padding:12px 32px;font-size:16px;border-radius:0}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-hint {font-size:14px;color:var(--body)}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-form .ok {margin-top:24px;padding:16px 20px;border-radius:0;font-size:16px;line-height:1.5}
+@media(max-width:1000px) {
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s2,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s3 {grid-column:span 3}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s2:nth-child(3) {grid-column:1/-1}
+}
+@media(max-width:900px) {
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf {grid-template-columns:1fr;gap:40px}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-side {position:static}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rfqp {padding:48px 0}
+}
+@media(max-width:620px) {
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-form {padding:24px 16px}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fg,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .cgroup {grid-template-columns:1fr}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tcg {grid-template-columns:1fr}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s2,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s3,:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .tc.s2:nth-child(3) {grid-column:auto}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fs {margin-bottom:32px}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl li {grid-template-columns:1fr auto}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fl em {display:none}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-form .submit {width:100%;justify-content:center}
+  :where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .rf-act {gap:12px}
+}
+:where([data-page="industries"],[data-page="projects"],[data-page="rfq"],[data-page="services-hub"],[data-page="sourcing"]) .fs legend {gap:0}

@@ -1,0 +1,6 @@
+/* scope: contact */
+:where([data-page="contact"]) .vz-row .ic {border:0!important;background:transparent!important;box-shadow:none!important;width:auto!important;height:auto!important;min-width:0!important}
+:where([data-page="contact"]) .vz-card .vz-row .ic svg,:where([data-page="contact"]) .vz-row .ic svg {width:34px!important;height:34px!important}
+:where([data-page="contact"]) .vz-card .vz-row {grid-template-columns:40px 1fr!important;gap:18px!important}
+:where([data-page="contact"]) .vz-row {align-items:center}
+:where([data-page="contact"]) .vz-row .v {font-style:normal!important;color:var(--charcoal)!important}

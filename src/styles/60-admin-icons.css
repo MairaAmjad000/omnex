@@ -1,0 +1,6 @@
+/* Admin-supplied icons (png / svg / webp via components/ui/Icon.tsx).
+   They render as the same <svg viewBox="0 0 24 24"> as inline icons, so every size, colour and hover
+   rule above applies unchanged. Only the home-hero trust glyph (plain text before) needs a box. */
+.trust-icon svg {display:block;width:1em;height:1em;fill:none;stroke:currentColor}
+/* Untinted images (tint:false) keep their own colours. */
+svg[data-icon="image"] image {pointer-events:none}

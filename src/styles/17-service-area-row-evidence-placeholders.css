@@ -1,0 +1,13 @@
+/* scope: about, category, contact, industries, products, projects, rfq, service, services-hub, sourcing */
+/* service area row, evidence placeholders */
+:where([data-page]:not([data-page="home"])) .row.full {grid-column:1/-1}
+:where([data-page]:not([data-page="home"])) .row .ph-text {display:block;margin-top:4px;font-size:14px;font-weight:400;font-style:italic;color:var(--body)}
+:where([data-page]:not([data-page="home"])) .proj-grid.p4 {grid-template-columns:repeat(4,1fr)}
+:where([data-page]:not([data-page="home"])) .proj-card {background:#fff;border:1.5px dashed var(--bronze);min-height:160px}
+:where([data-page]:not([data-page="home"])) .proj .head .tag {color:#7A4E22}
+@media(max-width:1000px) {
+  :where([data-page]:not([data-page="home"])) .proj-grid.p4 {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px) {
+  :where([data-page]:not([data-page="home"])) .proj-grid.p4 {grid-template-columns:1fr}
+}

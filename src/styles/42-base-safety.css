@@ -1,0 +1,63 @@
+/* scope: all pages */
+/* base safety */
+html {-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body {overflow-x:clip}
+img,video,canvas,svg {max-width:100%}
+.sr {position:absolute!important;left:0;top:0;width:1px!important;height:1px!important;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.proj-card,.co-card {min-width:0;overflow-wrap:anywhere}
+
+/* readable minimum text size */
+.hero-trust span,.ab-file,.ixc .k,.ix .k {font-size:12px!important}
+
+/* fluid grids on tablets and phones */
+@media(max-width:1100px) {
+  .proj-grid {grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:760px) {
+  .proj-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .co-grid {grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:480px) {
+  .proj-grid {grid-template-columns:minmax(0,1fr)!important}
+}
+
+/* long words and tables never push the page wide */
+h1,h2,h3,p,li,a,dd {overflow-wrap:break-word}
+table {max-width:100%}
+
+/* stable full-height heroes on mobile browsers */
+@supports(height:100dvh) {
+  .hero.full,.hero-rework.full {min-height:100dvh}
+}
+
+/* touch devices: comfortable tap targets */
+@media(pointer:coarse) {
+  .crumb a {display:inline-block;padding:13px 4px;margin:-13px -4px}
+  footer a,.ft a {display:inline-block;padding:11px 0}
+  .fb a.top,a.top {display:inline-flex;align-items:center;min-height:44px}
+  a.go,a.ixe,.ixs a,.ixp a {display:inline-flex;align-items:center;min-height:44px}
+  .ci h3 button {min-height:44px}
+  label.consent {position:relative;min-height:44px;align-items:center}
+  label.consent input[type=checkbox] {width:24px;height:24px}
+  .cn-note a,.catnote a {padding:10px 0;display:inline-block}
+}
+
+/* landscape phones */
+@media(max-height:520px) and (orientation:landscape) {
+  .hero,.hero-rework {min-height:0!important;padding-top:84px!important;padding-bottom:40px!important}
+}
+
+/* large screens scale up instead of leaving tiny content in a sea of space */
+@media(min-width:1920px) {
+  html {zoom:1.2}
+}
+@media(min-width:2400px) {
+  html {zoom:1.45}
+}
+@media(min-width:3200px) {
+  html {zoom:2}
+}
+@media(max-height:520px) and (orientation:landscape) {
+  header img {max-height:48px;width:auto}
+  header {padding-top:4px!important;padding-bottom:4px!important}
+}

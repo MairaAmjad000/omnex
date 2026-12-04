@@ -1,0 +1,69 @@
+/* scope: services-hub */
+/* ===== services hub ===== */
+:where([data-page="services-hub"]) .shs {background:var(--ivory);padding:64px 0}
+:where([data-page="services-hub"]) .shs .head,:where([data-page="services-hub"]) .sitec .head,:where([data-page="services-hub"]) .seqs .head {margin-bottom:40px}
+:where([data-page="services-hub"]) .inl {color:#7A4E22;border-bottom:1px solid currentColor}
+:where([data-page="services-hub"]) .shn {display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:40px}
+:where([data-page="services-hub"]) .shc {display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 20px 10px 16px;font:500 14px/1.2 var(--sans);letter-spacing:-.005em;color:var(--charcoal);background:#fff;border:1px solid rgba(170,118,73,.28);border-radius:100px;box-shadow:0 1px 2px rgba(25,41,50,.05);transition:background-color .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s}
+:where([data-page="services-hub"]) .shc svg {flex:none;width:18px;height:18px;fill:none;stroke:var(--bronze);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s,transform .25s}
+:where([data-page="services-hub"]) .shc:hover {background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory);transform:translateY(-2px);box-shadow:0 8px 20px rgba(25,41,50,.16)}
+:where([data-page="services-hub"]) .shc:hover svg {stroke:var(--gold);transform:scale(1.12)}
+:where([data-page="services-hub"]) .shc:focus-visible {outline:2px solid var(--bronze);outline-offset:3px}
+:where([data-page="services-hub"]) .shl {display:grid;gap:16px}
+:where([data-page="services-hub"]) .shr {display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid rgba(170,118,73,.4);border-top:3px solid var(--bronze);scroll-margin-top:112px}
+:where([data-page="services-hub"]) .shr.rev .shi {order:2}
+:where([data-page="services-hub"]) .shi {position:relative;min-height:360px;background:var(--sandstone);overflow:hidden}
+:where([data-page="services-hub"]) .shi img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease-out)}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page="services-hub"]) .shr:hover .shi img {transform:scale(1.05)}
+}
+:where([data-page="services-hub"]) .chip2 {position:absolute;left:16px;top:16px;padding:8px 12px;background:var(--ivory);font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7A4E22}
+:where([data-page="services-hub"]) .shb {display:flex;flex-direction:column;padding:40px}
+:where([data-page="services-hub"]) .shh {display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+:where([data-page="services-hub"]) .shh .n {font:500 12px/1 var(--mono);letter-spacing:.12em;color:#7A4E22}
+:where([data-page="services-hub"]) .shp {font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#7A4E22;border:1px solid rgba(170,118,73,.5);border-radius:100px;padding:8px 12px}
+:where([data-page="services-hub"]) .shb h3 {margin:0 0 8px;font:600 28px/1.2 var(--disp);letter-spacing:-.02em;color:var(--charcoal)}
+:where([data-page="services-hub"]) .shb>p {font-size:16px;line-height:1.6;color:var(--body)}
+:where([data-page="services-hub"]) .shb ul {display:grid;gap:12px;margin:24px 0}
+:where([data-page="services-hub"]) .shb li {display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;font-size:16px;line-height:1.5;color:var(--charcoal)}
+:where([data-page="services-hub"]) .shb li svg {width:24px;height:24px;fill:none;stroke:var(--bronze);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:where([data-page="services-hub"]) .sha {margin-top:auto}
+:where([data-page="services-hub"]) .sha .btn {min-height:48px;font-size:16px}
+:where([data-page="services-hub"]) .sitec {background:#fff;padding:64px 0}
+:where([data-page="services-hub"]) .seqs {background:var(--ivory);padding:64px 0}
+:where([data-page="services-hub"]) .sitec .sc {background:#fff}
+:where([data-page="services-hub"]) .exps {background:#fff;padding:64px 0}
+:where([data-page="services-hub"]) .exg {display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:start}
+:where([data-page="services-hub"]) .exl .tag {display:inline-flex;align-items:center;gap:12px;color:#7A4E22;opacity:1;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+:where([data-page="services-hub"]) .exl .tag:before {content:"";width:36px;height:3px;background:var(--bronze)}
+:where([data-page="services-hub"]) .exl .title {margin:12px 0 16px}
+:where([data-page="services-hub"]) .exl p {font-size:16px;line-height:1.6;color:var(--body);margin-bottom:24px;max-width:440px}
+:where([data-page="services-hub"]) .exn {margin:0;max-width:none}
+:where([data-page="services-hub"]) .exn li {padding:24px 0}
+:where([data-page="services-hub"]) .exn b {font-size:20px}
+:where([data-page="services-hub"]) .exn span {font-size:16px;line-height:1.55}
+:where([data-page="services-hub"]) .pair {background:var(--ivory);padding:64px 0}
+:where([data-page="services-hub"]) .exps+.pair {background:var(--ivory)}
+:where([data-page="services-hub"]) .pair .head {margin-bottom:40px}
+:where([data-page="services-hub"]) .ppl {border-top:1px solid rgba(170,118,73,.3)}
+:where([data-page="services-hub"]) .pp {display:grid;grid-template-columns:1fr 32px 1fr;gap:16px;align-items:center;padding:24px 8px;border-bottom:1px solid rgba(170,118,73,.3);font:500 clamp(16px,1.5vw,20px)/1.4 var(--sans);color:var(--charcoal);transition:padding .25s ease,background-color .25s ease}
+:where([data-page="services-hub"]) .pp i {font-style:normal;text-align:center;color:var(--bronze);font-size:20px}
+:where([data-page="services-hub"]) .pp span:last-child {color:#7A4E22}
+:where([data-page="services-hub"]) .pp span {text-align:center}
+@media (hover:hover) and (pointer:fine) {
+  :where([data-page="services-hub"]) .pp:hover {background:#fff}
+}
+@media(max-width:900px) {
+  :where([data-page="services-hub"]) .shs,:where([data-page="services-hub"]) .sitec,:where([data-page="services-hub"]) .seqs,:where([data-page="services-hub"]) .exps,:where([data-page="services-hub"]) .pair {padding:48px 0}
+  :where([data-page="services-hub"]) .exg {grid-template-columns:1fr}
+  :where([data-page="services-hub"]) .shr {grid-template-columns:1fr}
+  :where([data-page="services-hub"]) .shr.rev .shi {order:0}
+  :where([data-page="services-hub"]) .shi {min-height:220px}
+  :where([data-page="services-hub"]) .shb {padding:24px 16px}
+  :where([data-page="services-hub"]) .shb h3 {font-size:24px}
+}
+@media(max-width:560px) {
+  :where([data-page="services-hub"]) .pp {grid-template-columns:1fr;gap:4px;text-align:center}
+  :where([data-page="services-hub"]) .pp i {display:none}
+  :where([data-page="services-hub"]) .sha .btn {width:100%;justify-content:center}
+}

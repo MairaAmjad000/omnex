@@ -50,7 +50,7 @@ export function Dropzone({ field, onReject }: Props) {
         onDragLeave={(e) => { prevent(e); setOver(false); }}
         onDrop={(e) => { prevent(e); setOver(false); if (e.dataTransfer.files) add(e.dataTransfer.files); }}
       >
-        <Icon icon={UPLOAD_ICON} hidden />
+        <Icon markup={UPLOAD_ICON} hidden />
         <b>{field.title}</b>
         <span>{field.hint}</span>
       </label>

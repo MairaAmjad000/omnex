@@ -1,4 +1,4 @@
-import type { Cta, HeadingLines, IconSource, ImageAsset, LinkItem, Prefill, SectionHeading } from "./common";
+import type { Cta, HeadingLines, ImageAsset, LinkItem, Prefill, SectionHeading } from "./common";
 import type { EnquiryFormConfig, RfqPageFormConfig } from "./forms";
 
 /** Every block may carry the DOM id used for in-page anchors. */
@@ -18,7 +18,7 @@ export interface HomeHeroBlock extends BlockBase {
   ctas: Cta[];
   altText: string;
   altLink: LinkItem;
-  trust: { icon: IconSource; lines: string[] }[];
+  trust: { icon: string; lines: string[] }[];
 }
 
 export interface PageHeroBlock extends BlockBase {
@@ -145,7 +145,7 @@ export interface IconCardsBlock extends BlockBase {
   heading: SectionHeading;
   /** Class list of the card grid element (e.g. "sc" or "sc sc4"). */
   gridClassName: string;
-  items: { icon: IconSource; title: string; text: string }[];
+  items: { icon: string; title: string; text: string }[];
 }
 
 /* --------------------------------------------------------------- home */
@@ -210,7 +210,7 @@ export interface EnquiryBlock extends BlockBase {
   title: HeadingLines;
   text: string;
   steps: { title: string; text: string }[];
-  image?: ImageAsset & { caption: string };
+  image?: ImageAsset & { caption?: string };
   note?: { text: string; link: LinkItem };
   form: EnquiryFormConfig;
 }
@@ -278,7 +278,7 @@ export interface ContactDirectoryBlock extends BlockBase {
   title: HeadingLines;
   text: string;
   rfqCard: { kicker: string; title: string; text: string; cta: LinkItem };
-  channels: { icon: IconSource; label: string; value: string }[];
+  channels: { icon: string; label: string; value: string }[];
 }
 export interface VisitMapBlock extends BlockBase {
   type: "visit-map";
@@ -287,8 +287,8 @@ export interface VisitMapBlock extends BlockBase {
   mapTitle: string;
   embedUrl: string;
   embedTitle: string;
-  card: { kicker: string; title: string; rows: { icon: IconSource; label: string; value: string }[] };
-  steps: { icon: IconSource; title: string; text: string }[];
+  card: { kicker: string; title: string; rows: { icon: string; label: string; value: string }[] };
+  steps: { icon: string; title: string; text: string }[];
 }
 
 /* --------------------------------------------------------- industries */
@@ -313,7 +313,7 @@ export interface ServiceShowcaseBlock extends BlockBase {
   introLink: LinkItem & { after: string };
   services: {
     id: string;
-    icon: IconSource;
+    icon: string;
     navLabel: string;
     title: string;
     text: string;
@@ -359,8 +359,8 @@ export interface EngageLanesBlock extends BlockBase {
 
 export interface CatalogItem {
   label: string;
-  /** Inner SVG markup (24x24 grid) or an image URL / asset from the admin panel. */
-  icon: IconSource;
+  /** Inner SVG markup (24x24 grid) from the CMS icon library. */
+  icon: string;
 }
 export interface CatalogCategory {
   /** URL-safe id, used for deep links (/products#electrical). */

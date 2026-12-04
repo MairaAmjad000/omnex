@@ -19,6 +19,7 @@ export function ProductCatalog({ block }: { block: ProductCatalogBlock }) {
   const L = block.labels;
   const detailRef = useRef<HTMLElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
+  const tilesRef = useRef<HTMLDivElement>(null);
   const activeNode = useRef<HTMLElement | null>(null);
 
   // Restart the swap animation whenever the displayed panel changes.
@@ -30,6 +31,17 @@ export function ProductCatalog({ block }: { block: ProductCatalogBlock }) {
     void el.offsetWidth;
     el.classList.add("sw");
   }, [panelKey]);
+
+  // On narrow screens the tiles form a horizontal strip: keep the selected tile centred.
+  useEffect(() => {
+    if (cat.mode !== "view") return;
+    const strip = tilesRef.current;
+    const tile = strip?.querySelector<HTMLElement>(`[data-cat="${cat.selected}"]`);
+    if (!strip || !tile || strip.scrollWidth <= strip.clientWidth + 2) return;
+    const left = strip.scrollLeft + tile.getBoundingClientRect().left - strip.getBoundingClientRect().left - (strip.clientWidth - tile.offsetWidth) / 2;
+    const reduce = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+    strip.scrollTo({ left: Math.max(0, left), behavior: reduce ? "auto" : "smooth" });
+  }, [cat.mode, cat.selected]);
 
   // "/" focuses the search box.
   useEffect(() => {
@@ -94,7 +106,7 @@ export function ProductCatalog({ block }: { block: ProductCatalogBlock }) {
           </span>
           <button className="lk" id="clear" type="button" hidden={!(cat.searching || cat.industry !== "all")} onClick={() => { cat.clear(); searchRef.current?.focus(); }}>{L.clear}</button>
         </div>
-        <div className="tiles" id="tiles" role="group" aria-label="Product categories">
+        <div className="tiles" id="tiles" ref={tilesRef} role="group" aria-label="Product categories">
           {cat.states.map(({ cat: c, ok, matches }) => {
             const pressed = cat.mode === "view" ? c.id === cat.selected : cat.mode === "results" ? cat.scope === c.id : false;
             const show = cat.searching && matches.length > 0;

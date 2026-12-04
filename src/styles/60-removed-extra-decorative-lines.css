@@ -1,0 +1,84 @@
+/* scope: all pages */
+/* removed extra decorative lines */
+.hero:before,.hero-rework:before,.sec:before,.plate:before,.cm,.axis,#steps:before,.ci .bar,.cue:after {display:none!important}
+.hero-trust>i,.hero-categories>i {display:none!important}
+.hero-bottom,.hero-rework .hero-bottom,.ftcta {border-top:0!important}
+.cat {border-top-width:1px!important;border-top-color:rgba(170,118,73,.4)!important}
+
+/* project images: home-page size, softly rounded */
+.rs {flex:0 0 300px!important}
+.rsf {height:400px!important}
+.rsp {height:270px!important;border-radius:16px!important}
+.rsp.tall {height:400px!important}
+.rsp img {border-radius:16px}
+@media(max-width:700px) {
+  .rs {flex-basis:84vw!important}
+  .rsf {height:380px!important}
+  .rsp {height:260px!important}
+  .rsp.tall {height:380px!important}
+}
+
+/* round arrow buttons everywhere */
+.rcb button,.stp button,#rpv,#rnx,#dpup,#dpdn,#prev,#next {border-radius:50%!important}
+
+/* image tiles beside forms: slight rounding, no text */
+.rfq-ph {border-radius:12px!important}
+.rfq-ph span,.rfq-ph:before {display:none!important}
+
+/* form step lists: no lines, no boxes, no markers - spacing and type only */
+.nx {border-top:0!important;margin-top:28px!important}
+.nx li {border:0!important;background:none!important;padding:0 0 22px!important;grid-template-columns:1fr!important}
+.nx li:last-child {padding-bottom:0!important}
+.nx li:before {display:none!important}
+.nx b {font-weight:600!important;letter-spacing:-.01em!important}
+.nx span {margin-top:6px!important;line-height:1.55}
+
+/* visit steps strip: no box, no dividers - open columns */
+.vz-steps {border:0!important;background:none!important;column-gap:48px;margin-top:32px!important}
+.vz-s {border:0!important;padding:0!important;grid-template-columns:36px 1fr!important;gap:14px!important;background:none!important}
+.vz-s:hover {background:none!important}
+.vz-s .ic {width:36px!important;height:36px!important}
+.vz-s svg {width:30px!important;height:30px!important;stroke-width:1.5!important}
+@media(max-width:900px) {
+  .vz-steps {row-gap:24px}
+}
+
+/* office detail rows: no divider lines */
+.vz-row,.vs-i {border-top:0!important;border-bottom:0!important}
+.vz-row {padding:12px 0!important}
+
+/* contact detail rows: no divider lines */
+.cd-r,.cd-r:first-child,.cd-r:last-child {border:0!important}
+.cd-r {padding-top:18px!important;padding-bottom:18px!important}
+
+/* engagement routes: separate rounded cards, no lines or hatching */
+.rq {border-radius:16px!important;margin-bottom:12px!important}
+.lns {border:0!important;background:none!important;gap:12px}
+.ln {border:0!important;border-radius:16px;overflow:hidden;background:#fff}
+.ln.partner {background:var(--sandstone)}
+.ln.valid {background:#EFEAE0!important}
+.ln ul {border-top:0!important;padding-bottom:12px}
+.ln li+li {border-top:0!important}
+.ln li a {border-radius:12px;margin:0 12px;padding:18px 20px!important}
+.lnh {padding:28px 32px 16px!important}
+@media(max-width:900px) {
+  .ln {border-top:0!important}
+}
+
+/* industry sector cards: no row lines */
+.ixs a {border-bottom:0!important}
+.ixs {gap:2px!important}
+
+/* pathway fact grid: no divider lines */
+.pd {border-top:0!important;padding:12px 0!important}
+
+/* contact list: no lines, icons added */
+.clist li,.contact .clist li,.clist li:last-child {border:0!important;display:grid!important;grid-template-columns:34px 1fr!important;column-gap:18px!important;row-gap:4px!important;padding:14px 0!important;align-items:start}
+.clist li:before {content:"";grid-row:1/3;grid-column:1;width:30px;height:30px;background:#AA7649;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.clist b {grid-column:2;font:500 12px/1.4 var(--sans)!important;color:#7A4E22}
+.clist .ph-text {grid-column:2;font-style:normal!important;font-size:17px;color:#192932}
+.clist li:nth-child(1) {--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%223%22 y=%225%22 width=%2218%22 height=%2214%22/%3E%3Cpath d=%22m3 7 9 6 9-6%22/%3E%3C/svg%3E")}
+.clist li:nth-child(2) {--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z%22/%3E%3C/svg%3E")}
+.clist li:nth-child(3) {--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 20l1.3-4A8 8 0 1 1 8 18.7z%22/%3E%3Cpath d=%22M9.5 9.5c.4 2 2 3.6 4 4%22/%3E%3C/svg%3E")}
+.clist li:nth-child(4) {--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z%22/%3E%3Ccircle cx=%2212%22 cy=%2210%22 r=%222.5%22/%3E%3C/svg%3E")}
+.clist li:nth-child(5) {--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%229%22/%3E%3Cpath d=%22M12 7v5l3 2%22/%3E%3C/svg%3E")}

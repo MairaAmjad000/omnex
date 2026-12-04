@@ -22,7 +22,7 @@ export function ServiceShowcase({ block }: { block: ServiceShowcaseBlock }) {
         </div>
         <nav className="shn" aria-label="Services" data-r="">
           {block.services.map((s) => (
-            <a className="shc" href={`#${s.id}`} key={s.id}><Icon icon={s.icon} hidden />{s.navLabel}</a>
+            <a className="shc" href={`#${s.id}`} key={s.id}><Icon markup={s.icon} hidden />{s.navLabel}</a>
           ))}
         </nav>
         <div className="shl">
@@ -34,7 +34,7 @@ export function ServiceShowcase({ block }: { block: ServiceShowcaseBlock }) {
                 <p>{s.text}</p>
                 <ul>
                   {s.bullets.map((b) => (
-                    <li key={b}><Icon icon={TICK_ICON} hidden /><span>{b}</span></li>
+                    <li key={b}><Icon markup={TICK_ICON} hidden /><span>{b}</span></li>
                   ))}
                 </ul>
                 <div className="sha">

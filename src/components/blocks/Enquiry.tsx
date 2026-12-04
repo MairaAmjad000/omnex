@@ -21,7 +21,7 @@ export function Enquiry({ block, site }: { block: EnquiryBlock; site: SiteSettin
           {block.image && (
             <div className="rfq-ph" data-r="">
               <RemoteImage src={block.image.src} alt={block.image.alt} />
-              <span>{block.image.caption}</span>
+              {block.image.caption && <span>{block.image.caption}</span>}
             </div>
           )}
           {block.note && (

@@ -4,8 +4,8 @@
 
 /* service template: site conditions (icon cells) */
 :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sitec {background:#fff}
-:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc {display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(170,118,73,.5);border-left:1px solid rgba(25,41,50,.12)}
-:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i {padding:36px 34px 40px;border-right:1px solid rgba(25,41,50,.12);border-bottom:1px solid rgba(25,41,50,.12);transition:background-color .35s ease}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc {display:grid;grid-template-columns:repeat(3,1fr)}
+:where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i {padding:36px 34px 40px;transition:background-color .35s ease}
 :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i .ic {width:60px;height:60px;border:0!important;background:none!important;display:grid;place-items:center;color:var(--bronze);margin-bottom:24px;transition:color .3s ease}
 :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i svg {width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i h3 {font:500 clamp(19px,1.6vw,23px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--charcoal);margin:0 0 8px}
@@ -19,7 +19,7 @@
 }
 @media(max-width:560px) {
   :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc {grid-template-columns:1fr}
-  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i {padding:28px 22px 30px}
+  :where([data-page]:not([data-page="about"]):not([data-page="category"]):not([data-page="home"]):not([data-page="products"]):not([data-page="service"])) .sc-i {padding:20px 22px 22px}
 }
 
 /* service template: work sequence rail */

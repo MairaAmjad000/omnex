@@ -1236,8 +1236,7 @@
       ],
       "image": {
         "src": "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Warehouse shelving with industrial items",
-        "caption": "Source Widely. Verify Carefully. Serve Reliably."
+        "alt": "Warehouse shelving with industrial items"
       },
       "form": {
         "formName": "rfq",

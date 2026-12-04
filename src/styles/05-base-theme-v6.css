@@ -105,6 +105,9 @@ footer:before {content:"";position:absolute;top:0;left:50%;transform:translateX(
 .sv-body ul {display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .sv-body li {padding:8px 14px;border:1px solid rgba(246,243,236,.35);border-radius:100px;font-size:14px;font-weight:500;background:rgba(25,41,50,.35);backdrop-filter:blur(6px)}
 .sv-foot {display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px}
+.sv .sv-foot .btn {background:#BFA173;border-color:#BFA173;color:#192932}
+.sv .sv-foot .btn:hover {background:#F6F3EC;border-color:#F6F3EC;color:#192932}
+.sv .sv-foot .btn:focus-visible {outline:2px solid #F6F3EC;outline-offset:3px}
 .sv .stp button {border-color:#F6F3EC;color:#F6F3EC}
 .sv .stp button:hover {background:#F6F3EC;color:#192932}
 .sv-list {display:flex;flex-direction:column;gap:10px}

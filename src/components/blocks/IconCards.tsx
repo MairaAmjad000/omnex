@@ -10,7 +10,7 @@ export function IconCards({ block }: { block: IconCardsBlock }) {
         <div className={block.gridClassName}>
           {block.items.map((it) => (
             <div className="sc-i" data-r="" key={it.title}>
-              <span className="ic"><Icon icon={it.icon} /></span>
+              <span className="ic"><Icon markup={it.icon} /></span>
               <h3>{it.title}</h3>
               <p>{it.text}</p>
             </div>

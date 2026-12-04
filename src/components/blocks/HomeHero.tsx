@@ -5,7 +5,6 @@ import Link from "next/link";
 import type { HomeHeroBlock } from "@/types/blocks";
 import { cssVars } from "@/lib/css";
 import { CtaLink } from "@/components/ui/CtaLink";
-import { Icon, iconKind } from "@/components/ui/Icon";
 
 /** Hero with a cross-fading photo slideshow (paused for reduced-motion users / hidden tabs). */
 export function HomeHero({ block }: { block: HomeHeroBlock }) {
@@ -67,7 +66,7 @@ export function HomeHero({ block }: { block: HomeHeroBlock }) {
                   <Fragment key={t.lines.join()}>
                     {i > 0 && <i />}
                     <div>
-                      <span className="trust-icon">{iconKind(t.icon) === "text" ? (t.icon as string) : <Icon icon={t.icon} hidden />}</span>
+                      <span className="trust-icon">{t.icon}</span>
                       <span>{t.lines.flatMap((l, n) => (n ? [<br key={n} />, l] : [l]))}</span>
                     </div>
                   </Fragment>

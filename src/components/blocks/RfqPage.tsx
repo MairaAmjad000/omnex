@@ -65,7 +65,7 @@ export function RfqPage({ block, site }: { block: RfqPageBlock; site: SiteSettin
           <h2 className="title" data-r=""><Lines lines={block.title} /></h2>
           <ul className="rf-ck" data-r="">
             {block.checklist.map((c) => (
-              <li key={c}><Icon icon={TICK_ICON} hidden /><span>{c}</span></li>
+              <li key={c}><Icon markup={TICK_ICON} hidden /><span>{c}</span></li>
             ))}
           </ul>
           <ol className="nx" data-r="">

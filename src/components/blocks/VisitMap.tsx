@@ -30,7 +30,7 @@ export function VisitMap({ block }: { block: VisitMapBlock }) {
             <h3>{block.card.title}</h3>
             {block.card.rows.map((r) => (
               <div className="vz-row" key={r.label}>
-                <span className="ic"><Icon icon={r.icon} /></span>
+                <span className="ic"><Icon markup={r.icon} /></span>
                 <div><span className="k">{r.label}</span><span className="v">{r.value}</span></div>
               </div>
             ))}
@@ -39,7 +39,7 @@ export function VisitMap({ block }: { block: VisitMapBlock }) {
         <div className="vz-steps">
           {block.steps.map((s) => (
             <div className="vz-s" data-r="" key={s.title}>
-              <span className="ic"><Icon icon={s.icon} /></span>
+              <span className="ic"><Icon markup={s.icon} /></span>
               <div><b>{s.title}</b><span>{s.text}</span></div>
             </div>
           ))}

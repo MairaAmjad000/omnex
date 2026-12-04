@@ -22,7 +22,7 @@ export function ContactDirectory({ block }: { block: ContactDirectoryBlock }) {
         <div className="cd-panel">
           {block.channels.map((c) => (
             <div className="cd-r" data-r="" key={c.label}>
-              <span className="ic"><Icon icon={c.icon} /></span>
+              <span className="ic"><Icon markup={c.icon} /></span>
               <div className="tx"><span className="k">{c.label}</span><span className="v">{c.value}</span></div>
             </div>
           ))}

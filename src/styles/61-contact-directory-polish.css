@@ -1,0 +1,17 @@
+/* scope: contact
+   Tighter directory rows + readable hover state.
+   The base hover rule turned the icon ivory, which vanished on the beige hover background
+   (the contact page also forces the icon background transparent). */
+:where([data-page="contact"]) .cd-r {
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+  gap: 18px !important;
+}
+:where([data-page="contact"]) .cd-r .tx { gap: 4px; padding: 0; }
+:where([data-page="contact"]) .cd-r .ic svg { width: 30px; height: 30px; }
+:where([data-page="contact"]) .cd-r:hover { background: rgba(170, 118, 73, .1); }
+:where([data-page="contact"]) .cd-r:hover .ic {
+  background: transparent !important;
+  color: #7A4E22 !important;
+}
+:where([data-page="contact"]) .cd-r:focus-within { background: rgba(170, 118, 73, .1); }

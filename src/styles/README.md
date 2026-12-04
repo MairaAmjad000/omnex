@@ -10,7 +10,7 @@ The design was built as a series of refinements, so files are **numbered in casc
 |-------|---------|
 | `00`–`11` `base-*` | Tokens, reset, header, hero, shared sections, footer, theme layers (global) |
 | `12`–`14`, `41`–`45`, `60` | Global refinements (labels, safety, tags, footer logo, decorative-line removal, rounded images, form step lists) |
-| `15`–`40`, `46`–`59`, `60` | Page / template specific layers |
+| `15`–`40`, `46`–`59`, `60`–`62` | Page / template specific layers |
 
 ## Page scoping
 Every page is wrapped in `<div data-page="…">` (see `components/layout/PageShell.tsx`).

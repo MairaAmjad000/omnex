@@ -1,0 +1,28 @@
+/* scope: all pages */
+/* softer hairlines for list-style sections (service/industry row lists, capability index,
+   pathway lists, related links, spec lists). Only the colour changes - widths, spacing and
+   the mobile "no border" rules stay as they were. */
+:root {--dline-soft:rgba(170,118,73,.2)}
+
+.indl {border-top-color:var(--dline-soft)}
+.row {border-bottom-color:var(--dline-soft)}
+
+.ci {border-top-color:var(--dline-soft)}
+.ci:last-child {border-bottom-color:var(--dline-soft)}
+
+.dp ul {border-top-color:var(--dline-soft)}
+.dp li {border-bottom-color:var(--dline-soft)}
+
+.gt {border-top-color:var(--dline-soft)}
+
+:where([data-page]:not([data-page="home"])) .relbox a {border-top-color:var(--dline-soft)}
+
+:where([data-page="services-hub"],[data-page="industries"],[data-page="projects"]) .ppl {border-top-color:var(--dline-soft)}
+:where([data-page="services-hub"],[data-page="industries"],[data-page="projects"]) .pp {border-bottom-color:var(--dline-soft)}
+
+:where([data-page="products"]) .catalog .dp .sg li,
+:where([data-page="products"]) .catalog .dp .rg li {border-bottom-color:var(--dline-soft)}
+:where([data-page="products"]) .catalog .tiles {border-top-color:var(--dline-soft)}
+
+/* header: no golden line under the navbar */
+header,header.scrolled {box-shadow:none}
